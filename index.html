@@ -302,6 +302,7 @@
 
     // Dữ liệu mẫu dự phòng từ tab "Kho dữ liệu" (hàng 1-33)
     let MATERIALS = [
+      { id: 35, category: "Apps và tools Giáo viên", title: "Tạo audio từ vựng hàng loạt - phần mềm Windows (MP3, giọng Anh/Mỹ)", price: 0, demoUrl: "https://drive.google.com/drive/folders/17Xrfqud6UYE7dPEm9Hih-0IokmkNqf0E?usp=sharing", note: "Mới" },
       { id: 1, category: "Bài tập online", title: "A1-A2 luyện tập grammar - verb tense", price: 0, demoUrl: "https://azota.vn/de-thi/b30eil", note: "Online miễn phí" },
       { id: 2, category: "Tuyển sinh 10", title: "TS 10 ôn Phát âm + stress", price: 0, demoUrl: "https://azota.vn/de-thi/zznusk", note: "Online miễn phí" },
       { id: 3, category: "Tài liệu miễn phí", title: "K6789 - Global Success BT", price: 0, demoUrl: "https://drive.google.com/file/d/1pGA_WN25_uHmk12sK3VmyYmaytOe2_DI/view?usp=sharing", note: "Free" },
@@ -341,6 +342,7 @@
     const GROUP_ORDER = [
       "Tất cả",
       "Miễn phí & Online",
+      "Apps cho giáo viên",
       "Lớp 6",
       "Lớp 7",
       "Lớp 8",
@@ -356,6 +358,8 @@
       switch (group) {
         case "Miễn phí & Online":
           return { card: "bg-emerald-50/50 border-emerald-200 hover:border-emerald-300", badge: "bg-emerald-100 text-emerald-800" };
+        case "Apps cho giáo viên":
+          return { card: "bg-fuchsia-50/50 border-fuchsia-200 hover:border-fuchsia-300", badge: "bg-fuchsia-100 text-fuchsia-800" };
         case "Lớp 6":
           return { card: "bg-sky-50/50 border-sky-200 hover:border-sky-300", badge: "bg-sky-100 text-sky-800" };
         case "Lớp 7":
@@ -379,6 +383,7 @@
 
     function getGroupForCategory(cat) {
       const c = String(cat || "").toLowerCase();
+      if (/apps|tools|công cụ|phần mềm/.test(c)) return "Apps cho giáo viên";
       if (/miễn phí|bài tập online|free/.test(c)) return "Miễn phí & Online";
       if (/lớp 6/.test(c)) return "Lớp 6";
       if (/lớp 7/.test(c)) return "Lớp 7";
