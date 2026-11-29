@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOEIC Part 5 ETS 2023 – 10 đề online miễn phí | Mr. Anh Đinh</title>
+  <meta name="description" content="10 đề TOEIC Part 5 (ETS 2023) làm online miễn phí trên Azota, mỗi đề 30 câu – 20 phút. Mr. Anh Đinh, TOEIC 955/990." />
+  <meta property="og:title" content="TOEIC Part 5 ETS 2023 – 10 đề online miễn phí" />
+  <meta property="og:description" content="Mỗi đề 30 câu – 20 phút, làm ngay trên điện thoại, có chấm điểm. Mr. Anh Đinh – TOEIC 955/990." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#4338ca" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #faf4e4; --card: #fffcf3; --line: #e7dcc4; --ink: #241d15; --ink2: #544738; --muted: #756552;
+      --indigo: #4f46e5; --indigo-d: #4338ca; --indigo-soft: #eef2ff; --green: #059669; --green-soft: #d1fae5;
+      --amber: #f59e0b; --amber-soft: #fef3c7; --rose: #e11d48;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; }
+    a { color: inherit; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 16px; }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+    .back { text-decoration: none; font-size: 14px; font-weight: 600; color: var(--indigo-d); padding: 8px 12px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); }
+    .zalo { text-decoration: none; font-size: 14px; font-weight: 600; color: #fff; background: #2563eb; padding: 8px 14px; border-radius: 12px; }
+    .hero { background: linear-gradient(135deg, #312e81, #4f46e5 60%, #6366f1); color: #fff; border-radius: 22px; padding: 22px 20px; box-shadow: 0 10px 30px rgba(49,46,129,.18); }
+    .tag { display: inline-block; font-size: 12px; font-weight: 700; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); padding: 4px 10px; border-radius: 999px; }
+    h1 { font-size: 26px; line-height: 1.2; margin: 12px 0 6px; letter-spacing: -.3px; }
+    h1 .y { color: #fde047; }
+    .sub { margin: 0; opacity: .92; font-size: 15px; }
+    .facts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+    .fact { background: rgba(255,255,255,.14); border-radius: 12px; padding: 6px 10px; font-size: 13px; font-weight: 600; }
+    .progress { margin-top: 16px; background: rgba(255,255,255,.16); border-radius: 14px; padding: 10px 12px; }
+    .progress-row { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 6px; gap: 8px; }
+    .bar { height: 8px; background: rgba(255,255,255,.25); border-radius: 999px; overflow: hidden; }
+    .bar > i { display: block; height: 100%; width: 0; background: #fde047; border-radius: 999px; transition: width .3s; }
+    .reset { background: none; border: 0; color: #e0e7ff; font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; padding: 0; }
+    h2 { font-size: 17px; margin: 22px 0 10px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    @media (min-width: 640px) { .grid { grid-template-columns: repeat(5, 1fr); } h1 { font-size: 32px; } .wrap { padding: 24px; } }
+    .test { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none;
+      background: var(--card); border: 1.5px solid var(--line); border-radius: 16px; padding: 16px 8px; min-height: 92px; transition: transform .12s, border-color .12s, box-shadow .12s; }
+    .test:hover { transform: translateY(-2px); border-color: var(--indigo); box-shadow: 0 6px 16px rgba(79,70,229,.12); }
+    .test .lbl { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
+    .test .num { font-size: 26px; font-weight: 800; color: var(--indigo-d); line-height: 1.1; }
+    .test .go { font-size: 12px; font-weight: 600; color: var(--indigo); }
+    .test.done { background: var(--green-soft); border-color: #6ee7b7; }
+    .test.done .num { color: var(--green); }
+    .test.done .go { color: var(--green); }
+    .test .check { position: absolute; top: 8px; right: 8px; width: 22px; height: 22px; border-radius: 50%; background: var(--green); color: #fff; font-size: 13px; font-weight: 800; display: none; align-items: center; justify-content: center; }
+    .test.done .check { display: flex; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; }
+    ol.steps { margin: 0; padding-left: 20px; color: var(--ink2); font-size: 14.5px; }
+    ol.steps li { margin: 4px 0; }
+    .tip { margin-top: 10px; background: var(--amber-soft); border: 1px solid #fcd34d; border-radius: 12px; padding: 8px 12px; font-size: 13.5px; color: #92400e; }
+    .upsell { margin-top: 22px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; background: linear-gradient(90deg, #fffbeb, #fff1f2); border: 1px solid #fcd34d; border-radius: 18px; padding: 16px 18px; }
+    .upsell .ico { width: 44px; height: 44px; border-radius: 12px; background: var(--amber); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+    .upsell .txt { flex: 1; min-width: 220px; }
+    .upsell b { color: #78350f; }
+    .upsell p { margin: 2px 0 0; font-size: 14px; color: #92400e; }
+    .btn { display: inline-block; text-decoration: none; font-weight: 700; font-size: 14px; padding: 10px 16px; border-radius: 12px; background: var(--indigo); color: #fff; white-space: nowrap; }
+    .btn:hover { background: var(--indigo-d); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin: 26px 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="back" href="./">← Web tài liệu Mr. Anh Đinh</a>
+      <a class="zalo" href="https://zalo.me/0765822911" target="_blank" rel="noopener noreferrer">💬 Zalo</a>
+    </div>
+
+    <section class="hero">
+      <span class="tag">Miễn phí · Mr. Anh Đinh – TOEIC 955/990</span>
+      <h1>TOEIC Part 5 <span class="y">ETS 2023</span><br>10 đề làm online</h1>
+      <p class="sub">Luyện Incomplete Sentences ngay trên điện thoại, có chấm điểm tự động.</p>
+      <div class="facts">
+        <span class="fact">📝 30 câu / đề</span>
+        <span class="fact">⏱ 20 phút / đề</span>
+        <span class="fact">✅ Trắc nghiệm, chấm ngay</span>
+      </div>
+      <div class="progress">
+        <div class="progress-row"><span id="progressText">Đã làm 0/10 đề</span><button class="reset" id="resetBtn" type="button">Làm lại từ đầu</button></div>
+        <div class="bar"><i id="progressBar"></i></div>
+      </div>
+    </section>
+
+    <h2>Chọn đề để bắt đầu</h2>
+    <div class="grid" id="testGrid"></div>
+
+    <h2>Cách làm bài</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>Bấm vào một đề, trang Azota sẽ mở ra.</li>
+        <li>Nhập họ tên rồi bấm <b>"Bắt đầu thi"</b>. Không cần tạo tài khoản.</li>
+        <li>Làm 30 câu trong 20 phút (trung bình 40 giây/câu, sát với áp lực thi thật).</li>
+        <li>Nộp bài để xem điểm và đáp án, ghi lại các câu sai để ôn.</li>
+      </ol>
+      <div class="tip">💡 Mỗi tuần làm 2–3 đề, làm lại đề cũ sau 1 tuần để kiểm tra xem đã nhớ các điểm ngữ pháp và từ vựng chưa. Đề nào đã mở sẽ được đánh dấu ✓ trên máy của bạn.</div>
+    </div>
+
+    <div class="upsell">
+      <div class="ico">📚</div>
+      <div class="txt">
+        <b>Muốn luyện thêm Part 5 bản Word để in?</b>
+        <p>Bộ "TOEIC Part 5 – 20 tests" bản Word có trên web tài liệu. Mua từ 2 bộ giảm 5%, từ 3 bộ giảm 10%.</p>
+      </div>
+      <a class="btn" href="./?q=toeic">Xem tài liệu TOEIC →</a>
+    </div>
+
+    <footer>© Mr. Anh Đinh · Zalo 0765 822 911 · Đề làm trên nền tảng Azota</footer>
+  </div>
+
+  <script>
+    const TESTS = [
+      "https://azota.vn/de-thi/smvh3e",
+      "https://azota.vn/de-thi/vklfta",
+      "https://azota.vn/de-thi/vgzikq",
+      "https://azota.vn/de-thi/smlq8x",
+      "https://azota.vn/de-thi/9h6vnj",
+      "https://azota.vn/de-thi/fcxppt",
+      "https://azota.vn/de-thi/bl4fc0",
+      "https://azota.vn/de-thi/znfb6a",
+      "https://azota.vn/de-thi/mizspi",
+      "https://azota.vn/de-thi/jffa1w"
+    ];
+    const KEY = "toeic_p5_ets2023_done";
+
+    function loadDone() {
+      try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch (e) { return new Set(); }
+    }
+    function saveDone(set) {
+      try { localStorage.setItem(KEY, JSON.stringify([...set])); } catch (e) {}
+    }
+    let done = loadDone();
+
+    function render() {
+      const grid = document.getElementById("testGrid");
+      grid.innerHTML = TESTS.map((url, i) => {
+        const n = i + 1, isDone = done.has(n);
+        return `<a class="test${isDone ? " done" : ""}" href="${url}" target="_blank" rel="noopener noreferrer" data-n="${n}">
+          <span class="check">✓</span>
+          <span class="lbl">Test</span>
+          <span class="num">${n}</span>
+          <span class="go">${isDone ? "Đã làm · làm lại" : "Làm bài →"}</span>
+        </a>`;
+      }).join("");
+      document.getElementById("progressText").textContent = `Đã làm ${done.size}/${TESTS.length} đề`;
+      document.getElementById("progressBar").style.width = (done.size / TESTS.length * 100) + "%";
+    }
+
+    document.getElementById("testGrid").addEventListener("click", e => {
+      const a = e.target.closest(".test");
+      if (!a) return;
+      const n = Number(a.dataset.n);
+      done.add(n); saveDone(done);
+      try {
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({ path: "toeic-p5-test-" + n, title: "TOEIC Part 5 ETS 2023 Test " + n, event: true });
+        }
+      } catch (err) {}
+      setTimeout(render, 150);
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      done = new Set(); saveDone(done); render();
+    });
+
+    render();
+  </script>
+  <!-- GoatCounter -->
+  <script data-goatcounter="https://andydinh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

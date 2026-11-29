@@ -397,6 +397,16 @@
       return cat || "Khác";
     }
 
+    // Nhãn nút cho tài liệu miễn phí: bài online / ứng dụng / tải file
+    function getFreeLabel(item, group) {
+      const url = String(item.demoUrl || "");
+      const meta = `${item.category || ""} ${item.note || ""}`;
+      if (/drive\.google|docs\.google/i.test(url)) return "Tải miễn phí";
+      if (group === "Apps cho giáo viên") return "Mở ứng dụng";
+      if (/azota\.vn|quizizz|wayground|\.html(\?|$)/i.test(url) || /online/i.test(meta)) return "Làm bài online";
+      return "Tải miễn phí";
+    }
+
     const state = {
       search: "",
       group: "Tất cả",
@@ -563,7 +573,7 @@
         const demoBtn = item.demoUrl
           ? `<a href="${escapeHtml(item.demoUrl)}" target="_blank" rel="noopener noreferrer"
                 class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 transition">
-                ${isFree ? "Tải miễn phí" : "Xem Demo"}
+                ${isFree ? getFreeLabel(item, group) : "Xem Demo"}
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
              </a>`
           : `<span class="inline-flex items-center justify-center px-3.5 py-2.5 rounded-xl text-xs sm:text-sm text-slate-400 bg-white/70 border border-slate-200/70">Chưa có demo</span>`;
@@ -965,6 +975,11 @@
     }
 
     // Init
+    // Hỗ trợ link tìm sẵn: ?q=toeic
+    try {
+      const q = new URLSearchParams(location.search).get("q");
+      if (q) { state.search = q; el.searchInput.value = q; }
+    } catch (e) {}
     renderCategoryTabs();
     renderCatalog();
     updateCartSummary();
