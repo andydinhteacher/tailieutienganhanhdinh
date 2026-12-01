@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tài liệu Tiếng Anh — Mr. Anh Đinh</title>
-  <link rel="stylesheet" href="tailwind.css?v=20261201b" />
+  <link rel="stylesheet" href="tailwind.css?v=20261201c" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -71,6 +71,8 @@
     html[data-theme="dark-blue"] .border-slate-200,
     html[data-theme="dark-blue"] .border-slate-100 { border-color: #243561 !important; }
     html[data-theme="dark-blue"] #catalogGrid article { background-color: #142244 !important; border-color: #263b6e !important; }
+    html[data-theme="dark-blue"] #phoneReminder.bg-amber-50 { background-color: #3a2a10 !important; border-color: #a16207 !important; color: #fde68a !important; }
+    html[data-theme="dark-blue"] #phoneReminder.bg-emerald-50 { background-color: #0f3a2e !important; border-color: #047857 !important; color: #a7f3d0 !important; }
     html[data-theme="dark-blue"] .new-nav { background-color: #1c2e59 !important; color: #e2e8f0 !important; border-color: #324a85 !important; }
     html[data-theme="dark-blue"] #newStripList article { background-color: #142244 !important; border-color: #263b6e !important; }
     html[data-theme="dark-blue"] #newStripList article.ring-2 { border-color: #60a5fa !important; background-color: #192b56 !important; }
@@ -252,15 +254,17 @@
                    class="w-full px-3 py-2 text-sm bg-white border border-slate-200 focus:border-indigo-400 rounded-lg outline-none transition" />
           </div>
           <div>
-            <label for="teacherPhoneInput" class="block text-xs font-medium text-slate-700 mb-1">SĐT / Zalo nhận tài liệu (tùy chọn)</label>
-            <input id="teacherPhoneInput" type="tel" placeholder="VD: 0909 123 456"
-                   class="w-full px-3 py-2 text-sm bg-white border border-slate-200 focus:border-indigo-400 rounded-lg outline-none transition" />
+            <label for="teacherPhoneInput" class="block text-xs font-medium text-slate-700 mb-1">SĐT / Zalo nhận tài liệu <span class="text-rose-600 font-semibold">(nên nhập)</span></label>
+            <input id="teacherPhoneInput" type="tel" inputmode="tel" placeholder="VD: 0909 123 456"
+                   class="w-full px-3 py-2 text-sm bg-white border-2 border-amber-400 focus:border-indigo-400 rounded-lg outline-none transition" />
+            <p class="text-[11px] text-slate-500 mt-1">SĐT sẽ tự ghi vào nội dung chuyển khoản để thầy Anh đối chiếu và gửi tài liệu nhanh hơn.</p>
           </div>
         </div>
 
         <!-- Payment & VietQR Grid -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-start">
           <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col items-center text-center">
+            <div id="phoneReminder" class="w-full mb-3 text-left text-xs rounded-lg px-3 py-2 border"></div>
             <span class="text-xs font-semibold uppercase tracking-wide text-indigo-700 mb-2">Quét mã VietQR để chuyển khoản</span>
             <div class="bg-white p-2 rounded-xl border border-slate-200 w-48 h-48 flex items-center justify-center overflow-hidden">
               <img id="vietqrImg" src="" alt="Mã VietQR Vietinbank" class="max-w-full h-auto object-contain" />
@@ -822,13 +826,36 @@
 
       const teacherName = el.teacherNameInput.value.trim();
       const teacherPhone = el.teacherPhoneInput.value.trim();
-      const infoParts = [];
-      if (teacherName) infoParts.push(toAsciiNoAccent(teacherName));
-      if (teacherPhone) infoParts.push(teacherPhone.replace(/[^0-9a-zA-Z]/g, ""));
-      infoParts.push(`TLTA ${selected.length} bo`);
+      // Nội dung CK: SĐT đứng đầu để không bị cắt khi tên dài (giới hạn 50 ký tự)
+      const phoneDigits = teacherPhone.replace(/\D/g, "");
+      const phoneOk = phoneDigits.length >= 9 && phoneDigits.length <= 11;
+      const tail = `TLTA ${selected.length} bo`;
+      const head = phoneDigits ? phoneDigits + " " : "";
+      const nameAscii = teacherName ? toAsciiNoAccent(teacherName).replace(/[^0-9a-zA-Z ]/g, "").trim() : "";
+      const room = 50 - head.length - tail.length - 1;
+      const namePart = nameAscii && room > 0 ? nameAscii.slice(0, room).trim() + " " : "";
       const addInfo = (teacherName || teacherPhone)
-        ? infoParts.join(" ").slice(0, 50).trim()
+        ? (head + namePart + tail).replace(/\s+/g, " ").trim()
         : `TLTA Mr Anh Dinh (${selected.length} bo)`;
+
+      // Nhắc nhập SĐT ngay cạnh mã QR
+      const rem = document.getElementById("phoneReminder");
+      if (phoneOk) {
+        rem.className = "w-full mb-3 text-left text-xs rounded-lg px-3 py-2 border bg-emerald-50 border-emerald-200 text-emerald-800";
+        rem.innerHTML = `✓ Nội dung chuyển khoản đã có SĐT <b>${escapeHtml(phoneDigits)}</b>. Thầy cô quét mã là xong.`;
+        el.teacherPhoneInput.classList.remove("border-amber-400", "border-2");
+        el.teacherPhoneInput.classList.add("border-slate-200");
+      } else {
+        rem.className = "w-full mb-3 text-left text-xs rounded-lg px-3 py-2 border bg-amber-50 border-amber-300 text-amber-900";
+        rem.innerHTML = (phoneDigits
+          ? `⚠️ SĐT <b>${escapeHtml(phoneDigits)}</b> chưa đủ số. Thầy cô kiểm tra lại giúp nhé.`
+          : `📱 <b>Thầy cô nhập SĐT/Zalo trước khi quét mã</b> để nội dung chuyển khoản có SĐT, giúp đối chiếu và gửi tài liệu nhanh hơn.`)
+          + ` <button type="button" id="focusPhoneBtn" class="underline font-semibold">Nhập SĐT</button>`;
+        el.teacherPhoneInput.classList.add("border-amber-400", "border-2");
+        el.teacherPhoneInput.classList.remove("border-slate-200");
+        const fb = document.getElementById("focusPhoneBtn");
+        if (fb) fb.onclick = () => { el.teacherPhoneInput.scrollIntoView({ behavior: "smooth", block: "center" }); el.teacherPhoneInput.focus(); };
+      }
 
       el.qrAddInfoLabel.textContent = addInfo;
       const qrUrl = `https://img.vietqr.io/image/970415-0765822911-compact2.png?amount=${total}&addInfo=${encodeURIComponent(addInfo)}&accountName=DINH%20HOANG%20TUAN%20ANH`;
