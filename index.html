@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tài liệu Tiếng Anh — Mr. Anh Đinh</title>
-  <link rel="stylesheet" href="tailwind.css?v=20261201c" />
+  <link rel="stylesheet" href="tailwind.css?v=20261204a" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -92,6 +92,7 @@
     html[data-theme="dark-blue"] #promoBanner .text-rose-600 { color: #fb7185 !important; }
     html[data-theme="dark-blue"] #cartNudgeText,
     html[data-theme="dark-blue"] #bdNudge { color: #fcd34d !important; background-color: transparent !important; border-color: #a16207 !important; }
+    html[data-theme="dark-blue"] #refreshBtn { background-color: #1c2e59 !important; color: #93c5fd !important; border-color: #324a85 !important; }
     html[data-theme="dark-blue"] #syncBadge { background-color: #18274d !important; color: #93c5fd !important; border-color: #2a3f73 !important; }
   </style>
 </head>
@@ -104,10 +105,15 @@
           <h1 class="text-lg sm:text-xl font-bold text-slate-900">Tài liệu Tiếng Anh — Mr. Anh Đinh</h1>
           <span id="syncBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 border border-indigo-100">
             <span id="syncDot" class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
-            <span id="syncBadgeText">Đang đồng bộ Google Sheet...</span>
+            <span id="syncBadgeText">Đang tải bản mới nhất...</span>
           </span>
         </div>
         <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Chọn nhanh bộ đề, xem bản demo trực tiếp và tạo mã VietQR thanh toán trong 1 chạm.</p>
+        <p id="refreshHint" class="text-[11px] sm:text-xs text-slate-500 mt-1 flex items-center gap-1.5 flex-wrap">
+          <span>Chưa thấy tài liệu mới? Thầy cô bấm</span>
+          <button id="refreshBtn" type="button" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-semibold text-indigo-700 bg-indigo-50 border border-indigo-100 hover:bg-indigo-100 transition">⟳ Tải lại trang</button>
+          <span class="hidden sm:inline">(hoặc nhấn Ctrl + F5)</span>
+        </p>
       </div>
       <div class="flex items-center gap-2 flex-wrap self-start sm:self-auto">
         <div id="themeSwitcher" class="inline-flex rounded-xl bg-slate-100 p-1" role="group" aria-label="Chọn giao diện">
@@ -1088,15 +1094,26 @@
           renderCatalog();
           updateCartSummary();
           el.syncDot.className = "w-1.5 h-1.5 rounded-full bg-emerald-500";
-          el.syncBadgeText.textContent = `Đã đồng bộ Google Sheet (${MATERIALS.length} tài liệu)`;
+          el.syncBadgeText.textContent = `Đã cập nhật bản mới nhất · ${MATERIALS.length} tài liệu`;
           return;
         }
         throw new Error("Empty data");
       } catch (err) {
-        el.syncDot.className = "w-1.5 h-1.5 rounded-full bg-slate-400";
-        el.syncBadgeText.textContent = `Đang dùng dữ liệu dự phòng (${MATERIALS.length} tài liệu)`;
+        el.syncDot.className = "w-1.5 h-1.5 rounded-full bg-amber-500";
+        el.syncBadgeText.textContent = "Chưa tải được bản mới nhất · bấm ⟳ Tải lại trang";
+        const hint = document.getElementById("refreshHint");
+        if (hint) { hint.classList.remove("text-slate-500"); hint.classList.add("text-amber-700", "font-medium"); }
       }
     }
+
+    // Nút tải lại: thêm tham số thời gian để trình duyệt không dùng bản lưu cũ
+    document.getElementById("refreshBtn").addEventListener("click", () => {
+      try {
+        const u = new URL(location.href);
+        u.searchParams.set("r", Date.now());
+        location.replace(u.toString());
+      } catch (e) { location.reload(); }
+    });
 
     function applyTheme(theme) {
       const valid = ["paper", "blue-white", "dark-blue"];
