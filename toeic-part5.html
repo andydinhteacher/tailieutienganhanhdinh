@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TOEIC Part 5 ETS 2023 – 10 đề online miễn phí | Mr. Anh Đinh</title>
-  <meta name="description" content="10 đề TOEIC Part 5 (ETS 2023) làm online miễn phí trên Azota, mỗi đề 30 câu – 20 phút. Mr. Anh Đinh, TOEIC 955/990." />
-  <meta property="og:title" content="TOEIC Part 5 ETS 2023 – 10 đề online miễn phí" />
+  <title>TOEIC Part 5 – 20 đề online miễn phí (bộ 12-2026 + ETS 2023) | Mr. Anh Đinh</title>
+  <meta name="description" content="20 đề TOEIC Part 5 làm online miễn phí trên Azota: bộ mới 12-2026 by Anh Đinh và bộ ETS 2023. Mr. Anh Đinh, TOEIC 955/990." />
+  <meta property="og:title" content="TOEIC Part 5 – 20 đề online miễn phí | Mr. Anh Đinh" />
   <meta property="og:description" content="Mỗi đề 30 câu – 20 phút, làm ngay trên điện thoại, có chấm điểm. Mr. Anh Đinh – TOEIC 955/990." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#4338ca" />
@@ -37,6 +37,11 @@
     .bar { height: 8px; background: rgba(255,255,255,.25); border-radius: 999px; overflow: hidden; }
     .bar > i { display: block; height: 100%; width: 0; background: #fde047; border-radius: 999px; transition: width .3s; }
     .reset { background: none; border: 0; color: #e0e7ff; font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; padding: 0; }
+    .sets { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
+    .set-btn { font: inherit; font-size: 14px; font-weight: 700; padding: 9px 14px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink2); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .set-btn.active { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+    .set-btn .new { font-size: 11px; font-weight: 800; background: var(--rose); color: #fff; padding: 1px 6px; border-radius: 6px; }
+    .set-btn.active .new { background: #fde047; color: #78350f; }
     h2 { font-size: 17px; margin: 22px 0 10px; }
     .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
     @media (min-width: 640px) { .grid { grid-template-columns: repeat(5, 1fr); } h1 { font-size: 32px; } .wrap { padding: 24px; } }
@@ -74,8 +79,8 @@
 
     <section class="hero">
       <span class="tag">Miễn phí · Mr. Anh Đinh – TOEIC 955/990</span>
-      <h1>TOEIC Part 5 <span class="y">ETS 2023</span><br>10 đề làm online</h1>
-      <p class="sub">Luyện Incomplete Sentences ngay trên điện thoại, có chấm điểm tự động.</p>
+      <h1>TOEIC Part 5 <span class="y" id="heroSet">12-2026</span><br>10 đề làm online</h1>
+      <p class="sub">20 đề Incomplete Sentences, làm ngay trên điện thoại, có chấm điểm tự động.</p>
       <div class="facts">
         <span class="fact">📝 30 câu / đề</span>
         <span class="fact">⏱ 20 phút / đề</span>
@@ -87,7 +92,8 @@
       </div>
     </section>
 
-    <h2>Chọn đề để bắt đầu</h2>
+    <div class="sets" id="setTabs"></div>
+    <h2 id="gridTitle">Chọn đề để bắt đầu</h2>
     <div class="grid" id="testGrid"></div>
 
     <h2>Cách làm bài</h2>
@@ -114,31 +120,69 @@
   </div>
 
   <script>
-    const TESTS = [
-      "https://azota.vn/de-thi/smvh3e",
-      "https://azota.vn/de-thi/vklfta",
-      "https://azota.vn/de-thi/vgzikq",
-      "https://azota.vn/de-thi/smlq8x",
-      "https://azota.vn/de-thi/9h6vnj",
-      "https://azota.vn/de-thi/fcxppt",
-      "https://azota.vn/de-thi/bl4fc0",
-      "https://azota.vn/de-thi/znfb6a",
-      "https://azota.vn/de-thi/mizspi",
-      "https://azota.vn/de-thi/jffa1w"
+    // Thêm bộ mới: đặt lên đầu danh sách
+    const SETS = [
+      { id: "dec2026", label: "Bộ 12-2026", hero: "12-2026", name: "Part 5 12-2026 by Anh Đinh", isNew: true, tests: [
+        "https://azota.vn/de-thi/cmabpv",
+        "https://azota.vn/de-thi/ay02om",
+        "https://azota.vn/de-thi/a7ujqt",
+        "https://azota.vn/de-thi/1dhggv",
+        "https://azota.vn/de-thi/tqotgq",
+        "https://azota.vn/de-thi/72dsm8",
+        "https://azota.vn/de-thi/jcshgm",
+        "https://azota.vn/de-thi/e9c1sj",
+        "https://azota.vn/de-thi/zoqdkx",
+        "https://azota.vn/de-thi/bulb3k"
+      ]},
+      { id: "ets2023", label: "Bộ ETS 2023", hero: "ETS 2023", name: "TOEIC Part 5 ETS 2023", isNew: false, tests: [
+        "https://azota.vn/de-thi/smvh3e",
+        "https://azota.vn/de-thi/vklfta",
+        "https://azota.vn/de-thi/vgzikq",
+        "https://azota.vn/de-thi/smlq8x",
+        "https://azota.vn/de-thi/9h6vnj",
+        "https://azota.vn/de-thi/fcxppt",
+        "https://azota.vn/de-thi/bl4fc0",
+        "https://azota.vn/de-thi/znfb6a",
+        "https://azota.vn/de-thi/mizspi",
+        "https://azota.vn/de-thi/jffa1w"
+      ]}
     ];
-    const KEY = "toeic_p5_ets2023_done";
+    let current = SETS[0];
+    try {
+      const want = new URLSearchParams(location.search).get("set");
+      const found = SETS.find(x => x.id === want);
+      if (found) current = found;
+    } catch (e) {}
+    // Giữ khóa cũ cho bộ ETS 2023 để không mất tiến độ đã lưu
+    const keyOf = set => set.id === "ets2023" ? "toeic_p5_ets2023_done" : "toeic_p5_" + set.id + "_done";
 
     function loadDone() {
-      try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch (e) { return new Set(); }
+      try { return new Set(JSON.parse(localStorage.getItem(keyOf(current)) || "[]")); } catch (e) { return new Set(); }
     }
     function saveDone(set) {
-      try { localStorage.setItem(KEY, JSON.stringify([...set])); } catch (e) {}
+      try { localStorage.setItem(keyOf(current), JSON.stringify([...set])); } catch (e) {}
     }
     let done = loadDone();
 
+    function renderTabs() {
+      document.getElementById("setTabs").innerHTML = SETS.map(x =>
+        `<button type="button" class="set-btn${x.id === current.id ? " active" : ""}" data-set="${x.id}">${x.label}${x.isNew ? ' <span class="new">Mới</span>' : ""}</button>`
+      ).join("");
+      document.getElementById("heroSet").textContent = current.hero;
+      document.getElementById("gridTitle").textContent = `${current.name} – chọn đề để bắt đầu`;
+    }
+    document.getElementById("setTabs").addEventListener("click", e => {
+      const b = e.target.closest("[data-set]");
+      if (!b || b.dataset.set === current.id) return;
+      current = SETS.find(x => x.id === b.dataset.set);
+      done = loadDone();
+      try { const u = new URL(location.href); u.searchParams.set("set", current.id); history.replaceState(null, "", u); } catch (err) {}
+      renderTabs(); render();
+    });
+
     function render() {
       const grid = document.getElementById("testGrid");
-      grid.innerHTML = TESTS.map((url, i) => {
+      grid.innerHTML = current.tests.map((url, i) => {
         const n = i + 1, isDone = done.has(n);
         return `<a class="test${isDone ? " done" : ""}" href="${url}" target="_blank" rel="noopener noreferrer" data-n="${n}">
           <span class="check">✓</span>
@@ -147,8 +191,8 @@
           <span class="go">${isDone ? "Đã làm · làm lại" : "Làm bài →"}</span>
         </a>`;
       }).join("");
-      document.getElementById("progressText").textContent = `Đã làm ${done.size}/${TESTS.length} đề`;
-      document.getElementById("progressBar").style.width = (done.size / TESTS.length * 100) + "%";
+      document.getElementById("progressText").textContent = `Đã làm ${done.size}/${current.tests.length} đề`;
+      document.getElementById("progressBar").style.width = (done.size / current.tests.length * 100) + "%";
     }
 
     document.getElementById("testGrid").addEventListener("click", e => {
@@ -158,7 +202,7 @@
       done.add(n); saveDone(done);
       try {
         if (window.goatcounter && window.goatcounter.count) {
-          window.goatcounter.count({ path: "toeic-p5-test-" + n, title: "TOEIC Part 5 ETS 2023 Test " + n, event: true });
+          window.goatcounter.count({ path: "toeic-p5-" + current.id + "-test-" + n, title: current.name + " Test " + n, event: true });
         }
       } catch (err) {}
       setTimeout(render, 150);
@@ -168,6 +212,7 @@
       done = new Set(); saveDone(done); render();
     });
 
+    renderTabs();
     render();
   </script>
   <!-- GoatCounter -->
