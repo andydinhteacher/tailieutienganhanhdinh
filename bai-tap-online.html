@@ -90,8 +90,8 @@
 
     <section class="hero">
       <span class="tag">Miễn phí · Thầy Anh Đinh tặng học sinh</span>
-      <h1>Bài tập online<br><span class="y" id="heroLevel">Lớp 9</span></h1>
-      <p class="sub" id="heroSub">Ôn tập theo từng Unit, làm ngay trên điện thoại, chấm điểm tự động.</p>
+      <h1>Bài tập online<br><span class="y">miễn phí</span></h1>
+      <p class="sub" id="heroSub">Chọn lớp của em, ôn tập theo từng Unit, làm ngay trên điện thoại, chấm điểm tự động.</p>
       <div class="facts">
         <span class="fact">📱 Không cần tài khoản</span>
         <span class="fact">✅ Chấm điểm ngay</span>
@@ -103,7 +103,8 @@
       </div>
     </section>
 
-    <div class="sets" id="levelTabs"></div>
+    <h2 style="margin-bottom:0">Chọn lớp</h2>
+    <div class="sets" id="levelTabs" style="margin-top:10px"></div>
     <div id="groups"></div>
 
     <h2>Cách làm bài</h2>
@@ -162,15 +163,15 @@
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
     function render() {
-      document.getElementById("levelTabs").innerHTML = LEVELS.length > 1 ? LEVELS.map(x =>
+      document.getElementById("levelTabs").innerHTML = LEVELS.map(x =>
         `<button type="button" class="set-btn${x.id === current.id ? " active" : ""}" data-level="${x.id}">${esc(x.label)}${x.groups.some(g => g.isNew) ? ' <span class="new">Mới</span>' : ""}</button>`
-      ).join("") : "";
-      document.getElementById("heroLevel").textContent = current.hero;
+      ).join("");
       document.getElementById("upsellBtn").href = "./?q=" + encodeURIComponent(current.upsellQ || "");
 
       const all = current.groups.flatMap(g => g.items);
       const doneCount = all.filter(it => done.has(it.url)).length;
-      document.getElementById("progressText").textContent = `Đã làm ${doneCount}/${all.length} bài`;
+      document.title = `Bài tập online miễn phí – ${current.label} | Mr. Anh Đinh`;
+      document.getElementById("progressText").textContent = `${current.hero}: đã làm ${doneCount}/${all.length} bài`;
       document.getElementById("progressBar").style.width = (all.length ? doneCount / all.length * 100 : 0) + "%";
 
       document.getElementById("groups").innerHTML = current.groups.map(g => `
