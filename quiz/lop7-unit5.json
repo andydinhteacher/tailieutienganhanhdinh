@@ -1,0 +1,380 @@
+{
+ "id": "lop7-unit5",
+ "title": "Unit 5: Food and Drink",
+ "grade": "7",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 2.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "broth",
+      "pot",
+      "bottle",
+      "tofu"
+     ],
+     "a": 3,
+     "ex": "\"tofu\" /ˈtəʊfuː/ có chữ \"o\" đọc là /əʊ/. Các từ \"bottle\" /ˈbɒtl/, \"broth\" /brɒθ/, \"pot\" /pɒt/ có chữ \"o\" đọc là /ɒ/.",
+     "u": "o"
+    },
+    {
+     "q": "",
+     "opts": [
+      "pancakes",
+      "lemonade",
+      "snack",
+      "can"
+     ],
+     "a": 1,
+     "ex": "\"lemonade\" /ˌleməˈneɪd/ có chữ \"a\" đọc là /eɪ/. Các từ \"snack\" /snæk/, \"can\" /kæn/, \"pancakes\" /ˈpænkeɪks/ có chữ \"a\" được gạch chân đọc là /æ/.",
+     "u": "a"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 3 to 4.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "prepare",
+      "menu",
+      "recipe",
+      "butter"
+     ],
+     "a": 0,
+     "ex": "\"prepare\" /prɪˈpeə/ là động từ, nhấn âm tiết thứ hai. Các danh từ \"recipe\" /ˈresəpi/, \"butter\" /ˈbʌtə/, \"menu\" /ˈmenjuː/ nhấn âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "enjoy",
+      "pancake",
+      "provide",
+      "contain"
+     ],
+     "a": 1,
+     "ex": "\"pancake\" /ˈpænkeɪk/ là danh từ, nhấn âm tiết thứ nhất. Các động từ \"enjoy\" /ɪnˈdʒɔɪ/, \"provide\" /prəˈvaɪd/, \"contain\" /kənˈteɪn/ nhấn âm tiết thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 5 to 10.",
+   "qs": [
+    {
+     "q": "We'd like rice with some pork cooked in fish ______.",
+     "opts": [
+      "tea",
+      "sauce",
+      "soup",
+      "juice"
+     ],
+     "a": 1,
+     "ex": "Món thịt kho nấu với nước mắm, tiếng Anh là \"fish sauce\" (nước mắm). Các từ \"soup\", \"juice\", \"tea\" không tạo thành cụm phù hợp."
+    },
+    {
+     "q": "Canh is a kind of Vietnamese ______. We often have it with rice.",
+     "opts": [
+      "dessert",
+      "fruit",
+      "soup",
+      "drink"
+     ],
+     "a": 2,
+     "ex": "Canh là món nước ăn kèm với cơm, nên là một loại \"soup\" (súp, canh). \"dessert\" là món tráng miệng, \"drink\" là đồ uống, \"fruit\" là trái cây."
+    },
+    {
+     "q": "How many ______ of winter melon juice would you like?",
+     "opts": [
+      "cans",
+      "kilos",
+      "grams",
+      "slices"
+     ],
+     "a": 0,
+     "ex": "Nước bí đao được đựng trong lon, nên dùng \"cans\" (lon) với \"How many\". \"kilos\", \"slices\", \"grams\" không dùng để đếm đồ uống đóng lon."
+    },
+    {
+     "q": "Its main ______ are rice noodles and slices of beef or chicken.",
+     "opts": [
+      "recipes",
+      "ingredients",
+      "meals",
+      "menus"
+     ],
+     "a": 1,
+     "ex": "Bánh phở và thịt bò hoặc gà là nguyên liệu chính của phở, nên chọn \"ingredients\" (nguyên liệu). \"recipes\" là công thức, \"meals\" là bữa ăn, \"menus\" là thực đơn."
+    },
+    {
+     "q": "People enjoy pho at all times of the day, even for a late night ______.",
+     "opts": [
+      "broth",
+      "ingredient",
+      "recipe",
+      "snack"
+     ],
+     "a": 3,
+     "ex": "\"snack\" là bữa ăn nhẹ; cụm \"a late night snack\" nghĩa là bữa ăn khuya. \"broth\" là nước dùng, không phải một bữa ăn."
+    },
+    {
+     "q": "We need two ______ of cold water for the pancakes.",
+     "opts": [
+      "slices",
+      "loaves",
+      "tablespoons",
+      "pieces"
+     ],
+     "a": 2,
+     "ex": "Đơn vị đo chất lỏng trong công thức nấu ăn là \"tablespoons\" (thìa canh). \"slices\", \"pieces\", \"loaves\" không dùng với nước."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 11 to 16.",
+   "qs": [
+    {
+     "q": "There are ______ cars in our city. Too many. I don't like it.",
+     "opts": [
+      "much",
+      "a lot of",
+      "some",
+      "any"
+     ],
+     "a": 1,
+     "ex": "Câu sau \"Too many\" cho thấy số lượng rất nhiều, nên dùng \"a lot of\". \"much\" không dùng với danh từ đếm được số nhiều, \"any\" không dùng trong câu khẳng định này."
+    },
+    {
+     "q": "Put ______ sugar in my tea. But not too much.",
+     "opts": [
+      "any",
+      "some",
+      "many",
+      "a lot of"
+     ],
+     "a": 1,
+     "ex": "\"But not too much\" (nhưng đừng quá nhiều) nên chỉ cần \"some\" (một ít). \"many\" không dùng với danh từ không đếm được \"sugar\"."
+    },
+    {
+     "q": "There aren't ______ biscuits on the plate.",
+     "opts": [
+      "some",
+      "much",
+      "a lot",
+      "any"
+     ],
+     "a": 3,
+     "ex": "Câu phủ định với danh từ đếm được số nhiều dùng \"any\". \"much\" dùng cho danh từ không đếm được, \"a lot\" thiếu \"of\"."
+    },
+    {
+     "q": "______ water do you drink every day?",
+     "opts": [
+      "How many",
+      "How long",
+      "How much",
+      "How often"
+     ],
+     "a": 2,
+     "ex": "\"water\" là danh từ không đếm được nên hỏi số lượng bằng \"How much\". \"How many\" dùng với danh từ đếm được số nhiều."
+    },
+    {
+     "q": "______ spring rolls did your mother cook last month?",
+     "opts": [
+      "How often",
+      "How many",
+      "How much",
+      "How long"
+     ],
+     "a": 1,
+     "ex": "\"spring rolls\" là danh từ đếm được số nhiều nên hỏi số lượng bằng \"How many\". \"How often\" hỏi tần suất, \"How long\" hỏi thời gian."
+    },
+    {
+     "q": "There are ______ trees in our village, so the air here is very fresh.",
+     "opts": [
+      "much",
+      "any",
+      "a little",
+      "a lot of"
+     ],
+     "a": 3,
+     "ex": "\"trees\" là danh từ đếm được số nhiều trong câu khẳng định, nhiều cây nên không khí trong lành, vì vậy dùng \"a lot of\". \"much\" và \"a little\" chỉ đi với danh từ không đếm được."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 17 to 19.",
+   "qs": [
+    {
+     "q": "Mark: \"How much is a bottle of mineral water?\" – Mi: \"______\"",
+     "opts": [
+      "I'd like two bottles.",
+      "There are five bottles.",
+      "It's very cold.",
+      "It's 5,000 dong."
+     ],
+     "a": 3,
+     "ex": "Câu hỏi \"How much is …?\" hỏi giá tiền, nên trả lời bằng giá: \"It's 5,000 dong.\" Các câu còn lại không nói về giá."
+    },
+    {
+     "q": "A: \"______\" – B: \"They're 50,000 dong.\"",
+     "opts": [
+      "How many apples do you want?",
+      "Where can I buy apples?",
+      "How much are two kilos of apples?",
+      "How much is a kilo of apples?"
+     ],
+     "a": 2,
+     "ex": "Câu trả lời \"They're 50,000 dong\" nói giá của một thứ số nhiều, nên câu hỏi là \"How much are two kilos of apples?\". Câu \"How much is a kilo …?\" phải được trả lời bằng \"It's …\"."
+    },
+    {
+     "q": "Waiter: \"Would you like anything to drink?\" – Mark's mum: \"______\"",
+     "opts": [
+      "Mineral water for me, please.",
+      "No, I don't like eating.",
+      "Yes, I'd like some rice.",
+      "It's 10,000 dong."
+     ],
+     "a": 0,
+     "ex": "Người phục vụ hỏi khách muốn uống gì, nên trả lời bằng đồ uống: \"Mineral water for me, please.\" \"rice\" là đồ ăn, còn giá tiền không liên quan."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct form of the word in brackets to complete each of the following sentences from 20 to 23.",
+   "qs": [
+    {
+     "q": "The meat served with pho is ______ and cut into thin slices. (bone)",
+     "opts": [
+      "boneless",
+      "bony",
+      "bones",
+      "bone"
+     ],
+     "a": 0,
+     "ex": "Sau \"is\" cần tính từ; thịt ăn kèm phở đã được lọc xương, nên dùng \"boneless\" (không có xương). \"bony\" nghĩa là nhiều xương, trái nghĩa."
+    },
+    {
+     "q": "Pho has a very ______ taste. (special)",
+     "opts": [
+      "specialise",
+      "speciality",
+      "special",
+      "specially"
+     ],
+     "a": 2,
+     "ex": "Sau trạng từ \"very\" và trước danh từ \"taste\" cần tính từ \"special\" (đặc biệt). \"specially\" là trạng từ, \"speciality\" là danh từ, \"specialise\" là động từ."
+    },
+    {
+     "q": "Minh is very ______. He has got a lot of friends. (popular)",
+     "opts": [
+      "popular",
+      "popularly",
+      "popularise",
+      "popularity"
+     ],
+     "a": 0,
+     "ex": "Sau \"is very\" cần tính từ \"popular\" (được yêu mến). Minh có nhiều bạn nên được nhiều người yêu quý."
+    },
+    {
+     "q": "Linh is very ______. She has got lots of homework. (busy)",
+     "opts": [
+      "busy",
+      "business",
+      "busier",
+      "busily"
+     ],
+     "a": 0,
+     "ex": "Sau \"is very\" cần tính từ nguyên dạng \"busy\" (bận rộn). \"business\" là danh từ, \"busily\" là trạng từ, \"busier\" là so sánh hơn nên không đi với \"very\"."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the words or phrases to make a complete sentence in each of the following questions from 24 to 27.",
+   "qs": [
+    {
+     "q": "(a) of rice.\n(b) the best kind\n(c) The rice noodles\n(d) from\n(e) are made",
+     "opts": [
+      "a - e - b - d - c",
+      "c - d - e - b - a",
+      "c - e - d - b - a",
+      "c - e - d - a - b"
+     ],
+     "a": 2,
+     "ex": "Câu hoàn chỉnh: The rice noodles are made from the best kind of rice. (Bánh phở được làm từ loại gạo ngon nhất.) Câu bị động \"be made from\": được làm từ."
+    },
+    {
+     "q": "(a) in Viet Nam.\n(b) the most common\n(c) one of\n(d) dishes\n(e) Pho is",
+     "opts": [
+      "e - c - b - d - a",
+      "e - b - c - d - a",
+      "e - c - b - a - d",
+      "e - d - b - a - c"
+     ],
+     "a": 0,
+     "ex": "Câu hoàn chỉnh: Pho is one of the most common dishes in Viet Nam. (Phở là một trong những món ăn phổ biến nhất ở Việt Nam.) Cấu trúc \"one of the + so sánh nhất + danh từ số nhiều\"."
+    },
+    {
+     "q": "(a) they often\n(b) and\n(c) green tea.\n(d) have some fruit\n(e) After dinner,",
+     "opts": [
+      "a - e - d - b - c",
+      "e - b - c - a - d",
+      "e - a - d - b - c",
+      "b - a - d - e - c"
+     ],
+     "a": 2,
+     "ex": "Câu hoàn chỉnh: After dinner, they often have some fruit and green tea. (Sau bữa tối, họ thường ăn một ít trái cây và uống trà xanh.)"
+    },
+    {
+     "q": "(a) Lunch is\n(b) his area.\n(c) of the day\n(d) the main meal\n(e) in",
+     "opts": [
+      "a - d - c - e - b",
+      "d - a - c - b - e",
+      "b - a - c - e - d",
+      "a - d - e - c - b"
+     ],
+     "a": 0,
+     "ex": "Câu hoàn chỉnh: Lunch is the main meal of the day in his area. (Bữa trưa là bữa chính trong ngày ở vùng của bạn ấy.)"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the sentence that is closest in meaning to the given sentence in each of the following questions from 28 to 30.",
+   "qs": [
+    {
+     "q": "His mum doesn't let her children drink juice during dinner.",
+     "opts": [
+      "His mum doesn't allow her children drink juice during dinner.",
+      "His mum doesn't allow her children drinking juice during dinner.",
+      "His mum doesn't allow to her children drink juice during dinner.",
+      "His mum doesn't allow her children to drink juice during dinner."
+     ],
+     "a": 3,
+     "ex": "\"let somebody do something\" đồng nghĩa với \"allow somebody to do something\" (cho phép ai làm gì). Sau \"allow + tân ngữ\" phải dùng \"to V\"."
+    },
+    {
+     "q": "Let's try some canh.",
+     "opts": [
+      "Let's to try some canh.",
+      "How about trying some canh?",
+      "How about try some canh?",
+      "Why don't we trying some canh?"
+     ],
+     "a": 1,
+     "ex": "\"Let's + V nguyên mẫu\" viết lại bằng \"How about + V-ing?\": \"How about trying some canh?\". \"Why don't we\" và \"Let's\" đi với động từ nguyên mẫu không \"to\"."
+    },
+    {
+     "q": "What is the price of a glass of milk?",
+     "opts": [
+      "How many glasses of milk are there?",
+      "How often do you drink a glass of milk?",
+      "How much milk is in the glass?",
+      "How much is a glass of milk?"
+     ],
+     "a": 3,
+     "ex": "\"What is the price of …?\" hỏi giá tiền, đồng nghĩa với \"How much is …?\". Các câu còn lại hỏi số lượng hoặc tần suất."
+    }
+   ]
+  }
+ ]
+}

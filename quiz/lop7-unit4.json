@@ -1,0 +1,380 @@
+{
+ "id": "lop7-unit4",
+ "title": "Unit 4: Music and Arts",
+ "grade": "7",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 2.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "actress",
+      "painter",
+      "talented",
+      "gallery"
+     ],
+     "a": 1,
+     "ex": "\"painter\" /ˈpeɪntə/ có chữ \"a\" đọc là /eɪ/. Các từ \"gallery\" /ˈɡæləri/, \"actress\" /ˈæktrəs/, \"talented\" /ˈtæləntɪd/ có chữ \"a\" đọc là /æ/.",
+     "u": "a"
+    },
+    {
+     "q": "",
+     "opts": [
+      "museum",
+      "music",
+      "musician",
+      "puppet"
+     ],
+     "a": 3,
+     "ex": "\"puppet\" /ˈpʌpɪt/ có chữ \"u\" đọc là /ʌ/. Các từ \"music\" /ˈmjuːzɪk/, \"musician\" /mjuˈzɪʃn/, \"museum\" /mjuˈziːəm/ có chữ \"u\" đọc là /ju/.",
+     "u": "u"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 3 to 4.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "artist",
+      "painter",
+      "concert",
+      "perform"
+     ],
+     "a": 3,
+     "ex": "\"perform\" /pəˈfɔːm/ là động từ, trọng âm rơi vào âm tiết thứ hai. Các danh từ \"painter\", \"concert\", \"artist\" đều nhấn âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "prefer",
+      "compose",
+      "perform",
+      "landscape"
+     ],
+     "a": 3,
+     "ex": "\"landscape\" /ˈlændskeɪp/ là danh từ, nhấn âm tiết thứ nhất. Các động từ \"compose\" /kəmˈpəʊz/, \"perform\" /pəˈfɔːm/, \"prefer\" /prɪˈfɜː/ đều nhấn âm tiết thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 5 to 10.",
+   "qs": [
+    {
+     "q": "Van Cao was a great Vietnamese ______. He was also a painter and poet.",
+     "opts": [
+      "scientist",
+      "composer",
+      "director",
+      "actress"
+     ],
+     "a": 1,
+     "ex": "Văn Cao là nhạc sĩ, người sáng tác ca khúc, nên dùng \"composer\" (nhà soạn nhạc). \"actress\" là nữ diễn viên, không hợp với \"He\"; \"scientist\" là nhà khoa học, \"director\" là đạo diễn."
+    },
+    {
+     "q": "The orchestra will perform its final ______ of the season tomorrow.",
+     "opts": [
+      "portrait",
+      "gallery",
+      "concert",
+      "drawing"
+     ],
+     "a": 2,
+     "ex": "Dàn nhạc (\"orchestra\") biểu diễn (\"perform\") một buổi hòa nhạc, nên chọn \"concert\". Các từ \"portrait\" (chân dung), \"gallery\" (phòng tranh), \"drawing\" (bức vẽ) không đi với \"perform\"."
+    },
+    {
+     "q": "The little girl's ______ of her kitten shows a lot of talent.",
+     "opts": [
+      "concert",
+      "drawing",
+      "composer",
+      "orchestra"
+     ],
+     "a": 1,
+     "ex": "Cô bé vẽ chú mèo con, nên dùng \"drawing\" (bức vẽ). Cụm \"a drawing of something\" nghĩa là bức vẽ về cái gì."
+    },
+    {
+     "q": "Nick wants to go to a(n) ______ next weekend to see some paintings.",
+     "opts": [
+      "art gallery",
+      "puppet theatre",
+      "music festival",
+      "concert hall"
+     ],
+     "a": 0,
+     "ex": "Muốn xem tranh (\"to see some paintings\") thì đến phòng trưng bày nghệ thuật \"art gallery\". \"concert hall\" là phòng hòa nhạc, \"puppet theatre\" là nhà hát múa rối, \"music festival\" là lễ hội âm nhạc."
+    },
+    {
+     "q": "Bac Ninh is famous for Quan Ho ______.",
+     "opts": [
+      "singing",
+      "painting",
+      "drawing",
+      "puppetry"
+     ],
+     "a": 0,
+     "ex": "Quan họ là một làn điệu dân ca nên đi với \"singing\" (hát). Cụm \"Quan Ho singing\" có trong bài Communication của Unit 4."
+    },
+    {
+     "q": "Music and dancing are ______: all of us must study them every week.",
+     "opts": [
+      "optional",
+      "talented",
+      "compulsory",
+      "artistic"
+     ],
+     "a": 2,
+     "ex": "Vế sau \"all of us must study them\" (tất cả phải học) cho biết môn học bắt buộc, nên chọn \"compulsory\". \"optional\" (tự chọn) có nghĩa ngược lại."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 11 to 16.",
+   "qs": [
+    {
+     "q": "This camera is not as expensive ______ I thought at first.",
+     "opts": [
+      "like",
+      "than",
+      "from",
+      "as"
+     ],
+     "a": 3,
+     "ex": "Cấu trúc so sánh không bằng: not as + tính từ + as. Câu đã có \"not as expensive\" nên chỗ trống cần \"as\"."
+    },
+    {
+     "q": "Her room is lovely. It is ______ a princess's room.",
+     "opts": [
+      "than",
+      "as",
+      "like",
+      "different"
+     ],
+     "a": 2,
+     "ex": "Dùng \"like\" + danh từ để nói cái gì giống cái gì: \"It is like a princess's room\" (Nó giống phòng của công chúa). \"as\" cần đi với tính từ (as … as), \"different\" phải có \"from\"."
+    },
+    {
+     "q": "You like folk songs; I like pop music. Your taste is different ______ mine.",
+     "opts": [
+      "of",
+      "from",
+      "like",
+      "as"
+     ],
+     "a": 1,
+     "ex": "Cụm cố định \"be different from\": khác với. Hai sở thích khác nhau nên \"Your taste is different from mine\"."
+    },
+    {
+     "q": "City life is busy, but country life is peaceful. → City life is not ______ country life.",
+     "opts": [
+      "as peaceful as",
+      "peaceful like",
+      "so peaceful from",
+      "peaceful as"
+     ],
+     "a": 0,
+     "ex": "Sau \"not\" dùng cấu trúc so sánh không bằng not as + tính từ + as. Câu có nghĩa cuộc sống thành phố không yên bình bằng cuộc sống nông thôn."
+    },
+    {
+     "q": "Painting portraits is ______ painting landscapes. They need different skills.",
+     "opts": [
+      "as different",
+      "the same",
+      "like as",
+      "different from"
+     ],
+     "a": 3,
+     "ex": "Câu sau nói hai việc cần kỹ năng khác nhau, nên dùng \"be different from\" (khác với). \"the same\" phải đi với \"as\", còn \"like as\" và \"as different\" sai cấu trúc."
+    },
+    {
+     "q": "Composer Hoang Long, ______ Pham Tuyen, wrote many good songs for children.",
+     "opts": [
+      "different from",
+      "like",
+      "as",
+      "the same"
+     ],
+     "a": 1,
+     "ex": "Cả hai nhạc sĩ đều viết nhiều bài hát hay cho thiếu nhi, nên dùng \"like\" (giống như). \"different from\" sai nghĩa, \"as\" và \"the same\" sai cấu trúc ở vị trí này."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 17 to 19.",
+   "qs": [
+    {
+     "q": "Nick: \"Which do you prefer, pop or folk music?\" – Nam: \"______\"",
+     "opts": [
+      "I prefer folk music. It has a better beat.",
+      "I'm listening to pop music now.",
+      "No, I don't listen to it.",
+      "Yes, I like it very much."
+     ],
+     "a": 0,
+     "ex": "Câu hỏi lựa chọn \"Which do you prefer, … or …?\" cần trả lời bằng cái mình thích hơn: \"I prefer folk music\". Không trả lời Yes/No cho câu hỏi Which."
+    },
+    {
+     "q": "A: \"Which do you like better, modern art or folk art?\" – B: \"______\"",
+     "opts": [
+      "I like modern art better.",
+      "I'm good at art.",
+      "Both of them are modern.",
+      "Yes, I do."
+     ],
+     "a": 0,
+     "ex": "Câu hỏi \"Which do you like better …?\" được trả lời bằng \"I like … better\". Câu \"Yes, I do\" không trả lời được câu hỏi lựa chọn."
+    },
+    {
+     "q": "Nick: \"Maybe we should go to an art gallery next weekend?\" – Trang: \"Sounds good, but ______\"",
+     "opts": [
+      "I prefer to going to the music festival at my school.",
+      "I'd prefer go to the music festival at my school.",
+      "I'd rather to go to the music festival at my school.",
+      "I'd prefer to go to the music festival at my school."
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"would prefer + to V\" dùng để nói mình thích làm việc khác hơn. \"I'd rather\" đi với động từ nguyên mẫu không \"to\", nên các cách viết còn lại đều sai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct form of the word in brackets to complete each of the following sentences from 20 to 23.",
+   "qs": [
+    {
+     "q": "My friend David is very talented. He plays three ______ instruments. (music)",
+     "opts": [
+      "musical",
+      "music",
+      "musician",
+      "musically"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"instruments\" cần một tính từ: \"musical instruments\" (nhạc cụ). \"musician\" là nhạc sĩ, \"musically\" là trạng từ."
+    },
+    {
+     "q": "Is water puppetry a ______ Vietnamese art form? (tradition)",
+     "opts": [
+      "traditions",
+      "traditionally",
+      "traditional",
+      "tradition"
+     ],
+     "a": 2,
+     "ex": "Sau mạo từ \"a\" và trước cụm danh từ \"Vietnamese art form\" cần tính từ \"traditional\" (truyền thống). Múa rối nước là loại hình nghệ thuật truyền thống của Việt Nam."
+    },
+    {
+     "q": "It was a ______ to listen to the musicians performing yesterday. (please)",
+     "opts": [
+      "pleased",
+      "please",
+      "pleasure",
+      "pleasant"
+     ],
+     "a": 2,
+     "ex": "Sau mạo từ \"a\" cần một danh từ: \"It was a pleasure to …\" (thật là niềm vui khi …). \"pleased\" và \"pleasant\" là tính từ, \"please\" là động từ."
+    },
+    {
+     "q": "We finally came to a ______. (decide)",
+     "opts": [
+      "decide",
+      "decision",
+      "decisive",
+      "decided"
+     ],
+     "a": 1,
+     "ex": "Sau mạo từ \"a\" cần danh từ; cụm \"come to a decision\" nghĩa là đi đến quyết định. \"decide\" là động từ, \"decisive\" và \"decided\" là tính từ."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the words or phrases to make a complete sentence in each of the following questions from 24 to 27.",
+   "qs": [
+    {
+     "q": "(a) I like\n(b) in my spare time.\n(c) and I often\n(d) classical music\n(e) play the piano",
+     "opts": [
+      "e - d - c - a - b",
+      "a - d - e - c - b",
+      "a - d - c - e - b",
+      "a - e - c - b - d"
+     ],
+     "a": 2,
+     "ex": "Câu hoàn chỉnh: I like classical music and I often play the piano in my spare time. (Tôi thích nhạc cổ điển và tôi thường chơi piano vào thời gian rảnh.)"
+    },
+    {
+     "q": "(a) we\n(b) should go\n(c) to an art gallery\n(d) Maybe\n(e) next weekend?",
+     "opts": [
+      "c - a - b - d - e",
+      "d - a - b - c - e",
+      "d - a - c - b - e",
+      "b - a - d - c - e"
+     ],
+     "a": 1,
+     "ex": "Câu hoàn chỉnh: Maybe we should go to an art gallery next weekend? (Có lẽ chúng ta nên đi phòng trưng bày nghệ thuật vào cuối tuần tới?) Động từ khuyết thiếu \"should\" đứng sau chủ ngữ \"we\", trạng ngữ thời gian đặt cuối câu."
+    },
+    {
+     "q": "(a) under the water\n(b) They used\n(c) the puppets.\n(d) strings\n(e) to control",
+     "opts": [
+      "b - d - a - e - c",
+      "a - d - e - b - c",
+      "c - d - a - e - b",
+      "a - d - b - e - c"
+     ],
+     "a": 0,
+     "ex": "Câu hoàn chỉnh: They used strings under the water to control the puppets. (Họ dùng dây dưới nước để điều khiển các con rối.) Cụm \"to control\" chỉ mục đích, đi trước tân ngữ \"the puppets\"."
+    },
+    {
+     "q": "(a) The school\n(b) every month.\n(c) a choir,\n(d) even has\n(e) and they perform",
+     "opts": [
+      "e - d - c - a - b",
+      "a - d - b - e - c",
+      "a - c - e - d - b",
+      "a - d - c - e - b"
+     ],
+     "a": 3,
+     "ex": "Câu hoàn chỉnh: The school even has a choir, and they perform every month. (Trường thậm chí còn có một dàn hợp xướng, và họ biểu diễn hằng tháng.)"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the sentence that is closest in meaning to the given sentence in each of the following questions from 28 to 30.",
+   "qs": [
+    {
+     "q": "Let's go to see the water puppet show this Saturday night.",
+     "opts": [
+      "Let's going to see the water puppet show this Saturday night.",
+      "How about go to see the water puppet show this Saturday night?",
+      "How about going to see the water puppet show this Saturday night?",
+      "Why don't we going to see the water puppet show this Saturday night?"
+     ],
+     "a": 2,
+     "ex": "\"Let's + V nguyên mẫu\" có thể viết lại bằng \"How about + V-ing?\" để rủ rê. Vì vậy \"How about going to see …?\" là đúng; \"Why don't we\" và \"Let's\" phải đi với động từ nguyên mẫu."
+    },
+    {
+     "q": "This picture is brighter than that picture.",
+     "opts": [
+      "That picture is not as bright as this picture.",
+      "That picture is as bright as this picture.",
+      "This picture is not as bright as that picture.",
+      "That picture is brighter than this picture."
+     ],
+     "a": 0,
+     "ex": "Bức tranh này sáng hơn bức kia, nghĩa là bức kia không sáng bằng bức này: \"That picture is not as bright as this picture.\" Các câu còn lại đảo hoặc sai nghĩa."
+    },
+    {
+     "q": "About 600 artists join the Lake Worth Street Painting Festival.",
+     "opts": [
+      "About 600 artists take care of the Lake Worth Street Painting Festival.",
+      "About 600 artists take part in the Lake Worth Street Painting Festival.",
+      "About 600 artists take place in the Lake Worth Street Painting Festival.",
+      "About 600 artists take part of the Lake Worth Street Painting Festival."
+     ],
+     "a": 1,
+     "ex": "\"join\" (tham gia) đồng nghĩa với cụm \"take part in\". \"take place\" là diễn ra, \"take care of\" là chăm sóc, còn \"take part of\" sai giới từ."
+    }
+   ]
+  }
+ ]
+}

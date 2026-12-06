@@ -1,0 +1,380 @@
+{
+ "id": "lop7-unit6",
+ "title": "Unit 6: A Visit to a School",
+ "grade": "7",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 2.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "intelligent",
+      "activity",
+      "gifted",
+      "library"
+     ],
+     "a": 3,
+     "ex": "\"library\" /ˈlaɪbrəri/ có chữ \"i\" đọc là /aɪ/. Các từ \"gifted\" /ˈɡɪftɪd/, \"intelligent\" /ɪnˈtelɪdʒənt/, \"activity\" /ækˈtɪvəti/ có chữ \"i\" đọc là /ɪ/.",
+     "u": "i"
+    },
+    {
+     "q": "",
+     "opts": [
+      "modern",
+      "Monday",
+      "project",
+      "chop"
+     ],
+     "a": 1,
+     "ex": "\"Monday\" /ˈmʌndeɪ/ có chữ \"o\" đọc là /ʌ/. Các từ \"modern\" /ˈmɒdn/, \"project\" /ˈprɒdʒekt/, \"chop\" /tʃɒp/ có chữ \"o\" đọc là /ɒ/.",
+     "u": "o"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 3 to 4.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "famous",
+      "library",
+      "student",
+      "attend"
+     ],
+     "a": 3,
+     "ex": "\"attend\" /əˈtend/ là động từ, nhấn âm tiết thứ hai. Các từ \"student\", \"library\", \"famous\" đều nhấn âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "forget",
+      "remind",
+      "garden",
+      "prepare"
+     ],
+     "a": 2,
+     "ex": "\"garden\" /ˈɡɑːdn/ là danh từ, nhấn âm tiết thứ nhất. Các động từ \"forget\" /fəˈɡet/, \"prepare\" /prɪˈpeə/, \"remind\" /rɪˈmaɪnd/ nhấn âm tiết thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 5 to 10.",
+   "qs": [
+    {
+     "q": "Binh Minh Lower Secondary School is for ______ students in the city.",
+     "opts": [
+      "gifted",
+      "outdoor",
+      "entrance",
+      "modern"
+     ],
+     "a": 0,
+     "ex": "Cụm \"gifted students\" nghĩa là học sinh năng khiếu. Các từ \"outdoor\" (ngoài trời), \"modern\" (hiện đại), \"entrance\" (đầu vào) không đi với \"students\" theo nghĩa này."
+    },
+    {
+     "q": "In order to study at Quoc Hoc - Hue, you have to pass a(n) ______.",
+     "opts": [
+      "gifted student",
+      "outdoor activity",
+      "entrance examination",
+      "school facility"
+     ],
+     "a": 2,
+     "ex": "Muốn vào học trường Quốc Học Huế phải vượt qua kỳ thi đầu vào, tiếng Anh là \"entrance examination\". Động từ \"pass\" (vượt qua) đi với một kỳ thi."
+    },
+    {
+     "q": "Our school has a lot of modern ______ such as computer rooms and a gym.",
+     "opts": [
+      "activities",
+      "students",
+      "facilities",
+      "examinations"
+     ],
+     "a": 2,
+     "ex": "Phòng máy tính và phòng thể dục là cơ sở vật chất của trường, nên chọn \"facilities\". Cụm \"modern facilities\" nghĩa là cơ sở vật chất hiện đại."
+    },
+    {
+     "q": "We learn how to use the Internet in the ______ twice a week.",
+     "opts": [
+      "school garden",
+      "gym",
+      "computer room",
+      "playground"
+     ],
+     "a": 2,
+     "ex": "Học cách sử dụng Internet thì ở phòng máy tính \"computer room\". \"gym\" là phòng thể dục, \"school garden\" là vườn trường, \"playground\" là sân chơi."
+    },
+    {
+     "q": "There are a lot of books, magazines, and newspapers in the ______.",
+     "opts": [
+      "gym",
+      "library",
+      "canteen",
+      "playground"
+     ],
+     "a": 1,
+     "ex": "Nơi có nhiều sách, tạp chí và báo là thư viện \"library\". \"canteen\" là căng tin, \"gym\" là phòng thể dục."
+    },
+    {
+     "q": "Our class usually waters the vegetables in the ______ on Friday afternoons.",
+     "opts": [
+      "computer room",
+      "school garden",
+      "staffroom",
+      "library"
+     ],
+     "a": 1,
+     "ex": "Tưới rau (\"waters the vegetables\") thì phải ở vườn trường \"school garden\". \"staffroom\" là phòng giáo viên."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 11 to 16.",
+   "qs": [
+    {
+     "q": "In England, schools usually start ______ 9 a.m.",
+     "opts": [
+      "at",
+      "on",
+      "during",
+      "in"
+     ],
+     "a": 0,
+     "ex": "Dùng \"at\" trước giờ cụ thể: \"at 9 a.m.\". \"in\" dùng cho tháng, năm, buổi; \"on\" dùng cho ngày, thứ."
+    },
+    {
+     "q": "The school year usually begins ______ September 5th every year.",
+     "opts": [
+      "on",
+      "at",
+      "in",
+      "during"
+     ],
+     "a": 0,
+     "ex": "Trước ngày tháng cụ thể (\"September 5th\") dùng \"on\". Nếu chỉ có tháng thì mới dùng \"in\"."
+    },
+    {
+     "q": "They built our school a long time ago, maybe ______ 1990.",
+     "opts": [
+      "on",
+      "in",
+      "at",
+      "for"
+     ],
+     "a": 1,
+     "ex": "Trước năm (\"1990\") dùng giới từ \"in\". \"for\" đi với khoảng thời gian, không đi với một năm cụ thể."
+    },
+    {
+     "q": "Her classroom is ______ the third floor of that building.",
+     "opts": [
+      "on",
+      "at",
+      "under",
+      "in"
+     ],
+     "a": 0,
+     "ex": "Dùng \"on\" với tầng nhà: \"on the third floor\" (trên tầng ba)."
+    },
+    {
+     "q": "When I'm at school, my parents are ______ work.",
+     "opts": [
+      "to",
+      "on",
+      "at",
+      "in"
+     ],
+     "a": 2,
+     "ex": "Cụm cố định \"at work\" nghĩa là đang ở chỗ làm, giống \"at school\", \"at home\"."
+    },
+    {
+     "q": "The most beautiful posters are ______ the wall of the staffroom.",
+     "opts": [
+      "at",
+      "under",
+      "in",
+      "on"
+     ],
+     "a": 3,
+     "ex": "Dùng \"on\" cho vật nằm trên bề mặt: \"on the wall\" (trên tường)."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 17 to 19.",
+   "qs": [
+    {
+     "q": "Mi: \"Would you like to go with us to Binh Minh Lower Secondary School?\" – Phong: \"Sounds great! ______\"",
+     "opts": [
+      "You're welcome.",
+      "Can you tell me more?",
+      "No, thanks.",
+      "I don't want to go."
+     ],
+     "a": 1,
+     "ex": "Phong đã đồng ý (\"Sounds great!\") và muốn biết thêm chi tiết, nên hỏi \"Can you tell me more?\". Các câu từ chối mâu thuẫn với \"Sounds great!\"."
+    },
+    {
+     "q": "A: \"I'm going to show them the school library.\" – B: \"Sounds good. ______\" – A: \"I want them to see our learning resources.\"",
+     "opts": [
+      "Can you tell me why?",
+      "Can you tell me how?",
+      "Where is it?",
+      "When will you go?"
+     ],
+     "a": 0,
+     "ex": "Câu trả lời của A nêu lý do (\"I want them to see …\"), nên B đã hỏi lý do: \"Can you tell me why?\". \"how\" hỏi cách thức, \"where\" hỏi nơi chốn, \"when\" hỏi thời gian."
+    },
+    {
+     "q": "Phong: \"Can you tell me more?\" – Mi: \"______\"",
+     "opts": [
+      "No, thanks.",
+      "I'm sorry to hear that.",
+      "That's right.",
+      "We'll leave at 7 a.m. My friends David and Nick are coming too."
+     ],
+     "a": 3,
+     "ex": "Phong muốn biết thêm chi tiết, nên Mi cung cấp thông tin: giờ khởi hành và những người đi cùng. Các câu còn lại không đưa thêm thông tin."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct form of the word in brackets to complete each of the following sentences from 20 to 23.",
+   "qs": [
+    {
+     "q": "Nowadays, the school is for gifted students. They are ______ and study hard. (intelligence)",
+     "opts": [
+      "intelligent",
+      "intelligently",
+      "intellect",
+      "intelligence"
+     ],
+     "a": 0,
+     "ex": "Sau \"are\" và nối với \"study hard\" bằng \"and\" cần tính từ \"intelligent\" (thông minh). \"intelligence\" và \"intellect\" là danh từ, \"intelligently\" là trạng từ."
+    },
+    {
+     "q": "The school is one of the largest and most ______ schools in Viet Nam. (beauty)",
+     "opts": [
+      "beautify",
+      "beautiful",
+      "beautifully",
+      "beauty"
+     ],
+     "a": 1,
+     "ex": "Sau \"most\" và trước danh từ \"schools\" cần tính từ dài ở dạng so sánh nhất: \"most beautiful\". \"beautifully\" là trạng từ, \"beautify\" là động từ."
+    },
+    {
+     "q": "Students in my school take part in many outdoor ______ during the school year. (active)",
+     "opts": [
+      "active",
+      "actively",
+      "activities",
+      "activity"
+     ],
+     "a": 2,
+     "ex": "Sau \"many\" và tính từ \"outdoor\" cần danh từ số nhiều \"activities\" (các hoạt động). \"activity\" là số ít nên không đi với \"many\"."
+    },
+    {
+     "q": "He finds his studies and outdoor activities ______. (enjoy)",
+     "opts": [
+      "enjoy",
+      "enjoyable",
+      "enjoyably",
+      "enjoyment"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"find + tân ngữ + tính từ\" (thấy cái gì như thế nào), nên cần tính từ \"enjoyable\" (thú vị). \"enjoyment\" là danh từ, \"enjoyably\" là trạng từ."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct arrangement of the words or phrases to make a complete sentence in each of the following questions from 24 to 27.",
+   "qs": [
+    {
+     "q": "(a) in Hue.\n(b) of\n(c) on the bank\n(d) It is\n(e) the Huong River,",
+     "opts": [
+      "a - c - b - e - d",
+      "d - c - b - e - a",
+      "c - d - b - e - a",
+      "d - a - b - e - c"
+     ],
+     "a": 1,
+     "ex": "Câu hoàn chỉnh: It is on the bank of the Huong River, in Hue. (Trường nằm bên bờ sông Hương, ở Huế.)"
+    },
+    {
+     "q": "(a) to enter\n(b) the school.\n(c) pass\n(d) an entrance exam\n(e) They have to",
+     "opts": [
+      "d - c - b - a - e",
+      "e - d - c - a - b",
+      "e - c - d - a - b",
+      "e - d - c - b - a"
+     ],
+     "a": 2,
+     "ex": "Câu hoàn chỉnh: They have to pass an entrance exam to enter the school. (Các bạn phải vượt qua kỳ thi đầu vào để vào trường.) Cụm \"to enter the school\" chỉ mục đích."
+    },
+    {
+     "q": "(a) with TVs, projectors,\n(b) has\n(c) over 50 classrooms\n(d) and computers.\n(e) The school",
+     "opts": [
+      "e - b - c - a - d",
+      "e - d - a - c - b",
+      "c - b - d - a - e",
+      "e - d - b - a - c"
+     ],
+     "a": 0,
+     "ex": "Câu hoàn chỉnh: The school has over 50 classrooms with TVs, projectors, and computers. (Trường có hơn 50 phòng học với ti vi, máy chiếu và máy tính.)"
+    },
+    {
+     "q": "(a) at a private school\n(b) a student\n(c) of Manchester.\n(d) in the suburbs\n(e) Tom is",
+     "opts": [
+      "e - c - a - b - d",
+      "a - b - e - d - c",
+      "b - e - a - d - c",
+      "e - b - a - d - c"
+     ],
+     "a": 3,
+     "ex": "Câu hoàn chỉnh: Tom is a student at a private school in the suburbs of Manchester. (Tom là học sinh một trường tư ở ngoại ô Manchester.)"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the sentence that is closest in meaning to the given sentence in each of the following questions from 28 to 30.",
+   "qs": [
+    {
+     "q": "Our teacher always tells us that we should read more books.",
+     "opts": [
+      "Our teacher always encourages us to read more books.",
+      "Our teacher always is encouraged us to read more books.",
+      "Our teacher always encourages us reading more books.",
+      "Our teacher always encourages to us read more books."
+     ],
+     "a": 0,
+     "ex": "Khuyên ai nên làm gì có thể viết bằng \"encourage somebody to do something\" (khuyến khích ai làm gì). Sau \"encourage + tân ngữ\" phải dùng \"to V\"."
+    },
+    {
+     "q": "Mi said to Phong, \"Would you like to go with us to Binh Minh Lower Secondary School?\"",
+     "opts": [
+      "Mi invited to Phong go with them to Binh Minh Lower Secondary School.",
+      "Mi ordered Phong to go with them to Binh Minh Lower Secondary School.",
+      "Mi invited Phong going with them to Binh Minh Lower Secondary School.",
+      "Mi invited Phong to go with them to Binh Minh Lower Secondary School."
+     ],
+     "a": 3,
+     "ex": "\"Would you like to …?\" là lời mời, nên viết lại bằng \"invite somebody to do something\". \"ordered\" (ra lệnh) sai nghĩa, hai câu còn lại sai cấu trúc."
+    },
+    {
+     "q": "Students in my school join many outdoor activities.",
+     "opts": [
+      "Students in my school take care of many outdoor activities.",
+      "Students in my school take place in many outdoor activities.",
+      "Students in my school take part of many outdoor activities.",
+      "Students in my school take part in many outdoor activities."
+     ],
+     "a": 3,
+     "ex": "\"join\" (tham gia) đồng nghĩa với \"take part in\". \"take place\" là diễn ra, \"take care of\" là chăm sóc, \"take part of\" sai giới từ."
+    }
+   ]
+  }
+ ]
+}

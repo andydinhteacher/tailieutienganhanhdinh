@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bài tập online miễn phí cho học sinh | Mr. Anh Đinh</title>
-  <meta name="description" content="Bài ôn tập Tiếng Anh online miễn phí trên Azota theo từng Unit, Global Success. Làm trên điện thoại, chấm điểm ngay. Mr. Anh Đinh." />
+  <meta name="description" content="Bài ôn tập Tiếng Anh online miễn phí theo từng Unit, Global Success. Làm trên điện thoại, chấm điểm ngay. Mr. Anh Đinh." />
   <meta property="og:title" content="Bài tập online miễn phí – Mr. Anh Đinh" />
-  <meta property="og:description" content="Ôn thi HKI Tiếng Anh 8 và 9 Global Success theo từng Unit. Làm trên điện thoại, chấm điểm ngay." />
+  <meta property="og:description" content="Ôn thi HKI Tiếng Anh 7, 8 và 9 Global Success theo từng Unit. Làm trên điện thoại, chấm điểm ngay." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#4338ca" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -110,9 +110,9 @@
     <h2>Cách làm bài</h2>
     <div class="card">
       <ol class="steps">
-        <li>Bấm vào một bài, trang Azota sẽ mở ra.</li>
-        <li>Nhập họ tên rồi bấm <b>"Bắt đầu thi"</b>. Không cần tạo tài khoản.</li>
-        <li>Làm xong bấm nộp để xem điểm, xem lại các câu sai.</li>
+        <li>Bấm vào một bài để mở. Lớp 7 làm ngay trên trang này; Lớp 8, 9 mở trang Azota (nhập họ tên rồi bấm <b>"Bắt đầu thi"</b>).</li>
+        <li>Không cần tạo tài khoản.</li>
+        <li>Làm xong bấm nộp để xem điểm, xem lại các câu sai và lời giải thích.</li>
         <li>Ghi lại từ vựng và cấu trúc mình sai vào vở để ôn.</li>
       </ol>
       <div class="tip">💡 Mỗi tối làm 1 bài, cuối tuần làm lại các bài đã sai nhiều. Bài nào đã mở sẽ được đánh dấu ✓ trên máy của em.</div>
@@ -129,7 +129,7 @@
 
     <p class="more">Luyện TOEIC? Xem thêm <a href="toeic-part5.html">20 đề TOEIC Part 5 online miễn phí →</a></p>
 
-    <footer>© Mr. Anh Đinh · Zalo 0765 822 911 · Bài làm trên nền tảng Azota</footer>
+    <footer>© Mr. Anh Đinh · Zalo 0765 822 911 · Một số bài làm trên nền tảng Azota</footer>
   </div>
 
   <script>
@@ -137,6 +137,13 @@
     // Mỗi lớp là 1 tab; mỗi nhóm (đợt ôn) gồm nhiều bài. Nhóm mới đặt lên đầu, isNew: true để hiện nhãn "Mới".
     // meta: số câu / thời gian (để trống "" nếu không ghi).
     const LEVELS = [
+      { id: "7", label: "Lớp 7 Global Success", hero: "Lớp 7", upsellQ: "Lớp 7 - Global Success", groups: [
+        { name: "Ôn thi học kì I (HKI)", isNew: true, items: [
+          { title: "Unit 4", meta: "30 câu · có giải thích", url: "lam-bai.html?id=lop7-unit4" },
+          { title: "Unit 5", meta: "30 câu · có giải thích", url: "lam-bai.html?id=lop7-unit5" },
+          { title: "Unit 6", meta: "30 câu · có giải thích", url: "lam-bai.html?id=lop7-unit6" }
+        ]}
+      ]},
       { id: "8", label: "Lớp 8 Global Success", hero: "Lớp 8", upsellQ: "Lớp 8 - Global Success", groups: [
         { name: "Ôn thi học kì I (HKI)", isNew: true, items: [
           { title: "Unit 4", meta: "", url: "https://azota.vn/de-thi/wga353" },
@@ -188,10 +195,16 @@
           <div class="grid items">
             ${g.items.map(it => {
               const d = done.has(it.url);
-              return `<a class="test${d ? " done" : ""}" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" data-url="${esc(it.url)}" data-title="${esc(g.name + " – " + it.title)}">
+              const ext = /^https?:/.test(it.url);
+              let meta = it.meta;
+              if (!ext) {
+                // bài làm trên web: hiện điểm cao nhất đã lưu trên máy
+                try { const b = JSON.parse(localStorage.getItem("quiz_best_" + it.url.split("id=")[1]) || "null"); if (b) meta = "🏆 " + String(b.score).replace(".", ",") + "/10"; } catch (e) {}
+              }
+              return `<a class="test${d ? " done" : ""}" href="${esc(it.url)}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ""} data-url="${esc(it.url)}" data-title="${esc(g.name + " – " + it.title)}">
                 <span class="check">✓</span>
                 <span class="num txt">${esc(it.title)}</span>
-                ${it.meta ? `<span class="meta">${esc(it.meta)}</span>` : ""}
+                ${meta ? `<span class="meta">${esc(meta)}</span>` : ""}
                 <span class="go">${d ? "Đã làm · làm lại" : "Làm bài →"}</span>
               </a>`;
             }).join("")}
@@ -205,7 +218,7 @@
       done.add(a.dataset.url); saveDone(done);
       try {
         if (window.goatcounter && window.goatcounter.count) {
-          window.goatcounter.count({ path: "bto-lop" + current.id + "-" + a.dataset.url.split("/").pop(), title: current.label + " · " + a.dataset.title, event: true });
+          window.goatcounter.count({ path: "bto-lop" + current.id + "-" + a.dataset.url.split(/[\/=]/).pop(), title: current.label + " · " + a.dataset.title, event: true });
         }
       } catch (err) {}
       setTimeout(render, 150);

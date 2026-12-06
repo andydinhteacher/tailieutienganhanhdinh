@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Làm bài online | Mr. Anh Đinh</title>
+  <meta name="description" content="Bài ôn tập Tiếng Anh online miễn phí, chấm điểm ngay, có giải thích tiếng Việt. Mr. Anh Đinh." />
+  <meta property="og:title" content="Làm bài online miễn phí – Mr. Anh Đinh" />
+  <meta property="og:description" content="Ôn tập Tiếng Anh theo Unit, chấm điểm ngay, có giải thích từng câu." />
+  <meta name="theme-color" content="#4338ca" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #faf4e4; --card: #fffcf3; --line: #e7dcc4; --ink: #241d15; --ink2: #544738; --muted: #756552;
+      --indigo: #4f46e5; --indigo-d: #4338ca; --indigo-soft: #eef2ff; --green: #059669; --green-soft: #d1fae5;
+      --amber: #f59e0b; --amber-soft: #fef3c7; --rose: #e11d48; --rose-soft: #ffe4e6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; padding-bottom: 90px; }
+    a { color: inherit; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 16px; }
+    @media (min-width: 640px) { .wrap { padding: 24px; } }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+    .back { text-decoration: none; font-size: 14px; font-weight: 600; color: var(--indigo-d); padding: 8px 12px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); }
+    .zalo { text-decoration: none; font-size: 14px; font-weight: 600; color: #fff; background: #2563eb; padding: 8px 14px; border-radius: 12px; }
+    .hero { background: linear-gradient(135deg, #312e81, #4f46e5 60%, #6366f1); color: #fff; border-radius: 22px; padding: 20px; box-shadow: 0 10px 30px rgba(49,46,129,.18); }
+    .tag { display: inline-block; font-size: 12px; font-weight: 700; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); padding: 4px 10px; border-radius: 999px; }
+    h1 { font-size: 24px; line-height: 1.2; margin: 10px 0 6px; letter-spacing: -.3px; }
+    @media (min-width: 640px) { h1 { font-size: 30px; } }
+    .facts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .fact { background: rgba(255,255,255,.14); border-radius: 12px; padding: 6px 10px; font-size: 13px; font-weight: 600; }
+    .fact.best { background: #fde047; color: #78350f; }
+
+    .result { margin-top: 16px; background: var(--card); border: 2px solid var(--indigo); border-radius: 20px; padding: 18px; text-align: center; }
+    .result .score { font-size: 54px; font-weight: 900; line-height: 1; color: var(--indigo-d); }
+    .result .score small { font-size: 22px; color: var(--muted); font-weight: 700; }
+    .result .line { margin-top: 6px; font-size: 15px; color: var(--ink2); font-weight: 600; }
+    .result .msg { margin-top: 8px; font-size: 15px; }
+    .result .actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
+    .btn { font: inherit; display: inline-block; text-decoration: none; font-weight: 700; font-size: 15px; padding: 11px 16px; border-radius: 12px; background: var(--indigo); color: #fff; border: 0; cursor: pointer; }
+    .btn:hover { background: var(--indigo-d); }
+    .btn.ghost { background: var(--card); color: var(--indigo-d); border: 1.5px solid var(--indigo); }
+    .btn.warn { background: var(--rose); }
+    .btn[disabled] { opacity: .45; cursor: default; }
+
+    .sec { margin-top: 22px; }
+    .sec-instr { font-size: 14px; font-weight: 700; color: var(--ink2); background: var(--amber-soft); border: 1px solid #fcd34d; border-radius: 12px; padding: 8px 12px; margin-bottom: 10px; }
+    .q { background: var(--card); border: 1.5px solid var(--line); border-radius: 16px; padding: 14px; margin-bottom: 10px; scroll-margin-top: 16px; }
+    .q.flash { border-color: var(--rose); box-shadow: 0 0 0 3px var(--rose-soft); }
+    .q-head { display: flex; gap: 10px; align-items: flex-start; }
+    .q-no { flex-shrink: 0; min-width: 30px; height: 30px; border-radius: 10px; background: var(--indigo-soft); color: var(--indigo-d); font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+    .q-text { font-size: 16px; font-weight: 600; padding-top: 3px; }
+    .q-text:empty { display: none; }
+    .opts { display: grid; gap: 8px; margin-top: 10px; }
+    @media (min-width: 640px) { .opts.short { grid-template-columns: repeat(2, 1fr); } }
+    .opt { font: inherit; text-align: left; display: flex; gap: 10px; align-items: flex-start; width: 100%; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; font-size: 15.5px; }
+    .opt .L { flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; color: var(--muted); }
+    .opt:hover { border-color: #a5b4fc; }
+    .opt.sel { border-color: var(--indigo); background: var(--indigo-soft); }
+    .opt.sel .L { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+    .opt u { text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 800; }
+    .graded .opt { cursor: default; }
+    .graded .opt:hover { border-color: var(--line); }
+    .opt.right { border-color: var(--green); background: var(--green-soft); }
+    .opt.right .L { background: var(--green); border-color: var(--green); color: #fff; }
+    .opt.wrong { border-color: var(--rose); background: var(--rose-soft); }
+    .opt.wrong .L { background: var(--rose); border-color: var(--rose); color: #fff; }
+    .q.ok { border-color: #6ee7b7; }
+    .q.bad { border-color: #fda4af; }
+    .verdict { font-weight: 800; font-size: 13px; margin-top: 10px; }
+    .q.ok .verdict { color: var(--green); }
+    .q.bad .verdict { color: var(--rose); }
+    .ex { margin-top: 6px; font-size: 14.5px; color: var(--ink2); background: #fff; border-left: 4px solid var(--amber); border-radius: 8px; padding: 8px 12px; }
+
+    .bar { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(255,252,243,.97); border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgba(0,0,0,.06); z-index: 10; }
+    .bar-in { max-width: 760px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
+    .bar-info { flex: 1; min-width: 0; }
+    .bar-count { font-weight: 800; font-size: 15px; }
+    .bar-hint { font-size: 12.5px; color: var(--rose); font-weight: 600; }
+    .bar-hint:empty { display: none; }
+    .pbar { height: 6px; background: var(--line); border-radius: 999px; overflow: hidden; margin-top: 4px; }
+    .pbar > i { display: block; height: 100%; width: 0; background: var(--indigo); transition: width .2s; }
+    .timer { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+
+    .upsell { margin-top: 22px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; background: linear-gradient(90deg, #fffbeb, #fff1f2); border: 1px solid #fcd34d; border-radius: 18px; padding: 16px 18px; }
+    .upsell .ico { width: 44px; height: 44px; border-radius: 12px; background: var(--amber); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+    .upsell .txt { flex: 1; min-width: 220px; }
+    .upsell b { color: #78350f; }
+    .upsell p { margin: 2px 0 0; font-size: 14px; color: #92400e; }
+    .error { margin-top: 20px; background: var(--rose-soft); border: 1px solid #fda4af; border-radius: 14px; padding: 14px; }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin: 26px 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="back" id="backLink" href="bai-tap-online.html">← Danh sách bài tập</a>
+      <a class="zalo" href="https://zalo.me/0765822911" target="_blank" rel="noopener noreferrer">💬 Zalo</a>
+    </div>
+
+    <section class="hero">
+      <span class="tag" id="heroTag">Bài tập online miễn phí</span>
+      <h1 id="heroTitle">Đang tải bài…</h1>
+      <div class="facts" id="facts"></div>
+    </section>
+
+    <div id="result"></div>
+    <div id="quiz"></div>
+
+    <div class="upsell" id="upsell" hidden>
+      <div class="ico">📚</div>
+      <div class="txt">
+        <b>Thầy cô, phụ huynh cần đề bản Word để in?</b>
+        <p>Đề theo Unit và đề kiểm tra bản Word có đáp án, giải thích trên web tài liệu. Mua từ 2 bộ giảm 5%, từ 3 bộ giảm 10%.</p>
+      </div>
+      <a class="btn" id="upsellBtn" href="./">Xem tài liệu →</a>
+    </div>
+
+    <footer>© Mr. Anh Đinh · Zalo 0765 822 911</footer>
+  </div>
+
+  <div class="bar" id="bar" hidden>
+    <div class="bar-in">
+      <div class="bar-info">
+        <div class="bar-count"><span id="barCount">Đã chọn 0/0</span> <span class="timer" id="timer"></span></div>
+        <div class="bar-hint" id="barHint"></div>
+        <div class="pbar"><i id="pbar"></i></div>
+      </div>
+      <button class="btn" id="submitBtn" type="button">Nộp bài</button>
+    </div>
+  </div>
+
+  <script>
+    // Trang làm bài chung: lam-bai.html?id=<tên file trong thư mục quiz/, không có .json>
+    // File JSON: { id, title, grade, series, sections: [{ instr, qs: [{ q, opts[4], a (0-3), ex, u? }] }] }
+    // u: chữ cái cần gạch chân (lần xuất hiện đầu tiên trong mỗi phương án) cho câu phát âm.
+    const LETTERS = "ABCD";
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const shuffle = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const $ = id => document.getElementById(id);
+    const store = {
+      get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+      set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+    };
+    function count(path, title) {
+      try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path, title, event: true }); } catch (e) {}
+    }
+
+    const quizId = (new URLSearchParams(location.search).get("id") || "").replace(/[^a-z0-9-]/gi, "");
+    const selfUrl = "lam-bai.html?id=" + quizId; // khớp với url trong bai-tap-online.html để đánh dấu ✓
+    const BEST_KEY = "quiz_best_" + quizId;
+
+    let data = null, total = 0;
+    let items = [];       // [{ sec, q (gốc), key (chỉ số gốc), order (thứ tự phương án đã đảo) }]
+    let answers = {};     // key -> chỉ số phương án gốc đã chọn
+    let mode = "full";    // "full" | "wrong"
+    let graded = false, armed = false, startAt = 0, tick = null;
+
+    function underline(text, letter) {
+      if (!letter) return esc(text);
+      const i = text.toLowerCase().indexOf(letter.toLowerCase());
+      if (i < 0) return esc(text);
+      return esc(text.slice(0, i)) + "<u>" + esc(text.slice(i, i + letter.length)) + "</u>" + esc(text.slice(i + letter.length));
+    }
+    const stemHtml = s => esc(s).replace(/\n/g, "<br>");
+
+    function build(onlyKeys) {
+      // Đảo câu trong từng phần (giữ thứ tự các phần), đảo phương án trong từng câu.
+      items = [];
+      data.sections.forEach((sec, si) => {
+        const qs = sec.qs.map((q, qi) => ({ q, key: si + "-" + qi })).filter(x => !onlyKeys || onlyKeys.includes(x.key));
+        shuffle(qs).forEach(x => items.push({ sec: si, q: x.q, key: x.key, order: shuffle([0, 1, 2, 3]) }));
+      });
+      answers = {}; graded = false; armed = false;
+      $("result").innerHTML = "";
+      $("bar").hidden = false;
+      render();
+      startAt = Date.now();
+      clearInterval(tick); tick = setInterval(updateTimer, 1000); updateTimer();
+      updateBar();
+    }
+
+    function render() {
+      let html = "", lastSec = -1, n = 0;
+      items.forEach(it => {
+        if (it.sec !== lastSec) {
+          if (lastSec !== -1) html += "</section>";
+          html += `<section class="sec"><div class="sec-instr">${esc(data.sections[it.sec].instr)}</div>`;
+          lastSec = it.sec;
+        }
+        n++;
+        const q = it.q, chosen = answers[it.key];
+        const isShort = q.opts.every(o => o.length <= 28);
+        let cls = "q";
+        if (graded) cls += chosen === q.a ? " ok" : " bad";
+        html += `<div class="${cls}" id="q-${it.key}" data-key="${it.key}">
+          <div class="q-head"><span class="q-no">${n}</span><div class="q-text">${stemHtml(q.q)}</div></div>
+          <div class="opts${isShort ? " short" : ""}">
+            ${it.order.map((oi, pos) => {
+              let oc = "opt";
+              if (graded) { if (oi === q.a) oc += " right"; else if (oi === chosen) oc += " wrong"; }
+              else if (oi === chosen) oc += " sel";
+              return `<button type="button" class="${oc}" data-opt="${oi}"${graded ? " disabled" : ""}><span class="L">${LETTERS[pos]}</span><span>${underline(q.opts[oi], q.u)}</span></button>`;
+            }).join("")}
+          </div>
+          ${graded ? `<div class="verdict">${chosen === undefined ? "Chưa làm câu này" : chosen === q.a ? "✓ Đúng" : "✗ Sai"} · Đáp án: ${esc(LETTERS[it.order.indexOf(q.a)])}. ${esc(q.opts[q.a])}</div><div class="ex">${esc(q.ex)}</div>` : ""}
+        </div>`;
+      });
+      if (lastSec !== -1) html += "</section>";
+      $("quiz").innerHTML = html;
+      $("quiz").classList.toggle("graded", graded);
+    }
+
+    function updateTimer() {
+      const s = Math.floor((Date.now() - startAt) / 1000);
+      $("timer").textContent = "· ⏱ " + Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+    }
+    function updateBar() {
+      const c = Object.keys(answers).length;
+      $("barCount").textContent = `Đã chọn ${c}/${items.length}`;
+      $("pbar").style.width = (items.length ? c / items.length * 100 : 0) + "%";
+      if (c === items.length) { $("barHint").textContent = ""; armed = false; $("submitBtn").textContent = "Nộp bài"; }
+    }
+
+    $("quiz").addEventListener("click", e => {
+      const b = e.target.closest(".opt");
+      if (!b || graded) return;
+      const box = b.closest(".q");
+      answers[box.dataset.key] = +b.dataset.opt;
+      box.classList.remove("flash");
+      box.querySelectorAll(".opt").forEach(o => o.classList.toggle("sel", o === b));
+      updateBar();
+    });
+
+    $("submitBtn").addEventListener("click", () => {
+      if (graded) return;
+      const missing = items.filter(it => answers[it.key] === undefined);
+      if (missing.length && !armed) {
+        armed = true;
+        $("barHint").textContent = `Còn ${missing.length} câu chưa chọn. Bấm "Nộp luôn" nếu muốn nộp.`;
+        $("submitBtn").textContent = "Nộp luôn";
+        missing.forEach(it => { const el = $("q-" + it.key); if (el) el.classList.add("flash"); });
+        const first = $("q-" + missing[0].key);
+        if (first) first.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      grade();
+    });
+
+    function grade() {
+      graded = true; clearInterval(tick);
+      const secs = Math.floor((Date.now() - startAt) / 1000);
+      const right = items.filter(it => answers[it.key] === it.q.a).length;
+      const n = items.length;
+      const wrongKeys = items.filter(it => answers[it.key] !== it.q.a).map(it => it.key);
+      render();
+      $("bar").hidden = true;
+
+      let head, msg;
+      const time = Math.floor(secs / 60) + " phút " + (secs % 60) + " giây";
+      if (mode === "full") {
+        const score = Math.round(right / n * 100) / 10; // thang 10, làm tròn 0,1
+        const best = store.get(BEST_KEY, null);
+        const isBest = best === null || score > best.score;
+        if (isBest) store.set(BEST_KEY, { score, right, n, at: Date.now() });
+        const done = new Set(store.get("bto_done", [])); done.add(selfUrl); store.set("bto_done", [...done]);
+        head = `<div class="score">${String(score).replace(".", ",")}<small>/10</small></div>
+          <div class="line">Đúng ${right}/${n} câu · ${time}</div>`;
+        msg = score >= 9 ? "🎉 Xuất sắc! Em nắm bài rất chắc." : score >= 7 ? "👍 Khá tốt! Xem lại các câu sai bên dưới nhé." : score >= 5 ? "💪 Đạt rồi, đọc kĩ giải thích các câu sai rồi làm lại nhé." : "📖 Em đọc kĩ phần giải thích bên dưới rồi làm lại nhé.";
+        if (isBest && best !== null) msg += " Điểm cao nhất mới!";
+        count(`quiz-${quizId}-nop`, `${data.title} · nộp bài · ${score}`);
+        renderFacts();
+      } else {
+        head = `<div class="score">${right}<small>/${n}</small></div><div class="line">Làm lại câu sai · ${time}</div>`;
+        msg = right === n ? "🎉 Em đã sửa hết các câu sai!" : "Còn vài câu chưa đúng, đọc giải thích rồi thử lại nhé.";
+      }
+      $("result").innerHTML = `<div class="result">${head}<div class="msg">${msg}</div>
+        <div class="actions">
+          <button class="btn" type="button" id="againBtn">🔁 Làm lại (đảo câu)</button>
+          ${wrongKeys.length ? `<button class="btn warn" type="button" id="wrongBtn">✗ Làm lại ${wrongKeys.length} câu sai</button>` : ""}
+          <a class="btn ghost" href="bai-tap-online.html?lop=${encodeURIComponent(data.grade || "")}">Bài khác</a>
+        </div></div>`;
+      $("againBtn").onclick = () => { mode = "full"; build(null); window.scrollTo({ top: 0, behavior: "smooth" }); count(`quiz-${quizId}-lamlai`, `${data.title} · làm lại`); };
+      const wb = $("wrongBtn");
+      if (wb) wb.onclick = () => { mode = "wrong"; build(wrongKeys); window.scrollTo({ top: 0, behavior: "smooth" }); };
+      $("upsell").hidden = false;
+      $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function renderFacts() {
+      const best = store.get(BEST_KEY, null);
+      $("facts").innerHTML = `<span class="fact">📝 ${total} câu trắc nghiệm</span><span class="fact">💡 Có giải thích tiếng Việt</span><span class="fact">🔀 Mỗi lần làm đảo câu</span>`
+        + (best ? `<span class="fact best">🏆 Điểm cao nhất: ${String(best.score).replace(".", ",")}/10</span>` : "");
+    }
+
+    async function init() {
+      if (!quizId) throw new Error("no id");
+      const res = await fetch("quiz/" + quizId + ".json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      data = await res.json();
+      total = data.sections.reduce((s, x) => s + x.qs.length, 0);
+      const level = "Lớp " + data.grade + (data.series ? " " + data.series : "");
+      document.title = `${level} – ${data.title} | Làm bài online | Mr. Anh Đinh`;
+      $("heroTag").textContent = level + " · Miễn phí";
+      $("heroTitle").textContent = data.title;
+      $("backLink").href = "bai-tap-online.html?lop=" + encodeURIComponent(data.grade || "");
+      $("upsellBtn").href = "./?q=" + encodeURIComponent("Lớp " + data.grade + (data.series ? " - " + data.series : ""));
+      renderFacts();
+      build(null);
+    }
+    init().catch(() => {
+      $("heroTitle").textContent = "Không tìm thấy bài";
+      $("quiz").innerHTML = `<div class="error">Không mở được bài này. Em quay lại <a href="bai-tap-online.html">danh sách bài tập</a> để chọn bài khác nhé.</div>`;
+    });
+  </script>
+  <!-- GoatCounter -->
+  <script data-goatcounter="https://andydinh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
