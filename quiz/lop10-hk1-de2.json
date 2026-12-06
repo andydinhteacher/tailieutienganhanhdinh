@@ -1,0 +1,381 @@
+{
+ "id": "lop10-hk1-de2",
+ "title": "Đề ôn thi HKI số 2",
+ "grade": "10",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 3.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "reduc[[ed]]",
+      "recycl[[ed]]",
+      "reus[[ed]]",
+      "plann[[ed]]"
+     ],
+     "a": 0,
+     "ex": "Đuôi \"-ed\" trong \"reduced\" /rɪˈdjuːst/ đọc là /t/ vì đứng sau âm vô thanh /s/. Các từ \"recycled\", \"reused\", \"planned\" đều đọc là /d/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "instrument[[s]]",
+      "concert[[s]]",
+      "song[[s]]",
+      "trumpet[[s]]"
+     ],
+     "a": 2,
+     "ex": "Đuôi \"-s\" trong \"songs\" /sɒŋz/ đọc là /z/ vì tận cùng bằng âm hữu thanh /ŋ/. Các từ \"instruments\", \"concerts\", \"trumpets\" tận cùng bằng âm /t/ nên \"-s\" đọc là /s/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "d[[o]]nate",
+      "gl[[o]]bal",
+      "l[[o]]cal",
+      "pr[[o]]duct"
+     ],
+     "a": 3,
+     "ex": "\"o\" trong \"product\" /ˈprɒdʌkt/ đọc là /ɒ/. Các từ \"donate\" /dəʊˈneɪt/, \"global\" /ˈɡləʊbl/, \"local\" /ˈləʊkl/ có \"o\" đọc là /əʊ/."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 4 to 6.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "litter",
+      "reduce",
+      "protect",
+      "pollute"
+     ],
+     "a": 0,
+     "ex": "\"litter\" /ˈlɪtə/ nhấn âm thứ nhất. Các động từ \"reduce\" /rɪˈdjuːs/, \"protect\" /prəˈtekt/, \"pollute\" /pəˈluːt/ đều nhấn âm thứ hai."
+    },
+    {
+     "q": "",
+     "opts": [
+      "processor",
+      "benefit",
+      "musician",
+      "character"
+     ],
+     "a": 2,
+     "ex": "\"musician\" /mjuˈzɪʃn/ nhấn âm thứ hai. Các danh từ 3 âm tiết \"processor\" /ˈprəʊsesə/, \"benefit\" /ˈbenɪfɪt/, \"character\" /ˈkærəktə/ đều nhấn âm thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "upload",
+      "delay",
+      "single",
+      "award"
+     ],
+     "a": 2,
+     "ex": "\"single\" /ˈsɪŋɡl/ nhấn âm thứ nhất. Các từ \"upload\" /ˌʌpˈləʊd/, \"delay\" /dɪˈleɪ/, \"award\" /əˈwɔːd/ đều nhấn âm thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 7 to 18.",
+   "qs": [
+    {
+     "q": "Every evening, my family ______ dinner together and talks about our day.",
+     "opts": [
+      "is having",
+      "have",
+      "are having",
+      "has"
+     ],
+     "a": 3,
+     "ex": "\"Every evening\" diễn tả thói quen nên dùng thì hiện tại đơn. Động từ \"talks\" ở vế sau cho thấy \"my family\" được coi là chủ ngữ số ít nên dùng \"has\"."
+    },
+    {
+     "q": "Be quiet! The baby ______ in the next room.",
+     "opts": [
+      "sleeps",
+      "slept",
+      "has slept",
+      "is sleeping"
+     ],
+     "a": 3,
+     "ex": "Câu mệnh lệnh \"Be quiet!\" cho thấy hành động đang diễn ra lúc nói nên dùng thì hiện tại tiếp diễn \"is sleeping\"."
+    },
+    {
+     "q": "A: \"The rubbish bin is full.\" - B: \"Don't worry. I ______ take it out for you.\"",
+     "opts": [
+      "am going to",
+      "take",
+      "will",
+      "am taking"
+     ],
+     "a": 2,
+     "ex": "Dùng \"will\" cho quyết định tức thời ngay lúc nói (vừa nghe thùng rác đầy thì quyết định đi đổ). \"be going to\" dùng cho dự định đã có từ trước."
+    },
+    {
+     "q": "At this factory, plastic bottles ______ into useful products such as bags and chairs.",
+     "opts": [
+      "recycle",
+      "are recycling",
+      "are recycled",
+      "recycled"
+     ],
+     "a": 2,
+     "ex": "Chủ ngữ \"plastic bottles\" chịu tác động (được tái chế) nên dùng câu bị động. Câu nói về sự thật ở hiện tại nên dùng \"are recycled\"."
+    },
+    {
+     "q": "You should turn off the tap while brushing your teeth, ______ you will waste a lot of water.",
+     "opts": [
+      "but",
+      "so",
+      "or",
+      "and"
+     ],
+     "a": 2,
+     "ex": "Liên từ \"or\" (nếu không thì) nêu hậu quả khi không làm theo lời khuyên ở vế trước. \"but\" chỉ sự đối lập, \"so\" chỉ kết quả, \"and\" chỉ sự bổ sung."
+    },
+    {
+     "q": "The music teacher made us ______ the song again and again until it was perfect.",
+     "opts": [
+      "to practise",
+      "practise",
+      "practising",
+      "practised"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"make + somebody + V (nguyên mẫu không to)\": bắt ai làm gì. Vì vậy dùng \"practise\"."
+    },
+    {
+     "q": "When the phone rang, I ______ a shower.",
+     "opts": [
+      "was having",
+      "had",
+      "am having",
+      "have had"
+     ],
+     "a": 0,
+     "ex": "Hành động đang diễn ra trong quá khứ (\"I ... a shower\") thì có hành động khác xen vào (\"the phone rang\") nên dùng quá khứ tiếp diễn \"was having\"."
+    },
+    {
+     "q": "This is the most useful invention I ______.",
+     "opts": [
+      "have ever used",
+      "ever use",
+      "used ever",
+      "am using ever"
+     ],
+     "a": 0,
+     "ex": "Sau so sánh nhất (\"the most useful invention\") thường dùng mệnh đề với thì hiện tại hoàn thành và \"ever\": \"I have ever used\"."
+    },
+    {
+     "q": "It is important ______ our personal information safe when we go online.",
+     "opts": [
+      "keeping",
+      "keep",
+      "kept",
+      "to keep"
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"It is + adj + to V\": thật là ... khi làm gì. Vì vậy dùng \"to keep\"."
+    },
+    {
+     "q": "Students can ______ in many community activities, such as cleaning the beach or teaching young children.",
+     "opts": [
+      "take",
+      "participate",
+      "attend",
+      "involve"
+     ],
+     "a": 1,
+     "ex": "Cụm \"participate in\" nghĩa là tham gia vào. \"take\" phải đi với \"part in\", \"attend\" không đi với \"in\", còn \"involve\" cần tân ngữ."
+    },
+    {
+     "q": "In my family, my father is the ______; he works hard to earn money for the whole family.",
+     "opts": [
+      "homemaker",
+      "breadwinner",
+      "housework",
+      "neighbour"
+     ],
+     "a": 1,
+     "ex": "\"breadwinner\" là người trụ cột kiếm tiền nuôi gia đình, hợp với ý \"earn money for the whole family\". \"homemaker\" là người nội trợ, \"housework\" là việc nhà."
+    },
+    {
+     "q": "Thomas Edison was a famous ______ who created the light bulb.",
+     "opts": [
+      "invention",
+      "inventor",
+      "invent",
+      "inventive"
+     ],
+     "a": 1,
+     "ex": "Sau tính từ \"famous\" và trước \"who\" cần danh từ chỉ người. \"inventor\" (nhà phát minh) phù hợp, còn \"invention\" là danh từ chỉ vật (phát minh)."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 19 to 20.",
+   "qs": [
+    {
+     "q": "Minh: \"Shall we go to the beach to collect rubbish this weekend?\" - Nam: \"______\"",
+     "opts": [
+      "That's a great idea!",
+      "You're welcome.",
+      "Yes, we shall go.",
+      "I'm sorry to hear that."
+     ],
+     "a": 0,
+     "ex": "Đáp lại lời rủ \"Shall we ...?\", câu đồng ý tự nhiên là \"That's a great idea!\" (Ý hay đấy!). \"I'm sorry to hear that\" dùng khi nghe tin buồn."
+    },
+    {
+     "q": "Mai: \"Thank you for helping me with my homework.\" - Hoa: \"______\"",
+     "opts": [
+      "Yes, I do.",
+      "I'm fine, thanks.",
+      "It's my pleasure.",
+      "Good idea."
+     ],
+     "a": 2,
+     "ex": "Đáp lại lời cảm ơn, ta nói \"It's my pleasure.\" (Rất vui được giúp bạn). Các câu còn lại không dùng để đáp lời cảm ơn."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word(s) CLOSEST in meaning to the underlined word(s) in each of the following questions from 21 to 22.",
+   "qs": [
+    {
+     "q": "Doing chores together can [[strengthen]] the bond between family members.",
+     "opts": [
+      "make stronger",
+      "make weaker",
+      "break",
+      "change"
+     ],
+     "a": 0,
+     "ex": "\"strengthen\" (củng cố, làm vững thêm) gần nghĩa nhất với \"make stronger\" (làm mạnh hơn). \"make weaker\" là nghĩa trái ngược."
+    },
+    {
+     "q": "The outdoor concert was [[delayed]] because of the heavy rain.",
+     "opts": [
+      "cancelled",
+      "postponed",
+      "started",
+      "finished"
+     ],
+     "a": 1,
+     "ex": "\"delayed\" (bị hoãn lại) gần nghĩa nhất với \"postponed\" (bị lùi lại). \"cancelled\" là bị huỷ hẳn, khác nghĩa."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word(s) OPPOSITE in meaning to the underlined word(s) in each of the following questions from 23 to 24.",
+   "qs": [
+    {
+     "q": "Some people move to [[remote]] villages to get away from noise and traffic.",
+     "opts": [
+      "distant",
+      "central",
+      "isolated",
+      "peaceful"
+     ],
+     "a": 1,
+     "ex": "\"remote\" (hẻo lánh, xa xôi) trái nghĩa với \"central\" (ở trung tâm). \"distant\" và \"isolated\" là từ gần nghĩa."
+    },
+    {
+     "q": "Using public transport can [[reduce]] air pollution in big cities.",
+     "opts": [
+      "cut",
+      "lower",
+      "stop",
+      "increase"
+     ],
+     "a": 3,
+     "ex": "\"reduce\" (giảm) trái nghĩa với \"increase\" (tăng). \"cut\" và \"lower\" là từ gần nghĩa."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the underlined part that needs correction in each of the following questions from 25 to 27.",
+   "qs": [
+    {
+     "q": "The children [[play]] football [[in]] the garden [[now]], [[so]] don't disturb them.",
+     "opts": [
+      "play",
+      "in",
+      "now",
+      "so"
+     ],
+     "a": 0,
+     "ex": "\"play\" phải sửa thành \"are playing\" vì \"now\" chỉ hành động đang diễn ra ở hiện tại.",
+     "fixed": true
+    },
+    {
+     "q": "Our teacher [[often]] [[lets]] us [[to use]] dictionaries [[during]] the test.",
+     "opts": [
+      "often",
+      "lets",
+      "to use",
+      "during"
+     ],
+     "a": 2,
+     "ex": "\"to use\" phải sửa thành \"use\" vì cấu trúc \"let + somebody + V (nguyên mẫu không to)\".",
+     "fixed": true
+    },
+    {
+     "q": "When I [[was walking]] home, I [[was seeing]] an accident [[on]] the [[main road]].",
+     "opts": [
+      "was walking",
+      "was seeing",
+      "on",
+      "main road"
+     ],
+     "a": 1,
+     "ex": "\"was seeing\" phải sửa thành \"saw\" vì đây là hành động ngắn xen vào hành động đang diễn ra; ngoài ra \"see\" thường không dùng ở thì tiếp diễn.",
+     "fixed": true
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the sentence that is closest in meaning to each of the following questions from 28 to 30.",
+   "qs": [
+    {
+     "q": "We haven't visited our grandparents for two months.",
+     "opts": [
+      "We visited our grandparents two months.",
+      "We last visited our grandparents for two months.",
+      "It is two months since we have visited our grandparents.",
+      "The last time we visited our grandparents was two months ago."
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"S + haven't + V3 + for + khoảng thời gian\" = \"The last time + S + V2 + was + khoảng thời gian + ago\". Sau \"since\" trong câu này phải dùng quá khứ đơn, không dùng \"have visited\"."
+    },
+    {
+     "q": "People will build a new hospital in our town.",
+     "opts": [
+      "A new hospital will build in our town.",
+      "A new hospital will be built in our town.",
+      "A new hospital is going to build in our town.",
+      "A new hospital will be building in our town."
+     ],
+     "a": 1,
+     "ex": "Bị động thì tương lai đơn: \"S + will be + V3\". Vì vậy \"A new hospital will be built\" giữ nguyên nghĩa câu gốc."
+    },
+    {
+     "q": "She was very tired, but she continued to practise the piano.",
+     "opts": [
+      "Although she was very tired, she continued to practise the piano.",
+      "Because she was very tired, she continued to practise the piano.",
+      "She was very tired, so she continued to practise the piano.",
+      "She continued to practise the piano because she was very tired."
+     ],
+     "a": 0,
+     "ex": "\"but\" chỉ sự tương phản nên tương đương \"Although\" (mặc dù). \"because\" và \"so\" chỉ nguyên nhân – kết quả, làm sai nghĩa câu gốc."
+    }
+   ]
+  }
+ ]
+}

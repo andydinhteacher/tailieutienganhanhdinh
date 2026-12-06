@@ -1,0 +1,381 @@
+{
+ "id": "lop10-hk1-de1",
+ "title": "Đề ôn thi HKI số 1",
+ "grade": "10",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 3.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "wash[[ed]]",
+      "clean[[ed]]",
+      "tidi[[ed]]",
+      "iron[[ed]]"
+     ],
+     "a": 0,
+     "ex": "Đuôi \"-ed\" trong \"washed\" /wɒʃt/ đọc là /t/ vì đứng sau âm vô thanh /ʃ/. Các từ \"cleaned\" /kliːnd/, \"tidied\" /ˈtaɪdid/, \"ironed\" /ˈaɪənd/ đều đọc là /d/ vì đứng sau âm hữu thanh."
+    },
+    {
+     "q": "",
+     "opts": [
+      "chore[[s]]",
+      "grocerie[[s]]",
+      "dish[[es]]",
+      "bill[[s]]"
+     ],
+     "a": 2,
+     "ex": "Đuôi \"-es\" trong \"dishes\" /ˈdɪʃɪz/ đọc là /ɪz/ vì từ tận cùng bằng âm /ʃ/. Các từ \"chores\", \"groceries\", \"bills\" đều đọc là /z/ vì tận cùng bằng âm hữu thanh."
+    },
+    {
+     "q": "",
+     "opts": [
+      "br[[ea]]dwinner",
+      "h[[ea]]vy",
+      "cl[[ea]]n",
+      "h[[ea]]lthy"
+     ],
+     "a": 2,
+     "ex": "\"ea\" trong \"clean\" /kliːn/ đọc là /iː/. Các từ \"breadwinner\" /ˈbredwɪnə/, \"heavy\" /ˈhevi/, \"healthy\" /ˈhelθi/ có \"ea\" đọc là /e/."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 4 to 6.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "perform",
+      "concert",
+      "talent",
+      "music"
+     ],
+     "a": 0,
+     "ex": "\"perform\" /pəˈfɔːm/ là động từ 2 âm tiết, nhấn âm thứ hai. Các từ \"concert\" /ˈkɒnsət/, \"talent\" /ˈtælənt/, \"music\" /ˈmjuːzɪk/ đều nhấn âm thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "telephone",
+      "invention",
+      "computer",
+      "assistant"
+     ],
+     "a": 0,
+     "ex": "\"telephone\" /ˈtelɪfəʊn/ nhấn âm thứ nhất. Các danh từ 3 âm tiết \"invention\" /ɪnˈvenʃn/, \"computer\" /kəmˈpjuːtə/, \"assistant\" /əˈsɪstənt/ đều nhấn âm thứ hai."
+    },
+    {
+     "q": "",
+     "opts": [
+      "donate",
+      "support",
+      "remote",
+      "visit"
+     ],
+     "a": 3,
+     "ex": "\"visit\" /ˈvɪzɪt/ nhấn âm thứ nhất. Các từ \"donate\" /dəʊˈneɪt/, \"support\" /səˈpɔːt/, \"remote\" /rɪˈməʊt/ đều nhấn âm thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 7 to 18.",
+   "qs": [
+    {
+     "q": "Look! My father ______ the dishes in the kitchen.",
+     "opts": [
+      "is doing",
+      "does",
+      "did",
+      "has done"
+     ],
+     "a": 0,
+     "ex": "Câu mệnh lệnh \"Look!\" báo hiệu hành động đang diễn ra ngay lúc nói nên dùng thì hiện tại tiếp diễn. Chủ ngữ số ít \"My father\" đi với \"is doing\"."
+    },
+    {
+     "q": "My mother usually ______ the groceries at the local market on Sunday mornings.",
+     "opts": [
+      "is buying",
+      "buys",
+      "buy",
+      "are buying"
+     ],
+     "a": 1,
+     "ex": "Trạng từ tần suất \"usually\" diễn tả thói quen nên dùng thì hiện tại đơn. Chủ ngữ số ít \"My mother\" nên động từ thêm \"-s\": \"buys\"."
+    },
+    {
+     "q": "Look at those dark clouds! It ______ rain.",
+     "opts": [
+      "is going to",
+      "will",
+      "rains",
+      "is raining"
+     ],
+     "a": 0,
+     "ex": "Dùng \"be going to\" để dự đoán điều sắp xảy ra dựa vào dấu hiệu ở hiện tại (\"those dark clouds\"). \"will\" dùng cho dự đoán không có căn cứ rõ ràng."
+    },
+    {
+     "q": "A lot of trees ______ along the streets in our neighbourhood next month.",
+     "opts": [
+      "will plant",
+      "are planting",
+      "will be planted",
+      "planted"
+     ],
+     "a": 2,
+     "ex": "Chủ ngữ \"A lot of trees\" không tự thực hiện hành động trồng nên dùng câu bị động. \"next month\" chỉ tương lai nên dùng bị động thì tương lai đơn \"will be planted\"."
+    },
+    {
+     "q": "I really wanted to go to the concert, ______ I couldn't get a ticket.",
+     "opts": [
+      "so",
+      "and",
+      "or",
+      "but"
+     ],
+     "a": 3,
+     "ex": "Hai vế mang ý đối lập (muốn đi nhưng không mua được vé) nên dùng liên từ \"but\" (nhưng). \"so\" chỉ kết quả, \"and\" chỉ sự bổ sung, \"or\" chỉ sự lựa chọn."
+    },
+    {
+     "q": "My parents never let me ______ out late on school nights.",
+     "opts": [
+      "stay",
+      "to stay",
+      "staying",
+      "stayed"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc \"let + somebody + V (nguyên mẫu không to)\": cho phép ai làm gì. Vì vậy dùng \"stay\"."
+    },
+    {
+     "q": "While we ______ trees in the park, it suddenly started to rain.",
+     "opts": [
+      "planted",
+      "were planting",
+      "are planting",
+      "have planted"
+     ],
+     "a": 1,
+     "ex": "Hành động đang diễn ra trong quá khứ (\"While ...\") thì có hành động khác xen vào (\"started\") nên dùng quá khứ tiếp diễn. Chủ ngữ \"we\" đi với \"were planting\"."
+    },
+    {
+     "q": "Scientists ______ many useful devices since the beginning of the 20th century.",
+     "opts": [
+      "invented",
+      "invent",
+      "have invented",
+      "are inventing"
+     ],
+     "a": 2,
+     "ex": "Dấu hiệu \"since + mốc thời gian\" dùng với thì hiện tại hoàn thành. Chủ ngữ số nhiều \"Scientists\" nên dùng \"have invented\"."
+    },
+    {
+     "q": "My brother enjoys ______ with new apps on his smartphone.",
+     "opts": [
+      "to experiment",
+      "experimenting",
+      "experiment",
+      "experimented"
+     ],
+     "a": 1,
+     "ex": "Sau động từ \"enjoy\" ta dùng danh động từ (V-ing). Vì vậy dùng \"experimenting\" (thử nghiệm)."
+    },
+    {
+     "q": "Volunteering at the ______ helped me understand how difficult life is for children without parents.",
+     "opts": [
+      "library",
+      "stadium",
+      "factory",
+      "orphanage"
+     ],
+     "a": 3,
+     "ex": "\"orphanage\" (trại trẻ mồ côi) phù hợp với ngữ cảnh \"children without parents\" (trẻ không có cha mẹ). Các từ \"library\" (thư viện), \"stadium\" (sân vận động), \"factory\" (nhà máy) không hợp nghĩa."
+    },
+    {
+     "q": "Turning off the lights when you leave a room helps to save ______.",
+     "opts": [
+      "emission",
+      "litter",
+      "awareness",
+      "energy"
+     ],
+     "a": 3,
+     "ex": "Cụm \"save energy\" nghĩa là tiết kiệm năng lượng, hợp với hành động tắt đèn. \"emission\" (khí thải), \"litter\" (rác), \"awareness\" (nhận thức) không đi với \"save\" trong ngữ cảnh này."
+    },
+    {
+     "q": "She is a ______ singer who has won many music competitions.",
+     "opts": [
+      "talent",
+      "talented",
+      "talents",
+      "talentedly"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống đứng trước danh từ \"singer\" nên cần tính từ. \"talented\" (tài năng) là tính từ phù hợp."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 19 to 20.",
+   "qs": [
+    {
+     "q": "Lan: \"Would you like to come to my birthday party on Saturday?\" - Mai: \"______\"",
+     "opts": [
+      "Yes, I like it.",
+      "You're welcome.",
+      "No, I don't.",
+      "I'd love to. Thanks for inviting me."
+     ],
+     "a": 3,
+     "ex": "Khi nhận lời mời \"Would you like to ...?\", câu đáp lịch sự là \"I'd love to\" (Mình rất muốn) kèm lời cảm ơn. Các câu còn lại không phù hợp để đáp lại lời mời."
+    },
+    {
+     "q": "Tom: \"Your new song is really impressive!\" - Jane: \"______\"",
+     "opts": [
+      "Never mind.",
+      "Thanks. I'm glad you like it.",
+      "Don't mention it.",
+      "I don't think so, either."
+     ],
+     "a": 1,
+     "ex": "Khi được khen, ta đáp bằng lời cảm ơn: \"Thanks. I'm glad you like it.\" (Cảm ơn, mình rất vui vì bạn thích nó). \"Never mind\" dùng khi đáp lời xin lỗi, \"Don't mention it\" dùng khi đáp lời cảm ơn."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word(s) CLOSEST in meaning to the underlined word(s) in each of the following questions from 21 to 22.",
+   "qs": [
+    {
+     "q": "My grandparents always [[support]] me whenever I face difficulties.",
+     "opts": [
+      "help",
+      "ignore",
+      "blame",
+      "criticise"
+     ],
+     "a": 0,
+     "ex": "\"support\" (ủng hộ, hỗ trợ) gần nghĩa nhất với \"help\" (giúp đỡ). \"ignore\" là phớt lờ, \"blame\" là đổ lỗi, \"criticise\" là chỉ trích."
+    },
+    {
+     "q": "This new device allows users to [[store]] thousands of photos.",
+     "opts": [
+      "delete",
+      "keep",
+      "share",
+      "print"
+     ],
+     "a": 1,
+     "ex": "\"store\" (lưu trữ) gần nghĩa nhất với \"keep\" (giữ lại). \"delete\" là xoá, \"share\" là chia sẻ, \"print\" là in."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word(s) OPPOSITE in meaning to the underlined word(s) in each of the following questions from 23 to 24.",
+   "qs": [
+    {
+     "q": "The volunteers were always [[cheerful]], even when the work was hard.",
+     "opts": [
+      "joyful",
+      "friendly",
+      "unhappy",
+      "helpful"
+     ],
+     "a": 2,
+     "ex": "\"cheerful\" (vui vẻ) trái nghĩa với \"unhappy\" (không vui). \"joyful\" (vui sướng) là từ đồng nghĩa, \"friendly\" và \"helpful\" không trái nghĩa."
+    },
+    {
+     "q": "Plastic bags are [[harmful]] to the environment.",
+     "opts": [
+      "dangerous",
+      "useless",
+      "common",
+      "beneficial"
+     ],
+     "a": 3,
+     "ex": "\"harmful\" (có hại) trái nghĩa với \"beneficial\" (có lợi). \"dangerous\" (nguy hiểm) gần nghĩa với \"harmful\"."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the underlined part that needs correction in each of the following questions from 25 to 27.",
+   "qs": [
+    {
+     "q": "My sister usually [[helps]] my mother [[with]] the housework, but today she [[studies]] [[for]] her exam.",
+     "opts": [
+      "helps",
+      "with",
+      "studies",
+      "for"
+     ],
+     "a": 2,
+     "ex": "\"studies\" phải sửa thành \"is studying\" vì \"today\" ở vế sau chỉ hành động đang diễn ra ở hiện tại, khác với thói quen \"usually\" ở vế trước.",
+     "fixed": true
+    },
+    {
+     "q": "The new library [[builds]] [[by]] the local government [[next year]], so students [[will have]] more places to read.",
+     "opts": [
+      "builds",
+      "by",
+      "next year",
+      "will have"
+     ],
+     "a": 0,
+     "ex": "\"builds\" phải sửa thành \"will be built\" vì thư viện được xây (bị động) và \"next year\" chỉ tương lai.",
+     "fixed": true
+    },
+    {
+     "q": "I [[have used]] this laptop [[for]] five years, and it still [[works]] [[good]].",
+     "opts": [
+      "have used",
+      "for",
+      "works",
+      "good"
+     ],
+     "a": 3,
+     "ex": "\"good\" phải sửa thành \"well\" vì cần trạng từ bổ nghĩa cho động từ \"works\". \"good\" là tính từ.",
+     "fixed": true
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the sentence that is closest in meaning to each of the following questions from 28 to 30.",
+   "qs": [
+    {
+     "q": "I started learning the guitar three years ago.",
+     "opts": [
+      "I learnt the guitar three years.",
+      "I have learnt the guitar for three years.",
+      "I haven't learnt the guitar for three years.",
+      "I have learnt the guitar since three years."
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"S + started + V-ing + time ago\" = \"S + have/has + V3 + for + khoảng thời gian\". Câu dùng \"since three years\" sai vì \"since\" đi với mốc thời gian."
+    },
+    {
+     "q": "My mother made me tidy my room before going out.",
+     "opts": [
+      "I was made tidy my room by my mother before going out.",
+      "My mother let me tidy my room before going out.",
+      "I was made to tidy my room by my mother before going out.",
+      "I made my mother tidy my room before going out."
+     ],
+     "a": 2,
+     "ex": "Bị động của \"make + somebody + V\" là \"somebody + be + made + to V\". Câu dùng \"let\" (cho phép) làm thay đổi nghĩa gốc \"bắt buộc\"."
+    },
+    {
+     "q": "It is easy to use this app.",
+     "opts": [
+      "This app is easy using.",
+      "This app is easy to be used it.",
+      "This app is easy to use.",
+      "Use this app is easy."
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"It is + adj + to V + O\" = \"O + be + adj + to V\". Vì vậy \"This app is easy to use\" (Ứng dụng này dễ dùng) giữ nguyên nghĩa."
+    }
+   ]
+  }
+ ]
+}

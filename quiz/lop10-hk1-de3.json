@@ -1,0 +1,381 @@
+{
+ "id": "lop10-hk1-de3",
+ "title": "Đề ôn thi HKI số 3",
+ "grade": "10",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 3.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "donat[[ed]]",
+      "help[[ed]]",
+      "visit[[ed]]",
+      "need[[ed]]"
+     ],
+     "a": 1,
+     "ex": "Đuôi \"-ed\" trong \"helped\" /helpt/ đọc là /t/ vì đứng sau âm vô thanh /p/. Các từ \"donated\", \"visited\", \"needed\" tận cùng bằng /t/ hoặc /d/ nên \"-ed\" đọc là /ɪd/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "devic[[es]]",
+      "laptop[[s]]",
+      "tablet[[s]]",
+      "robot[[s]]"
+     ],
+     "a": 0,
+     "ex": "Đuôi \"-es\" trong \"devices\" /dɪˈvaɪsɪz/ đọc là /ɪz/ vì từ tận cùng bằng âm /s/. Các từ \"laptops\", \"tablets\", \"robots\" tận cùng bằng âm vô thanh /p/, /t/ nên đọc là /s/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "[[ch]]aracter",
+      "[[ch]]ore",
+      "[[ch]]eerful",
+      "[[ch]]oose"
+     ],
+     "a": 0,
+     "ex": "\"ch\" trong \"character\" /ˈkærəktə/ đọc là /k/. Các từ \"chore\" /tʃɔː/, \"cheerful\" /ˈtʃɪəfl/, \"choose\" /tʃuːz/ có \"ch\" đọc là /tʃ/."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 4 to 6.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "present (n)",
+      "record (n)",
+      "increase (v)",
+      "export (n)"
+     ],
+     "a": 2,
+     "ex": "Với từ 2 âm tiết cùng cách viết, động từ thường nhấn âm thứ hai: \"increase\" (v) /ɪnˈkriːs/. Danh từ thường nhấn âm thứ nhất: \"present\" /ˈpreznt/, \"record\" /ˈrekɔːd/, \"export\" /ˈekspɔːt/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "orphanage",
+      "pollution",
+      "energy",
+      "family"
+     ],
+     "a": 1,
+     "ex": "\"pollution\" /pəˈluːʃn/ nhấn âm thứ hai. Các danh từ 3 âm tiết \"orphanage\" /ˈɔːfənɪdʒ/, \"energy\" /ˈenədʒi/, \"family\" /ˈfæməli/ đều nhấn âm thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "install",
+      "button",
+      "invent",
+      "display"
+     ],
+     "a": 1,
+     "ex": "\"button\" /ˈbʌtn/ nhấn âm thứ nhất. Các động từ \"install\" /ɪnˈstɔːl/, \"invent\" /ɪnˈvent/, \"display\" /dɪˈspleɪ/ đều nhấn âm thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 7 to 18.",
+   "qs": [
+    {
+     "q": "My brother ______ his homework at the moment, so he can't help you.",
+     "opts": [
+      "is doing",
+      "does",
+      "did",
+      "has done"
+     ],
+     "a": 0,
+     "ex": "\"at the moment\" (ngay lúc này) là dấu hiệu của thì hiện tại tiếp diễn. Chủ ngữ số ít \"My brother\" đi với \"is doing\"."
+    },
+    {
+     "q": "How often ______ you do the laundry in your family?",
+     "opts": [
+      "are",
+      "does",
+      "have",
+      "do"
+     ],
+     "a": 3,
+     "ex": "Câu hỏi \"How often\" hỏi về thói quen nên dùng thì hiện tại đơn. Chủ ngữ \"you\" đi với trợ động từ \"do\"."
+    },
+    {
+     "q": "We've bought some paint. We ______ paint the classrooms at the village school next week.",
+     "opts": [
+      "are going to",
+      "will",
+      "would",
+      "are"
+     ],
+     "a": 0,
+     "ex": "Việc đã mua sơn cho thấy đây là dự định có kế hoạch từ trước nên dùng \"be going to\". \"will\" dùng cho quyết định tức thời."
+    },
+    {
+     "q": "This song ______ by a famous Vietnamese composer in 2010.",
+     "opts": [
+      "was written",
+      "wrote",
+      "is written",
+      "has written"
+     ],
+     "a": 0,
+     "ex": "Bài hát được sáng tác (bị động) và \"in 2010\" chỉ thời điểm trong quá khứ nên dùng bị động quá khứ đơn \"was written\"."
+    },
+    {
+     "q": "It was raining heavily, ______ the football match was cancelled.",
+     "opts": [
+      "but",
+      "so",
+      "or",
+      "because"
+     ],
+     "a": 1,
+     "ex": "Vế sau là kết quả của vế trước (mưa to nên trận đấu bị huỷ) nên dùng \"so\". \"because\" phải đứng trước nguyên nhân, không đứng trước kết quả."
+    },
+    {
+     "q": "Last night, I heard someone ______ the piano in the next room.",
+     "opts": [
+      "to play",
+      "played",
+      "plays",
+      "playing"
+     ],
+     "a": 3,
+     "ex": "Sau động từ tri giác \"hear + somebody\" dùng V-ing (hoặc V nguyên mẫu), không dùng \"to V\". Vì vậy chọn \"playing\"."
+    },
+    {
+     "q": "What ______ you doing at 8 p.m. yesterday?",
+     "opts": [
+      "did",
+      "were",
+      "was",
+      "are"
+     ],
+     "a": 1,
+     "ex": "Thời điểm cụ thể trong quá khứ (\"at 8 p.m. yesterday\") đi với thì quá khứ tiếp diễn. Chủ ngữ \"you\" đi với \"were\"."
+    },
+    {
+     "q": "My parents ______ a new washing machine yet.",
+     "opts": [
+      "not bought",
+      "haven't bought",
+      "don't buy",
+      "aren't buying"
+     ],
+     "a": 1,
+     "ex": "\"yet\" ở cuối câu phủ định là dấu hiệu của thì hiện tại hoàn thành. Chủ ngữ số nhiều \"My parents\" nên dùng \"haven't bought\"."
+    },
+    {
+     "q": "Would you mind ______ the window? It's a bit cold in here.",
+     "opts": [
+      "to close",
+      "close",
+      "closed",
+      "closing"
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"Would you mind + V-ing ...?\" dùng để nhờ ai làm gì một cách lịch sự. Vì vậy dùng \"closing\"."
+    },
+    {
+     "q": "The ______ gave the young singer high marks for her beautiful voice.",
+     "opts": [
+      "judges",
+      "audience",
+      "participants",
+      "composers"
+     ],
+     "a": 0,
+     "ex": "\"judges\" (ban giám khảo) là người chấm điểm thí sinh trong cuộc thi. \"participants\" là thí sinh, \"composers\" là nhà soạn nhạc."
+    },
+    {
+     "q": "You need to ______ your phone because the battery is low.",
+     "opts": [
+      "install",
+      "store",
+      "charge",
+      "display"
+     ],
+     "a": 2,
+     "ex": "\"charge\" (sạc pin) phù hợp với ngữ cảnh \"the battery is low\" (pin yếu). \"install\" là cài đặt, \"store\" là lưu trữ, \"display\" là hiển thị."
+    },
+    {
+     "q": "Taking part in community service helps students build their ______.",
+     "opts": [
+      "confident",
+      "confidence",
+      "confidently",
+      "confide"
+     ],
+     "a": 1,
+     "ex": "Sau tính từ sở hữu \"their\" cần một danh từ. \"confidence\" (sự tự tin) là danh từ phù hợp."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 19 to 20.",
+   "qs": [
+    {
+     "q": "Peter: \"How about uploading our performance video on social media?\" - Linda: \"______\"",
+     "opts": [
+      "Why not? Let's do it.",
+      "You're welcome.",
+      "Yes, I am.",
+      "It doesn't matter."
+     ],
+     "a": 0,
+     "ex": "Đáp lại lời đề nghị \"How about + V-ing?\", câu đồng ý tự nhiên là \"Why not? Let's do it.\" (Sao không nhỉ? Làm thôi)."
+    },
+    {
+     "q": "Anna: \"I'm sorry I'm late.\" - Tom: \"______\"",
+     "opts": [
+      "You're welcome.",
+      "That's a good idea.",
+      "Thank you.",
+      "Never mind. Come in."
+     ],
+     "a": 3,
+     "ex": "Đáp lại lời xin lỗi, ta dùng \"Never mind\" (Không sao đâu). \"You're welcome\" dùng để đáp lời cảm ơn."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word(s) CLOSEST in meaning to the underlined word(s) in each of the following questions from 21 to 22.",
+   "qs": [
+    {
+     "q": "The government is encouraging people to [[adopt]] a greener lifestyle.",
+     "opts": [
+      "give up",
+      "avoid",
+      "criticise",
+      "start following"
+     ],
+     "a": 3,
+     "ex": "\"adopt\" (áp dụng, theo) gần nghĩa nhất với \"start following\" (bắt đầu làm theo). \"give up\" (từ bỏ) và \"avoid\" (tránh) có nghĩa ngược lại."
+    },
+    {
+     "q": "Smartphones can be very [[practical]] devices for students.",
+     "opts": [
+      "expensive",
+      "modern",
+      "useful",
+      "heavy"
+     ],
+     "a": 2,
+     "ex": "\"practical\" (thiết thực, hữu ích) gần nghĩa nhất với \"useful\" (có ích). Các từ còn lại không cùng nghĩa."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word(s) OPPOSITE in meaning to the underlined word(s) in each of the following questions from 23 to 24.",
+   "qs": [
+    {
+     "q": "She always tells the truth; she is a [[truthful]] girl.",
+     "opts": [
+      "honest",
+      "careful",
+      "dishonest",
+      "polite"
+     ],
+     "a": 2,
+     "ex": "\"truthful\" (trung thực) trái nghĩa với \"dishonest\" (không trung thực). \"honest\" là từ đồng nghĩa."
+    },
+    {
+     "q": "The concert hall was [[crowded]] with fans before the show.",
+     "opts": [
+      "full",
+      "busy",
+      "empty",
+      "noisy"
+     ],
+     "a": 2,
+     "ex": "\"crowded\" (đông đúc) trái nghĩa với \"empty\" (trống không). \"full\" và \"busy\" có nghĩa gần giống \"crowded\"."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the underlined part that needs correction in each of the following questions from 25 to 27.",
+   "qs": [
+    {
+     "q": "My mother [[often]] goes to the market, but [[this morning]] she [[went to]] the supermarket [[and buys]] some fruit.",
+     "opts": [
+      "often",
+      "this morning",
+      "went to",
+      "and buys"
+     ],
+     "a": 3,
+     "ex": "\"and buys\" phải sửa thành \"and bought\" vì hành động xảy ra \"this morning\" (đã qua), cùng thì quá khứ đơn với \"went\".",
+     "fixed": true
+    },
+    {
+     "q": "Robots [[have used]] [[in]] factories [[for]] many years [[to do]] dangerous jobs.",
+     "opts": [
+      "have used",
+      "in",
+      "for",
+      "to do"
+     ],
+     "a": 0,
+     "ex": "\"have used\" phải sửa thành \"have been used\" vì robot được sử dụng (bị động) và \"for many years\" là dấu hiệu thì hiện tại hoàn thành.",
+     "fixed": true
+    },
+    {
+     "q": "We [[decided]] [[helping]] the elderly people [[in]] our neighbourhood [[last]] summer.",
+     "opts": [
+      "decided",
+      "helping",
+      "in",
+      "last"
+     ],
+     "a": 1,
+     "ex": "\"helping\" phải sửa thành \"to help\" vì cấu trúc \"decide + to V\" (quyết định làm gì).",
+     "fixed": true
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the sentence that is closest in meaning to each of the following questions from 28 to 30.",
+   "qs": [
+    {
+     "q": "This is the first time I have played the trumpet.",
+     "opts": [
+      "I played the trumpet for the first time before.",
+      "I have played the trumpet many times.",
+      "I didn't play the trumpet since last year.",
+      "I have never played the trumpet before."
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"This is the first time + S + have/has + V3\" = \"S + have/has + never + V3 + before\". Câu \"many times\" có nghĩa ngược lại."
+    },
+    {
+     "q": "They will hold the music festival in the city centre.",
+     "opts": [
+      "The music festival will hold in the city centre.",
+      "The music festival is held in the city centre.",
+      "The music festival will be held in the city centre.",
+      "The music festival was held in the city centre."
+     ],
+     "a": 2,
+     "ex": "Bị động thì tương lai đơn: \"S + will be + V3\". \"hold\" có V3 là \"held\", nên \"will be held\" giữ nguyên nghĩa và thì của câu gốc."
+    },
+    {
+     "q": "My father doesn't allow me to play computer games after 10 p.m.",
+     "opts": [
+      "My father doesn't let me to play computer games after 10 p.m.",
+      "My father makes me play computer games after 10 p.m.",
+      "My father doesn't let me play computer games after 10 p.m.",
+      "My father lets me play computer games after 10 p.m."
+     ],
+     "a": 2,
+     "ex": "\"allow somebody to V\" = \"let somebody V\" (cho phép ai làm gì). Sau \"let\" dùng V nguyên mẫu không \"to\"."
+    }
+   ]
+  }
+ ]
+}

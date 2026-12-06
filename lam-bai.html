@@ -60,7 +60,10 @@
     .opt:hover { border-color: #a5b4fc; }
     .opt.sel { border-color: var(--indigo); background: var(--indigo-soft); }
     .opt.sel .L { background: var(--indigo); border-color: var(--indigo); color: #fff; }
-    .opt u { text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 800; }
+    .opt u, .q-text u { text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 800; }
+    .q-text.labels { line-height: 2.2; }
+    .q-text u.seg { position: relative; }
+    .q-text u.seg sub { position: absolute; left: 50%; transform: translateX(-50%); bottom: -1.05em; font-size: 11px; font-weight: 800; color: var(--indigo-d); line-height: 1; }
     .graded .opt { cursor: default; }
     .graded .opt:hover { border-color: var(--line); }
     .opt.right { border-color: var(--green); background: var(--green-soft); }
@@ -134,7 +137,8 @@
 
   <script>
     // Trang làm bài chung: lam-bai.html?id=<tên file trong thư mục quiz/, không có .json>
-    // File JSON: { id, title, grade, series, sections: [{ instr, qs: [{ q, opts[4], a (0-3), ex, u? }] }] }
+    // File JSON: { id, title, grade, series, sections: [{ instr, qs: [{ q, opts[4], a (0-3), ex, u?, fixed? }] }] }
+    // fixed: true = không đảo phương án (câu tìm lỗi sai, phương án theo thứ tự gạch chân trong câu).
     // u: chữ cái cần gạch chân (lần xuất hiện đầu tiên trong mỗi phương án; thêm "$" để lấy lần cuối) cho câu phát âm.
     const LETTERS = "ABCD";
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -159,6 +163,7 @@
     let graded = false, armed = false, startAt = 0, tick = null;
 
     function underline(text, letter) {
+      if (text.includes("[[")) return mark(text);
       if (!letter) return esc(text);
       // "s$" = gạch chân lần xuất hiện cuối (đuôi -s/-es), còn lại là lần xuất hiện đầu
       const last = letter.endsWith("$");
@@ -167,14 +172,18 @@
       if (i < 0) return esc(text);
       return esc(text.slice(0, i)) + "<u>" + esc(text.slice(i, i + letter.length)) + "</u>" + esc(text.slice(i + letter.length));
     }
-    const stemHtml = s => esc(s).replace(/\n/g, "<br>");
+    // [[...]] trong câu hỏi/phương án = phần gạch chân. labels: thêm chữ A B C D dưới phần gạch chân (câu tìm lỗi sai)
+    function mark(s, labels) {
+      let k = 0;
+      return esc(s).replace(/\[\[(.*?)\]\]/g, (_, t) => labels ? `<u class="seg">${t}<sub>${LETTERS[k++]}</sub></u>` : `<u>${t}</u>`).replace(/\n/g, "<br>");
+    }
 
     function build(onlyKeys) {
       // Đảo câu trong từng phần (giữ thứ tự các phần), đảo phương án trong từng câu.
       items = [];
       data.sections.forEach((sec, si) => {
         const qs = sec.qs.map((q, qi) => ({ q, key: si + "-" + qi })).filter(x => !onlyKeys || onlyKeys.includes(x.key));
-        shuffle(qs).forEach(x => items.push({ sec: si, q: x.q, key: x.key, order: shuffle([0, 1, 2, 3]) }));
+        shuffle(qs).forEach(x => items.push({ sec: si, q: x.q, key: x.key, order: x.q.fixed ? [0, 1, 2, 3] : shuffle([0, 1, 2, 3]) }));
       });
       answers = {}; graded = false; armed = false;
       $("result").innerHTML = "";
@@ -199,7 +208,7 @@
         let cls = "q";
         if (graded) cls += chosen === q.a ? " ok" : " bad";
         html += `<div class="${cls}" id="q-${it.key}" data-key="${it.key}">
-          <div class="q-head"><span class="q-no">${n}</span><div class="q-text">${stemHtml(q.q)}</div></div>
+          <div class="q-head"><span class="q-no">${n}</span><div class="q-text${q.fixed ? " labels" : ""}">${mark(q.q, q.fixed)}</div></div>
           <div class="opts${isShort ? " short" : ""}">
             ${it.order.map((oi, pos) => {
               let oc = "opt";
