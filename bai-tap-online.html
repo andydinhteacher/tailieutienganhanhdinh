@@ -6,7 +6,7 @@
   <title>Bài tập online miễn phí cho học sinh | Mr. Anh Đinh</title>
   <meta name="description" content="Bài ôn tập Tiếng Anh online miễn phí trên Azota theo từng Unit, Global Success. Làm trên điện thoại, chấm điểm ngay. Mr. Anh Đinh." />
   <meta property="og:title" content="Bài tập online miễn phí – Mr. Anh Đinh" />
-  <meta property="og:description" content="Ôn thi HKI Tiếng Anh 9 Global Success: Unit 4, 5, 6 và bài giữa HKI. Làm trên điện thoại, chấm điểm ngay." />
+  <meta property="og:description" content="Ôn thi HKI Tiếng Anh 8 và 9 Global Success theo từng Unit. Làm trên điện thoại, chấm điểm ngay." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#4338ca" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -137,6 +137,13 @@
     // Mỗi lớp là 1 tab; mỗi nhóm (đợt ôn) gồm nhiều bài. Nhóm mới đặt lên đầu, isNew: true để hiện nhãn "Mới".
     // meta: số câu / thời gian (để trống "" nếu không ghi).
     const LEVELS = [
+      { id: "8", label: "Lớp 8 Global Success", hero: "Lớp 8", upsellQ: "Lớp 8 - Global Success", groups: [
+        { name: "Ôn thi học kì I (HKI)", isNew: true, items: [
+          { title: "Unit 4", meta: "", url: "https://azota.vn/de-thi/8ferqw" },
+          { title: "Unit 5", meta: "", url: "https://azota.vn/de-thi/exmfzx" },
+          { title: "Unit 6", meta: "", url: "https://azota.vn/de-thi/wga353" }
+        ]}
+      ]},
       { id: "9", label: "Lớp 9 Global Success", hero: "Lớp 9", upsellQ: "Global Success HKI", groups: [
         { name: "Ôn thi học kì I (HKI)", isNew: true, items: [
           { title: "Unit 4", meta: "", url: "https://azota.vn/de-thi/1whcws" },
@@ -152,7 +159,8 @@
 
     let current = LEVELS[0];
     try {
-      const want = new URLSearchParams(location.search).get("lop");
+      // ?lop=… trong link được ưu tiên, nếu không thì mở lớp em đã chọn lần trước
+      const want = new URLSearchParams(location.search).get("lop") || localStorage.getItem("bto_lop");
       const found = LEVELS.find(x => x.id === want);
       if (found) current = found;
     } catch (e) {}
@@ -206,6 +214,7 @@
       const b = e.target.closest("[data-level]");
       if (!b) return;
       current = LEVELS.find(x => x.id === b.dataset.level);
+      try { localStorage.setItem("bto_lop", current.id); } catch (err) {}
       try { const u = new URL(location.href); u.searchParams.set("lop", current.id); history.replaceState(null, "", u); } catch (err) {}
       render();
     });
