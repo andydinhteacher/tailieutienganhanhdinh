@@ -1,0 +1,362 @@
+{
+ "id": "lop6-unit5",
+ "title": "Unit 5: Natural Wonders of Viet Nam",
+ "grade": "6",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 4.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "waterfall",
+      "desert",
+      "natural",
+      "mountain"
+     ],
+     "a": 2,
+     "ex": "\"natural\" /ˈnætʃrəl/ có \"t\" đọc là /tʃ/. Các từ còn lại \"waterfall\" /ˈwɔːtəfɔːl/, \"desert\" /ˈdezət/, \"mountain\" /ˈmaʊntən/ có \"t\" đọc là /t/.",
+     "u": "t"
+    },
+    {
+     "q": "",
+     "opts": [
+      "island",
+      "Wednesday",
+      "guide",
+      "wonder"
+     ],
+     "a": 1,
+     "ex": "\"Wednesday\" /ˈwenzdeɪ/ có \"d\" là âm câm, không được phát âm. Các từ còn lại \"island\" /ˈaɪlənd/, \"guide\" /ɡaɪd/, \"wonder\" /ˈwʌndə/ có \"d\" đọc là /d/.",
+     "u": "d"
+    },
+    {
+     "q": "",
+     "opts": [
+      "plaster",
+      "backpack",
+      "camping",
+      "map"
+     ],
+     "a": 0,
+     "ex": "\"plaster\" /ˈplɑːstə/ có \"a\" đọc là /ɑː/. Các từ còn lại \"backpack\" /ˈbækpæk/, \"camping\" /ˈkæmpɪŋ/, \"map\" /mæp/ có \"a\" đọc là /æ/.",
+     "u": "a"
+    },
+    {
+     "q": "",
+     "opts": [
+      "compass",
+      "wonder",
+      "some",
+      "forest"
+     ],
+     "a": 3,
+     "ex": "\"forest\" /ˈfɒrɪst/ có \"o\" đọc là /ɒ/. Các từ còn lại \"compass\" /ˈkʌmpəs/, \"wonder\" /ˈwʌndə/, \"some\" /sʌm/ có \"o\" đọc là /ʌ/.",
+     "u": "o"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 5 to 8.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "desert",
+      "explore",
+      "island",
+      "forest"
+     ],
+     "a": 1,
+     "ex": "\"explore\" /ɪkˈsplɔː/ là động từ, trọng âm rơi vào âm tiết thứ hai. Các danh từ \"desert\" /ˈdezət/, \"island\" /ˈaɪlənd/, \"forest\" /ˈfɒrɪst/ có trọng âm rơi vào âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "forget",
+      "prepare",
+      "compass",
+      "explore"
+     ],
+     "a": 2,
+     "ex": "\"compass\" /ˈkʌmpəs/ là danh từ, trọng âm rơi vào âm tiết thứ nhất. Các động từ \"forget\" /fəˈɡet/, \"prepare\" /prɪˈpeə/, \"explore\" /ɪkˈsplɔː/ có trọng âm rơi vào âm tiết thứ hai."
+    },
+    {
+     "q": "",
+     "opts": [
+      "wonderful",
+      "beautiful",
+      "natural",
+      "amazing"
+     ],
+     "a": 3,
+     "ex": "\"amazing\" /əˈmeɪzɪŋ/ có trọng âm rơi vào âm tiết thứ hai. Các từ còn lại \"wonderful\" /ˈwʌndəfl/, \"beautiful\" /ˈbjuːtɪfl/, \"natural\" /ˈnætʃrəl/ có trọng âm rơi vào âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "dangerous",
+      "umbrella",
+      "important",
+      "attraction"
+     ],
+     "a": 0,
+     "ex": "\"dangerous\" /ˈdeɪndʒərəs/ có trọng âm rơi vào âm tiết thứ nhất. Các từ còn lại \"umbrella\" /ʌmˈbrelə/, \"important\" /ɪmˈpɔːtnt/, \"attraction\" /əˈtrækʃn/ có trọng âm rơi vào âm tiết thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 9 to 24.",
+   "qs": [
+    {
+     "q": "People didn't make Ganh Da Dia. They are ______ rocks.",
+     "opts": [
+      "man-made",
+      "natural",
+      "modern",
+      "crowded"
+     ],
+     "a": 1,
+     "ex": "Con người không tạo ra Gành Đá Đĩa (\"People didn't make\") nên đó là đá \"natural\" (tự nhiên). \"man-made\" (nhân tạo) mang nghĩa ngược lại."
+    },
+    {
+     "q": "Ha Long Bay has thousands of big and small ______.",
+     "opts": [
+      "islands",
+      "deserts",
+      "waterfalls",
+      "valleys"
+     ],
+     "a": 0,
+     "ex": "Vịnh Hạ Long nổi tiếng với hàng nghìn hòn đảo lớn nhỏ: \"islands\" /ˈaɪləndz/. Sa mạc, thác nước hay thung lũng không có trên vịnh."
+    },
+    {
+     "q": "A ______ is a large area of land with very little water.",
+     "opts": [
+      "forest",
+      "river",
+      "desert",
+      "lake"
+     ],
+     "a": 2,
+     "ex": "\"desert\" /ˈdezət/ (sa mạc) là vùng đất rộng lớn có rất ít nước. \"river\" (sông) và \"lake\" (hồ) đều có nhiều nước, \"forest\" là rừng."
+    },
+    {
+     "q": "It's so sunny today. I need to put on some ______.",
+     "opts": [
+      "plaster",
+      "compass",
+      "scissors",
+      "suncream"
+     ],
+     "a": 3,
+     "ex": "Trời nắng nên cần bôi \"suncream\" (kem chống nắng). Cụm \"put on some suncream\" lấy từ SGK phần A Closer Look 1."
+    },
+    {
+     "q": "We're lost. Please give me the ______.",
+     "opts": [
+      "compass",
+      "sleeping bag",
+      "suncream",
+      "plaster"
+     ],
+     "a": 0,
+     "ex": "Khi bị lạc (\"We're lost\") ta cần \"compass\" /ˈkʌmpəs/ (la bàn) để tìm phương hướng. Túi ngủ, kem chống nắng hay băng dán không giúp tìm đường."
+    },
+    {
+     "q": "A ______ is very useful when you go camping overnight.",
+     "opts": [
+      "scissors",
+      "sleeping bag",
+      "plaster",
+      "compass"
+     ],
+     "a": 1,
+     "ex": "Khi cắm trại qua đêm (\"camping overnight\") thì \"sleeping bag\" (túi ngủ) rất hữu ích. \"scissors\" luôn ở dạng số nhiều nên không đi với \"A\"."
+    },
+    {
+     "q": "My foot hurts. I need to put a ______ on my foot.",
+     "opts": [
+      "backpack",
+      "suncream",
+      "plaster",
+      "waterproof coat"
+     ],
+     "a": 2,
+     "ex": "Chân bị đau (\"My foot hurts\") nên cần dán \"plaster\" /ˈplɑːstə/ (băng dán cá nhân). Câu lấy từ SGK phần A Closer Look 1."
+    },
+    {
+     "q": "Ban Gioc is a famous ______ in Cao Bang.",
+     "opts": [
+      "desert",
+      "island",
+      "bay",
+      "waterfall"
+     ],
+     "a": 3,
+     "ex": "Bản Giốc là thác nước nổi tiếng ở Cao Bằng: \"waterfall\" /ˈwɔːtəfɔːl/. Cao Bằng là tỉnh miền núi nên không có sa mạc, đảo hay vịnh."
+    },
+    {
+     "q": "I have ______ questions to ask you.",
+     "opts": [
+      "a few",
+      "a little",
+      "much",
+      "any"
+     ],
+     "a": 0,
+     "ex": "\"questions\" là danh từ đếm được số nhiều nên dùng \"a few\" (một vài). \"a little\" và \"much\" đi với danh từ không đếm được, \"any\" không dùng trong câu khẳng định."
+    },
+    {
+     "q": "Australia is very nice. It has ______ natural wonders.",
+     "opts": [
+      "much",
+      "many",
+      "a little",
+      "any"
+     ],
+     "a": 1,
+     "ex": "\"wonders\" là danh từ đếm được số nhiều nên dùng \"many\" (nhiều). \"much\" và \"a little\" chỉ đi với danh từ không đếm được."
+    },
+    {
+     "q": "There isn't ______ milk in the fridge. It's empty.",
+     "opts": [
+      "some",
+      "many",
+      "any",
+      "a few"
+     ],
+     "a": 2,
+     "ex": "Câu phủ định (\"isn't\") với danh từ không đếm được \"milk\" dùng \"any\". \"many\" và \"a few\" đi với danh từ đếm được, \"some\" thường dùng trong câu khẳng định."
+    },
+    {
+     "q": "How ______ sugar do you need for your tea, Mum?",
+     "opts": [
+      "much",
+      "many",
+      "few",
+      "any"
+     ],
+     "a": 0,
+     "ex": "\"sugar\" là danh từ không đếm được nên hỏi số lượng dùng \"How much\". \"How many\" chỉ đi với danh từ đếm được số nhiều."
+    },
+    {
+     "q": "We've got very ______ time before our train leaves. We must hurry up!",
+     "opts": [
+      "much",
+      "few",
+      "many",
+      "little"
+     ],
+     "a": 3,
+     "ex": "\"time\" là danh từ không đếm được, và \"We must hurry up\" cho thấy còn rất ít thời gian nên dùng \"very little\". \"few\" và \"many\" đi với danh từ đếm được."
+    },
+    {
+     "q": "You ______ make lots of noise in the museum.",
+     "opts": [
+      "must",
+      "mustn't",
+      "don't must",
+      "mustn't to"
+     ],
+     "a": 1,
+     "ex": "Không được làm ồn trong bảo tàng, đây là điều bị cấm nên dùng \"mustn't + V nguyên mẫu\". \"mustn't to\" sai vì sau \"must/mustn't\" không có \"to\"."
+    },
+    {
+     "q": "You ______ leave the hotel room before 12 o'clock.",
+     "opts": [
+      "must",
+      "musts",
+      "must to",
+      "are must"
+     ],
+     "a": 0,
+     "ex": "Diễn tả việc bắt buộc phải làm ta dùng \"must + V nguyên mẫu\". \"must\" không thêm \"-s\" với mọi chủ ngữ và không đi với \"to\"."
+    },
+    {
+     "q": "When visiting the Himalayas, you ______ travel alone. Always go in a group.",
+     "opts": [
+      "must",
+      "can",
+      "mustn't",
+      "will"
+     ],
+     "a": 2,
+     "ex": "\"Always go in a group\" (luôn đi theo nhóm) cho thấy việc đi một mình bị cấm, nên dùng \"mustn't travel alone\". \"must\" và \"can\" mang nghĩa ngược lại."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 25 to 30.",
+   "qs": [
+    {
+     "q": "Steven: \"Duong, let's go for a picnic this Sunday.\" – Duong: \"______ What time can we meet?\"",
+     "opts": [
+      "You're welcome.",
+      "That's fine.",
+      "Not at all.",
+      "I'm sorry."
+     ],
+     "a": 1,
+     "ex": "Đồng ý với lời rủ đi dã ngoại ta dùng \"That's fine.\" (Được đấy). \"You're welcome\" và \"Not at all\" dùng để đáp lời cảm ơn."
+    },
+    {
+     "q": "Duong: \"What time can we meet?\" – Steven: \"______\"",
+     "opts": [
+      "At the park.",
+      "Yes, we can.",
+      "It's Sunday.",
+      "How about 9 o'clock?"
+     ],
+     "a": 3,
+     "ex": "Câu hỏi \"What time\" hỏi giờ hẹn, nên đáp bằng gợi ý thời gian: \"How about 9 o'clock?\" \"At the park\" trả lời cho \"Where\", \"It's Sunday\" nói về ngày."
+    },
+    {
+     "q": "Steven: \"How about 9 o'clock?\" – Duong: \"______\"",
+     "opts": [
+      "Sure. I'll meet you at that time.",
+      "No, I don't.",
+      "Yes, it is.",
+      "It's 9 o'clock now."
+     ],
+     "a": 0,
+     "ex": "Đồng ý với giờ hẹn được đề xuất ta nói \"Sure. I'll meet you at that time.\" Đây là câu trong đoạn hội thoại mẫu phần Communication."
+    },
+    {
+     "q": "A: \"Can we meet at 7 p.m. on Saturday?\" – B: \"______ How about 8 p.m.?\"",
+     "opts": [
+      "Great!",
+      "Yes, sure.",
+      "Sorry, I'm busy then.",
+      "That's fine."
+     ],
+     "a": 2,
+     "ex": "Người nói đề xuất giờ khác (\"How about 8 p.m.?\") nên trước đó phải từ chối giờ cũ: \"Sorry, I'm busy then.\" \"Great!\", \"Yes, sure\", \"That's fine\" đều là đồng ý."
+    },
+    {
+     "q": "A: \"Let's go to Ha Long Bay next weekend.\" – B: \"______\"",
+     "opts": [
+      "It's in Quang Ninh.",
+      "Great idea!",
+      "Yes, I am.",
+      "You mustn't."
+     ],
+     "a": 1,
+     "ex": "Đáp lại lời rủ \"Let's ...\" ta có thể đồng ý bằng \"Great idea!\" (Ý hay đấy!). \"It's in Quang Ninh\" chỉ nói vị trí, không đáp lại lời rủ."
+    },
+    {
+     "q": "A: \"I'd like to go to the Himalayas next month.\" – B: \"OK. ______ It's cold and rainy there!\"",
+     "opts": [
+      "You mustn't bring warm clothes.",
+      "You must wear shorts and T-shirts.",
+      "You must travel alone.",
+      "You must bring a waterproof coat."
+     ],
+     "a": 3,
+     "ex": "Trời lạnh và mưa (\"cold and rainy\") nên lời khuyên hợp lý là \"You must bring a waterproof coat.\" (phải mang áo chống nước). Các lựa chọn còn lại trái với ngữ cảnh và quy định khi đi Himalayas."
+    }
+   ]
+  }
+ ]
+}

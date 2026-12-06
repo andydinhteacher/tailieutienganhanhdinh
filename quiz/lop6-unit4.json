@@ -1,0 +1,362 @@
+{
+ "id": "lop6-unit4",
+ "title": "Unit 4: My Neighbourhood",
+ "grade": "6",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 4.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "cheap",
+      "clean",
+      "heavy",
+      "peaceful"
+     ],
+     "a": 2,
+     "ex": "\"heavy\" /ˈhevi/ có \"ea\" đọc là /e/. Các từ còn lại \"cheap\" /tʃiːp/, \"clean\" /kliːn/, \"peaceful\" /ˈpiːsfl/ có \"ea\" đọc là /iː/.",
+     "u": "ea"
+    },
+    {
+     "q": "",
+     "opts": [
+      "village",
+      "city",
+      "visit",
+      "quiet"
+     ],
+     "a": 3,
+     "ex": "\"quiet\" /ˈkwaɪət/ có \"i\" đọc là /aɪ/. Các từ còn lại \"village\" /ˈvɪlɪdʒ/, \"city\" /ˈsɪti/, \"visit\" /ˈvɪzɪt/ có \"i\" đọc là /ɪ/.",
+     "u": "i"
+    },
+    {
+     "q": "",
+     "opts": [
+      "beach",
+      "near",
+      "seafood",
+      "please"
+     ],
+     "a": 1,
+     "ex": "\"near\" /nɪə/ có \"ea\" đọc là /ɪə/. Các từ còn lại \"beach\" /biːtʃ/, \"seafood\" /ˈsiːfuːd/, \"please\" /pliːz/ có \"ea\" đọc là /iː/.",
+     "u": "ea"
+    },
+    {
+     "q": "",
+     "opts": [
+      "sky",
+      "busy",
+      "noisy",
+      "friendly"
+     ],
+     "a": 0,
+     "ex": "\"sky\" /skaɪ/ có \"y\" đọc là /aɪ/. Các từ còn lại \"busy\" /ˈbɪzi/, \"noisy\" /ˈnɔɪzi/, \"friendly\" /ˈfrendli/ có \"y\" cuối từ đọc là /i/.",
+     "u": "y"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 5 to 8.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "noisy",
+      "modern",
+      "suggest",
+      "temple"
+     ],
+     "a": 2,
+     "ex": "\"suggest\" /səˈdʒest/ là động từ, trọng âm rơi vào âm tiết thứ hai. Các từ còn lại \"noisy\" /ˈnɔɪzi/, \"modern\" /ˈmɒdn/, \"temple\" /ˈtempl/ là tính từ/danh từ, trọng âm rơi vào âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "decide",
+      "boring",
+      "describe",
+      "arrive"
+     ],
+     "a": 1,
+     "ex": "\"boring\" /ˈbɔːrɪŋ/ là tính từ, trọng âm rơi vào âm tiết thứ nhất. Các động từ \"decide\" /dɪˈsaɪd/, \"describe\" /dɪˈskraɪb/, \"arrive\" /əˈraɪv/ có trọng âm rơi vào âm tiết thứ hai."
+    },
+    {
+     "q": "",
+     "opts": [
+      "expensive",
+      "exciting",
+      "convenient",
+      "gallery"
+     ],
+     "a": 3,
+     "ex": "\"gallery\" /ˈɡæləri/ có trọng âm rơi vào âm tiết thứ nhất. Các từ còn lại \"expensive\" /ɪkˈspensɪv/, \"exciting\" /ɪkˈsaɪtɪŋ/, \"convenient\" /kənˈviːniənt/ có trọng âm rơi vào âm tiết thứ hai."
+    },
+    {
+     "q": "",
+     "opts": [
+      "cathedral",
+      "beautiful",
+      "museum",
+      "historic"
+     ],
+     "a": 1,
+     "ex": "\"beautiful\" /ˈbjuːtɪfl/ có trọng âm rơi vào âm tiết thứ nhất. Các từ còn lại \"cathedral\" /kəˈθiːdrəl/, \"museum\" /mjuˈziːəm/, \"historic\" /hɪˈstɒrɪk/ có trọng âm rơi vào âm tiết thứ hai."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 9 to 24.",
+   "qs": [
+    {
+     "q": "We can see a lot of old paintings in the ______.",
+     "opts": [
+      "art gallery",
+      "railway station",
+      "square",
+      "temple"
+     ],
+     "a": 0,
+     "ex": "\"art gallery\" /ɑːt ˈɡæləri/ (phòng trưng bày nghệ thuật) là nơi trưng bày tranh. \"railway station\" là nhà ga, \"square\" là quảng trường, \"temple\" là đền, không phải nơi xem tranh."
+    },
+    {
+     "q": "My uncle goes to the ______ to take a train to Hai Phong.",
+     "opts": [
+      "cathedral",
+      "art gallery",
+      "railway station",
+      "square"
+     ],
+     "a": 2,
+     "ex": "Muốn đi tàu hỏa (\"take a train\") thì ta đến \"railway station\" (nhà ga xe lửa). \"cathedral\" là nhà thờ lớn, \"art gallery\" là phòng trưng bày, \"square\" là quảng trường."
+    },
+    {
+     "q": "Notre Dame ______ in Ho Chi Minh City is a big and beautiful church.",
+     "opts": [
+      "Temple",
+      "Cathedral",
+      "Station",
+      "Gallery"
+     ],
+     "a": 1,
+     "ex": "\"cathedral\" /kəˈθiːdrəl/ là nhà thờ lớn (church), ví dụ Nhà thờ Đức Bà ở TP. Hồ Chí Minh. \"temple\" là đền thờ, không phải nhà thờ Thiên Chúa giáo."
+    },
+    {
+     "q": "There are lots of cars and people in my street. It's very ______.",
+     "opts": [
+      "quiet",
+      "peaceful",
+      "boring",
+      "busy"
+     ],
+     "a": 3,
+     "ex": "Có nhiều xe cộ và người qua lại nên con phố rất \"busy\" (nhộn nhịp, đông đúc). \"quiet\" (yên tĩnh) và \"peaceful\" (thanh bình) trái nghĩa với ngữ cảnh, \"boring\" (buồn chán) không phù hợp."
+    },
+    {
+     "q": "I live in the ______ of Da Nang City, not in the city centre.",
+     "opts": [
+      "suburbs",
+      "squares",
+      "markets",
+      "temples"
+     ],
+     "a": 0,
+     "ex": "\"suburbs\" /ˈsʌbɜːbz/ là vùng ngoại ô, đối lập với \"city centre\" (trung tâm thành phố). Câu lấy từ bài đọc Khang's blog: \"I live in the suburbs of Da Nang City.\""
+    },
+    {
+     "q": "My neighbourhood is great for ______ activities because it has beautiful parks and sandy beaches.",
+     "opts": [
+      "indoor",
+      "outdoor",
+      "noisy",
+      "modern"
+     ],
+     "a": 1,
+     "ex": "Có công viên đẹp và bãi biển cát nên khu phố rất tốt cho các hoạt động \"outdoor\" (ngoài trời). \"indoor\" (trong nhà) không phù hợp với công viên và bãi biển."
+    },
+    {
+     "q": "There are many things I like about my neighbourhood, but I ______ the heavy traffic.",
+     "opts": [
+      "like",
+      "enjoy",
+      "dislike",
+      "love"
+     ],
+     "a": 2,
+     "ex": "Liên từ \"but\" chỉ sự tương phản với \"things I like\", nên cần động từ mang nghĩa ngược lại: \"dislike\" (không thích). \"like\", \"enjoy\", \"love\" đều mang nghĩa thích nên không hợp với \"but\"."
+    },
+    {
+     "q": "First, ______ the road, and then turn left.",
+     "opts": [
+      "go",
+      "cross",
+      "take",
+      "turn"
+     ],
+     "a": 1,
+     "ex": "Cụm từ chỉ đường \"cross the road\" nghĩa là băng qua đường. Câu lấy từ phần Getting Started: \"First, cross the road, and then turn left.\""
+    },
+    {
+     "q": "My neighbourhood is ______ than your neighbourhood.",
+     "opts": [
+      "noisy",
+      "noisier",
+      "more noisy",
+      "noisiest"
+     ],
+     "a": 1,
+     "ex": "Có \"than\" nên dùng so sánh hơn. \"noisy\" là tính từ hai âm tiết tận cùng bằng \"y\" nên đổi \"y\" thành \"i\" rồi thêm \"-er\": \"noisier\"."
+    },
+    {
+     "q": "A house in a city is normally ______ than a house in the countryside.",
+     "opts": [
+      "expensive",
+      "expensiver",
+      "more expensive",
+      "most expensive"
+     ],
+     "a": 2,
+     "ex": "\"expensive\" là tính từ dài (3 âm tiết) nên so sánh hơn có dạng \"more + adj + than\": \"more expensive than\". Không thêm \"-er\" vào tính từ dài."
+    },
+    {
+     "q": "The square in Ha Noi is ______ than the square in Hoi An.",
+     "opts": [
+      "big",
+      "biger",
+      "bigger",
+      "more big"
+     ],
+     "a": 2,
+     "ex": "\"big\" là tính từ ngắn tận cùng bằng một nguyên âm và một phụ âm, nên gấp đôi phụ âm cuối rồi thêm \"-er\": \"bigger\". Câu so sánh hai quảng trường với \"than\"."
+    },
+    {
+     "q": "Living in the countryside is ______ than living in a city.",
+     "opts": [
+      "more peaceful",
+      "peacefuler",
+      "peaceful",
+      "the most peaceful"
+     ],
+     "a": 0,
+     "ex": "\"peaceful\" là tính từ có đuôi \"-ful\", so sánh hơn dùng \"more + adj + than\": \"more peaceful than\". \"the most peaceful\" là so sánh nhất, không đi với \"than\"."
+    },
+    {
+     "q": "The weather is fine, and the food here is ______ than in other places.",
+     "opts": [
+      "good",
+      "gooder",
+      "more good",
+      "better"
+     ],
+     "a": 3,
+     "ex": "\"good\" là tính từ bất quy tắc, dạng so sánh hơn là \"better\". Câu lấy từ bài đọc Khang's blog: \"the food is better than in other places\"."
+    },
+    {
+     "q": "People in my village are ______ than people in the city.",
+     "opts": [
+      "friendly",
+      "friendlier",
+      "more friendlier",
+      "the friendliest"
+     ],
+     "a": 1,
+     "ex": "\"friendly\" tận cùng bằng \"y\" nên so sánh hơn là \"friendlier\". Không dùng \"more\" cùng với đuôi \"-er\", và \"the friendliest\" là so sánh nhất."
+    },
+    {
+     "q": "Binh Minh is noisier ______ Long Son.",
+     "opts": [
+      "then",
+      "as",
+      "than",
+      "that"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc so sánh hơn: S + be + adj-er + \"than\" + N. \"then\" (sau đó) dễ nhầm chính tả với \"than\" nhưng khác nghĩa."
+    },
+    {
+     "q": "Tan Ky House is nearer. ______ we go there first?",
+     "opts": [
+      "Shall",
+      "Let's",
+      "Are",
+      "Do"
+     ],
+     "a": 0,
+     "ex": "Để đưa ra gợi ý dưới dạng câu hỏi ta dùng \"Shall we + V?\". \"Let's\" dùng trong câu khẳng định (\"Let's go there first.\"), không đứng trong câu hỏi."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 25 to 30.",
+   "qs": [
+    {
+     "q": "A: \"Excuse me. Could you tell me the way to the cinema, please?\" – B: \"______\"",
+     "opts": [
+      "Yes, I'd love to.",
+      "Go along this street. It's on your left.",
+      "It's very noisy.",
+      "You're welcome."
+     ],
+     "a": 1,
+     "ex": "Người hỏi đường đến rạp chiếu phim nên câu trả lời phải là lời chỉ đường: \"Go along this street. It's on your left.\" Các câu còn lại không chỉ đường."
+    },
+    {
+     "q": "A: \"______\" – B: \"Go out of the station. Take the first turning on the right.\"",
+     "opts": [
+      "When does the post office open?",
+      "What is the post office like?",
+      "Excuse me. Where's the nearest post office, please?",
+      "How do you go to school?"
+     ],
+     "a": 2,
+     "ex": "Câu trả lời là lời chỉ đường, nên câu hỏi phải là hỏi đường: \"Where's the nearest post office, please?\" Câu hỏi về giờ mở cửa hay đặc điểm của bưu điện không phù hợp."
+    },
+    {
+     "q": "Nick: \"It's so beautiful. Where shall we go first?\" – Khang: \"______\"",
+     "opts": [
+      "I think we're lost.",
+      "Yes, we shall.",
+      "It's in Hoi An.",
+      "Let's go to Chua Cau."
+     ],
+     "a": 3,
+     "ex": "Nick hỏi nên đi đâu trước, Khang đưa ra gợi ý bằng \"Let's + V\": \"Let's go to Chua Cau.\" \"Yes, we shall\" chỉ dùng trả lời câu hỏi Yes/No."
+    },
+    {
+     "q": "A: \"Thank you very much.\" – B: \"______\"",
+     "opts": [
+      "You're welcome.",
+      "Yes, please.",
+      "Go straight.",
+      "I'm fine."
+     ],
+     "a": 0,
+     "ex": "Đáp lại lời cảm ơn ta dùng \"You're welcome.\" (Không có gì). \"Yes, please.\" dùng để nhận lời mời, không dùng đáp lời cảm ơn."
+    },
+    {
+     "q": "A: \"Is your neighbourhood quiet?\" – B: \"______\"",
+     "opts": [
+      "Yes, I am.",
+      "No, it doesn't.",
+      "No, it's noisy.",
+      "Yes, there is."
+     ],
+     "a": 2,
+     "ex": "Câu hỏi dùng \"Is ... ?\" nên câu trả lời dùng \"it is/isn't\". \"No, it's noisy.\" (Không, nó ồn ào) là câu trả lời đúng như mẫu trong SGK."
+    },
+    {
+     "q": "A: \"What do you like about your neighbourhood?\" – B: \"______\"",
+     "opts": [
+      "I live in the suburbs.",
+      "Yes, I do.",
+      "It's on your left.",
+      "The people are friendly and the food is good."
+     ],
+     "a": 3,
+     "ex": "Câu hỏi về điều bạn thích ở khu phố, nên trả lời bằng những điều tốt đẹp: \"The people are friendly and the food is good.\" \"I live in the suburbs\" trả lời câu hỏi \"Where do you live?\"."
+    }
+   ]
+  }
+ ]
+}

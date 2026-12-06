@@ -1,0 +1,362 @@
+{
+ "id": "lop6-unit6",
+ "title": "Unit 6: Our Tet Holiday",
+ "grade": "6",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions from 1 to 4.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "spring",
+      "sugar",
+      "sells",
+      "smile"
+     ],
+     "a": 1,
+     "ex": "\"sugar\" /ˈʃʊɡə/ có \"s\" đọc là /ʃ/. Các từ còn lại \"spring\" /sprɪŋ/, \"sells\" /selz/, \"smile\" /smaɪl/ có \"s\" đọc là /s/.",
+     "u": "s"
+    },
+    {
+     "q": "",
+     "opts": [
+      "celebrate",
+      "rice",
+      "special",
+      "December"
+     ],
+     "a": 2,
+     "ex": "\"special\" /ˈspeʃl/ có \"c\" đọc là /ʃ/. Các từ còn lại \"celebrate\" /ˈselɪbreɪt/, \"rice\" /raɪs/, \"December\" /dɪˈsembə/ có \"c\" đọc là /s/.",
+     "u": "c"
+    },
+    {
+     "q": "",
+     "opts": [
+      "sweets",
+      "cakes",
+      "fireworks",
+      "relatives"
+     ],
+     "a": 3,
+     "ex": "\"relatives\" /ˈrelətɪvz/ có đuôi \"s\" đọc là /z/ vì đứng sau âm hữu thanh /v/. Các từ còn lại \"sweets\", \"cakes\", \"fireworks\" có đuôi \"s\" đọc là /s/ vì đứng sau âm vô thanh /t/, /k/.",
+     "u": "s$"
+    },
+    {
+     "q": "",
+     "opts": [
+      "year",
+      "peach",
+      "clean",
+      "eat"
+     ],
+     "a": 0,
+     "ex": "\"year\" /jɪə/ có \"ea\" đọc là /ɪə/. Các từ còn lại \"peach\" /piːtʃ/, \"clean\" /kliːn/, \"eat\" /iːt/ có \"ea\" đọc là /iː/.",
+     "u": "ea"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions from 5 to 8.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "lucky",
+      "special",
+      "behave",
+      "midnight"
+     ],
+     "a": 2,
+     "ex": "\"behave\" /bɪˈheɪv/ là động từ, trọng âm rơi vào âm tiết thứ hai. Các từ còn lại \"lucky\" /ˈlʌki/, \"special\" /ˈspeʃl/, \"midnight\" /ˈmɪdnaɪt/ có trọng âm rơi vào âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "invite",
+      "prepare",
+      "behave",
+      "fireworks"
+     ],
+     "a": 3,
+     "ex": "\"fireworks\" /ˈfaɪəwɜːks/ là danh từ, trọng âm rơi vào âm tiết thứ nhất. Các động từ \"invite\" /ɪnˈvaɪt/, \"prepare\" /prɪˈpeə/, \"behave\" /bɪˈheɪv/ có trọng âm rơi vào âm tiết thứ hai."
+    },
+    {
+     "q": "",
+     "opts": [
+      "tradition",
+      "celebrate",
+      "decorate",
+      "family"
+     ],
+     "a": 0,
+     "ex": "\"tradition\" /trəˈdɪʃn/ có trọng âm rơi vào âm tiết thứ hai. Các từ còn lại \"celebrate\" /ˈselɪbreɪt/, \"decorate\" /ˈdekəreɪt/, \"family\" /ˈfæməli/ có trọng âm rơi vào âm tiết thứ nhất."
+    },
+    {
+     "q": "",
+     "opts": [
+      "calendar",
+      "remember",
+      "relative",
+      "furniture"
+     ],
+     "a": 1,
+     "ex": "\"remember\" /rɪˈmembə/ có trọng âm rơi vào âm tiết thứ hai. Các từ còn lại \"calendar\" /ˈkælɪndə/, \"relative\" /ˈrelətɪv/, \"furniture\" /ˈfɜːnɪtʃə/ có trọng âm rơi vào âm tiết thứ nhất."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions from 9 to 24.",
+   "qs": [
+    {
+     "q": "People often watch ______ at midnight on New Year's Eve.",
+     "opts": [
+      "furniture",
+      "fireworks",
+      "wishes",
+      "fun"
+     ],
+     "a": 1,
+     "ex": "Cụm từ \"watch fireworks\" nghĩa là xem pháo hoa, hoạt động quen thuộc lúc giao thừa. \"furniture\" là đồ đạc, \"wishes\" là lời chúc, không đi với \"watch\"."
+    },
+    {
+     "q": "Children are happy at Tet because they get ______ from their grandparents.",
+     "opts": [
+      "lucky money",
+      "peach flowers",
+      "special food",
+      "family gathering"
+     ],
+     "a": 0,
+     "ex": "Ngày Tết trẻ em được ông bà mừng tuổi: \"get lucky money\" (nhận tiền lì xì). Câu dựa theo Getting Started: \"children get lucky money\"."
+    },
+    {
+     "q": "In Viet Nam, we ______ Tet in January or February.",
+     "opts": [
+      "clean",
+      "cook",
+      "celebrate",
+      "buy"
+     ],
+     "a": 2,
+     "ex": "\"celebrate Tet\" nghĩa là đón, ăn mừng Tết. Câu lấy từ SGK phần A Closer Look 1: \"In Viet Nam, we celebrate Tet in January or February.\""
+    },
+    {
+     "q": "At Tet, we decorate our houses with ______ flowers.",
+     "opts": [
+      "lucky",
+      "rice",
+      "fun",
+      "peach"
+     ],
+     "a": 3,
+     "ex": "\"peach flowers\" là hoa đào, loài hoa dùng để trang trí nhà ngày Tết ở miền Bắc. Câu lấy từ SGK phần A Closer Look 1."
+    },
+    {
+     "q": "Children should help their parents to ______ their houses before Tet.",
+     "opts": [
+      "clean",
+      "watch",
+      "give",
+      "wish"
+     ],
+     "a": 0,
+     "ex": "Trước Tết trẻ em nên giúp bố mẹ \"clean their houses\" (dọn dẹp nhà cửa). \"watch\", \"give\", \"wish\" không đi với \"houses\" theo nghĩa này."
+    },
+    {
+     "q": "People do a lot of ______ before Tet.",
+     "opts": [
+      "fireworks",
+      "shopping",
+      "wishes",
+      "relatives"
+     ],
+     "a": 1,
+     "ex": "Cụm từ \"do a lot of shopping\" nghĩa là mua sắm nhiều. Câu lấy từ SGK phần A Closer Look 1: \"People do a lot of shopping before Tet.\""
+    },
+    {
+     "q": "At Tet, we often ______ our relatives and wish them a happy new year.",
+     "opts": [
+      "make",
+      "watch",
+      "visit",
+      "have"
+     ],
+     "a": 2,
+     "ex": "Cụm từ \"visit relatives\" nghĩa là đi thăm họ hàng. Đây là một trong các cụm động từ + danh từ trong phần A Closer Look 1 (visit – relatives)."
+    },
+    {
+     "q": "On New Year's Eve, I often ______ a wish for my family.",
+     "opts": [
+      "do",
+      "take",
+      "have",
+      "make"
+     ],
+     "a": 3,
+     "ex": "Cụm từ cố định \"make a wish\" nghĩa là ước một điều ước. Không nói \"do a wish\" hay \"take a wish\"."
+    },
+    {
+     "q": "Nam, you ______ come in with your raincoat on.",
+     "opts": [
+      "shouldn't",
+      "should",
+      "don't should",
+      "shouldn't to"
+     ],
+     "a": 0,
+     "ex": "Mặc áo mưa vào nhà là việc không nên làm nên dùng \"shouldn't + V nguyên mẫu\". Sau \"should/shouldn't\" không dùng \"to\", và không nói \"don't should\"."
+    },
+    {
+     "q": "Children ______ behave well at Tet.",
+     "opts": [
+      "shouldn't",
+      "should",
+      "should to",
+      "shoulds"
+     ],
+     "a": 1,
+     "ex": "Cư xử ngoan ngoãn (\"behave well\") là việc nên làm nên dùng \"should + V nguyên mẫu\". \"should\" không thêm \"-s\" và không đi với \"to\"."
+    },
+    {
+     "q": "You ______ eat lots of sweets. They are bad for your teeth.",
+     "opts": [
+      "should",
+      "must",
+      "shouldn't",
+      "can"
+     ],
+     "a": 2,
+     "ex": "Kẹo có hại cho răng (\"bad for your teeth\") nên lời khuyên là \"shouldn't eat lots of sweets\". \"should\", \"must\" và \"can\" đều trái với ngữ cảnh."
+    },
+    {
+     "q": "We ______ break anything at Tet because it brings bad luck.",
+     "opts": [
+      "should",
+      "don't should",
+      "aren't",
+      "shouldn't"
+     ],
+     "a": 3,
+     "ex": "Làm vỡ đồ ngày Tết bị coi là xui xẻo (\"bad luck\") nên dùng \"shouldn't break anything\". Không nói \"don't should\" hay \"aren't + V\"."
+    },
+    {
+     "q": "You ______ keep quiet in the library.",
+     "opts": [
+      "should",
+      "shouldn't",
+      "don't",
+      "aren't"
+     ],
+     "a": 0,
+     "ex": "Giữ trật tự trong thư viện là việc nên làm nên dùng \"should keep quiet\". Câu lấy từ SGK phần A Closer Look 2 (biển báo ở thư viện)."
+    },
+    {
+     "q": "I need ______ colour paper to decorate my room.",
+     "opts": [
+      "any",
+      "some",
+      "many",
+      "a few"
+     ],
+     "a": 1,
+     "ex": "Câu khẳng định với danh từ không đếm được \"paper\" dùng \"some\". \"any\" dùng trong câu phủ định và câu hỏi, \"many\" và \"a few\" đi với danh từ đếm được."
+    },
+    {
+     "q": "Do you have ______ free time for sports?",
+     "opts": [
+      "many",
+      "a",
+      "any",
+      "a few"
+     ],
+     "a": 2,
+     "ex": "Trong câu hỏi, danh từ không đếm được \"free time\" đi với \"any\". \"many\" và \"a few\" dùng với danh từ đếm được, \"a\" dùng với danh từ đếm được số ít."
+    },
+    {
+     "q": "There aren't ______ eggs in the fridge.",
+     "opts": [
+      "any",
+      "some",
+      "much",
+      "a little"
+     ],
+     "a": 0,
+     "ex": "Câu phủ định (\"aren't\") với danh từ đếm được số nhiều \"eggs\" dùng \"any\". \"much\" và \"a little\" chỉ dùng với danh từ không đếm được."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges from 25 to 30.",
+   "qs": [
+    {
+     "q": "A: \"Happy New Year!\" – B: \"______\"",
+     "opts": [
+      "You're welcome.",
+      "Yes, I do.",
+      "Happy New Year to you, too!",
+      "Good idea!"
+     ],
+     "a": 2,
+     "ex": "Đáp lại lời chúc năm mới, ta chúc lại: \"Happy New Year to you, too!\" \"You're welcome\" dùng để đáp lời cảm ơn."
+    },
+    {
+     "q": "A: \"I wish you a year full of fun!\" – B: \"______\"",
+     "opts": [
+      "Not at all.",
+      "Thank you. The same to you!",
+      "Yes, it is.",
+      "That's right."
+     ],
+     "a": 1,
+     "ex": "Khi được chúc, ta cảm ơn và chúc lại: \"Thank you. The same to you!\" \"Not at all\" dùng để đáp lời cảm ơn hoặc xin lỗi."
+    },
+    {
+     "q": "A: \"Should we ask for lucky money?\" – B: \"______\"",
+     "opts": [
+      "Yes, we do.",
+      "No, we don't.",
+      "Yes, it is.",
+      "No, we shouldn't."
+     ],
+     "a": 3,
+     "ex": "Câu hỏi bắt đầu bằng \"Should we ...?\" nên câu trả lời ngắn dùng \"should/shouldn't\": \"No, we shouldn't.\" Đây là câu trong SGK phần Skills 1."
+    },
+    {
+     "q": "A: \"We should dress beautifully at Tet.\" – B: \"______\"",
+     "opts": [
+      "I agree.",
+      "Yes, please.",
+      "You're welcome.",
+      "No, thanks."
+     ],
+     "a": 0,
+     "ex": "Đáp lại một ý kiến, ta có thể đồng ý bằng \"I agree.\" (Mình đồng ý). \"Yes, please\" và \"No, thanks\" dùng để nhận hoặc từ chối lời mời."
+    },
+    {
+     "q": "Linda: \"What do you do at Tet?\" – Phong: \"______\"",
+     "opts": [
+      "It's in January.",
+      "We clean our homes and decorate them with flowers.",
+      "Yes, we do.",
+      "At different times."
+     ],
+     "a": 1,
+     "ex": "Câu hỏi \"What do you do\" hỏi về hoạt động ngày Tết, nên đáp \"We clean our homes and decorate them with flowers.\" \"It's in January\" trả lời cho câu hỏi \"When\"."
+    },
+    {
+     "q": "Linda: \"When is Tet?\" – Phong: \"______\"",
+     "opts": [
+      "We have Tet.",
+      "It's a happy time for everybody.",
+      "Yes, it is.",
+      "At different times. This year, it's in January."
+     ],
+     "a": 3,
+     "ex": "\"When\" hỏi về thời gian nên đáp \"At different times. This year, it's in January.\" Đây là câu trong đoạn hội thoại Getting Started."
+    }
+   ]
+  }
+ ]
+}
