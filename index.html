@@ -235,7 +235,7 @@
       <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
         <div>
           <h2 class="text-base sm:text-lg font-bold text-slate-900">Đơn hàng &amp; Thanh toán VietQR</h2>
-          <p class="text-xs text-slate-500">Chủ tài khoản: DINH HOANG TUAN ANH • Vietinbank 0765 822 911</p>
+          <p class="text-xs text-slate-500">Chủ tài khoản: DINH HOANG TUAN ANH • VietinBank 109889005304</p>
         </div>
         <button id="closeModalBtn" type="button" aria-label="Đóng" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -273,10 +273,10 @@
             <div id="phoneReminder" class="w-full mb-3 text-left text-xs rounded-lg px-3 py-2 border"></div>
             <span class="text-xs font-semibold uppercase tracking-wide text-indigo-700 mb-2">Quét mã VietQR để chuyển khoản</span>
             <div class="bg-white p-2 rounded-xl border border-slate-200 w-48 h-48 flex items-center justify-center overflow-hidden">
-              <img id="vietqrImg" src="" alt="Mã VietQR Vietinbank" class="max-w-full h-auto object-contain" />
+              <img id="vietqrImg" src="" alt="Mã VietQR VietinBank" class="max-w-full h-auto object-contain" />
               <div id="vietqrFallback" class="hidden text-xs text-slate-500 px-2">
-                <p class="font-semibold text-slate-700 mb-1">Vietinbank</p>
-                <p>STK: 0765 822 911</p>
+                <p class="font-semibold text-slate-700 mb-1">VietinBank</p>
+                <p>STK: 109889005304</p>
                 <p>DINH HOANG TUAN ANH</p>
               </div>
             </div>
@@ -293,8 +293,8 @@
 
           <div class="space-y-3">
             <div class="bg-indigo-50/70 border border-indigo-100 rounded-xl p-3.5 text-xs sm:text-sm space-y-1.5">
-              <p><span class="text-slate-500">Ngân hàng:</span> <strong class="text-slate-900">Vietinbank</strong></p>
-              <p><span class="text-slate-500">Số tài khoản:</span> <strong class="text-slate-900 select-all">0765 822 911</strong></p>
+              <p><span class="text-slate-500">Ngân hàng:</span> <strong class="text-slate-900">VietinBank</strong></p>
+              <p><span class="text-slate-500">Số tài khoản:</span> <strong class="text-slate-900 select-all">109889005304</strong></p>
               <p><span class="text-slate-500">Chủ tài khoản:</span> <strong class="text-slate-900">DINH HOANG TUAN ANH</strong></p>
               <p><span class="text-slate-500">Hotline / Zalo / MoMo:</span> <strong class="text-slate-900">0765 822 911</strong></p>
             </div>
@@ -864,7 +864,7 @@
       }
 
       el.qrAddInfoLabel.textContent = addInfo;
-      const qrUrl = `https://img.vietqr.io/image/970415-0765822911-compact2.png?amount=${total}&addInfo=${encodeURIComponent(addInfo)}&accountName=DINH%20HOANG%20TUAN%20ANH`;
+      const qrUrl = `https://img.vietqr.io/image/970415-109889005304-compact2.png?amount=${total}&addInfo=${encodeURIComponent(addInfo)}&accountName=DINH%20HOANG%20TUAN%20ANH`;
 
       el.vietqrFallback.classList.add("hidden");
       el.vietqrImg.classList.remove("hidden");
@@ -880,7 +880,7 @@
       }
       lines.push(`Tổng cộng: ${formatVND(total)}`);
       lines.push(`Nội dung CK: ${addInfo}`);
-      lines.push("Chuyển khoản: Vietinbank 0765 822 911 (DINH HOANG TUAN ANH)");
+      lines.push("Chuyển khoản: VietinBank 109889005304 (DINH HOANG TUAN ANH)");
       el.orderPreview.value = lines.join("\n");
     }
 
