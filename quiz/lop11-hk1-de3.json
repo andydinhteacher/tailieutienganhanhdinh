@@ -1,0 +1,373 @@
+{
+ "id": "lop11-hk1-de3",
+ "title": "Đề ôn thi HKI số 3",
+ "grade": "11",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "bo[[th]]",
+      "brea[[th]]e",
+      "heal[[th]]",
+      "you[[th]]"
+     ],
+     "a": 1,
+     "ex": "breathe /briːð/: th đọc /ð/. both /bəʊθ/, health /helθ/, youth /juːθ/: th đọc /θ/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "f[[oo]]d",
+      "c[[oo]]l",
+      "s[[oo]]t",
+      "t[[oo]]th"
+     ],
+     "a": 2,
+     "ex": "soot /sʊt/: oo đọc /ʊ/. food /fuːd/, cool /kuːl/, tooth /tuːθ/: oo đọc /uː/."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "region",
+      "workshop",
+      "sensor",
+      "select"
+     ],
+     "a": 3,
+     "ex": "select /sɪˈlekt/ nhấn âm 2. region /ˈriːdʒən/, workshop /ˈwɜːkʃɒp/, sensor /ˈsensə(r)/ nhấn âm 1."
+    },
+    {
+     "q": "",
+     "opts": [
+      "pedestrian",
+      "ingredient",
+      "experience",
+      "information"
+     ],
+     "a": 3,
+     "ex": "information /ˌɪnfəˈmeɪʃn/ nhấn âm 3. pedestrian /pəˈdestriən/, ingredient /ɪnˈɡriːdiənt/, experience /ɪkˈspɪəriəns/ nhấn âm 2."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "Regular exercise strengthens your ______ and bones.",
+     "opts": [
+      "muscles",
+      "nutrients",
+      "germs",
+      "infections"
+     ],
+     "a": 0,
+     "ex": "muscle (n): cơ bắp. germ: vi trùng; nutrient: chất dinh dưỡng; infection: sự nhiễm trùng."
+    },
+    {
+     "q": "Life ______ in Japan is among the highest in the world; many people live to over 85.",
+     "opts": [
+      "experience",
+      "existence",
+      "expectation",
+      "expectancy"
+     ],
+     "a": 3,
+     "ex": "life expectancy: tuổi thọ trung bình (cụm cố định). expectation: sự kỳ vọng."
+    },
+    {
+     "q": "Parents should not ______ their children to study subjects they are not interested in.",
+     "opts": [
+      "obey",
+      "make",
+      "force",
+      "let"
+     ],
+     "a": 2,
+     "ex": "force sb to do sth: ép ai làm gì. let / make + O + V nguyên mẫu không 'to'; obey: vâng lời (không hợp nghĩa)."
+    },
+    {
+     "q": "Grandparents and grandchildren often have different ______ about marriage and careers.",
+     "opts": [
+      "burdens",
+      "beliefs",
+      "breadwinners",
+      "permissions"
+     ],
+     "a": 1,
+     "ex": "belief (n): niềm tin, quan niệm. permission: sự cho phép; burden: gánh nặng; breadwinner: trụ cột gia đình."
+    },
+    {
+     "q": "The streets in the city centre are always crowded with ______, so cars are not allowed there.",
+     "opts": [
+      "sensors",
+      "skyscrapers",
+      "pedestrians",
+      "features"
+     ],
+     "a": 2,
+     "ex": "pedestrian (n): người đi bộ. Dịch: Các con phố trung tâm luôn đông người đi bộ nên ô tô không được phép vào."
+    },
+    {
+     "q": "Only students with excellent academic results are ______ for this scholarship.",
+     "opts": [
+      "official",
+      "qualified",
+      "interested",
+      "aware"
+     ],
+     "a": 1,
+     "ex": "be qualified for: đủ tiêu chuẩn cho. aware of: nhận thức; interested in: quan tâm; official: chính thức."
+    },
+    {
+     "q": "Trees ______ carbon dioxide from the air and give out oxygen.",
+     "opts": [
+      "produce",
+      "absorb",
+      "emit",
+      "release"
+     ],
+     "a": 1,
+     "ex": "absorb (v): hấp thụ. release / emit: thải ra; produce: tạo ra. Dịch: Cây hấp thụ CO2 và nhả ra oxy."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "Since 2010, the number of smart cities in the world ______ significantly.",
+     "opts": [
+      "has increased",
+      "was increasing",
+      "increased",
+      "increases"
+     ],
+     "a": 0,
+     "ex": "'Since 2010' → hiện tại hoàn thành; chủ ngữ 'the number of …' số ít → has increased."
+    },
+    {
+     "q": "When ______ you last ______ a health check?",
+     "opts": [
+      "have / had",
+      "had / had",
+      "did / have",
+      "do / have"
+     ],
+     "a": 2,
+     "ex": "Câu hỏi 'When … last …?' về thời điểm trong quá khứ → quá khứ đơn: When did you last have …?"
+    },
+    {
+     "q": "You ______ use your phone during the exam. It's against the rules.",
+     "opts": [
+      "mustn't",
+      "don't have to",
+      "have to",
+      "should"
+     ],
+     "a": 0,
+     "ex": "Trái nội quy → cấm: mustn't."
+    },
+    {
+     "q": "Those flowers ______ wonderful. Where did you buy them?",
+     "opts": [
+      "smelling",
+      "are smelling",
+      "smell",
+      "smells"
+     ],
+     "a": 2,
+     "ex": "smell là động từ nối + tính từ (trạng thái), không dùng tiếp diễn; chủ ngữ số nhiều → smell."
+    },
+    {
+     "q": "I can't go out with you this afternoon. I ______ my grandmother in hospital.",
+     "opts": [
+      "am seeing",
+      "have seen",
+      "see",
+      "saw"
+     ],
+     "a": 0,
+     "ex": "see = thăm (visit) là hành động nên dùng được tiếp diễn; kế hoạch đã sắp xếp chiều nay → am seeing."
+    },
+    {
+     "q": "My younger brother enjoys ______ football matches on live-streams with his friends.",
+     "opts": [
+      "watched",
+      "watching",
+      "watch",
+      "to watch"
+     ],
+     "a": 1,
+     "ex": "enjoy + V-ing (danh động từ làm tân ngữ): watching."
+    },
+    {
+     "q": "______ part in cultural exchange programmes helps young people understand other countries better.",
+     "opts": [
+      "Taken",
+      "Take",
+      "Taking",
+      "Took"
+     ],
+     "a": 2,
+     "ex": "Danh động từ làm chủ ngữ: Taking part in … (take part in: tham gia)."
+    },
+    {
+     "q": "The boy ______ next to my grandfather in the photo is my cousin.",
+     "opts": [
+      "sits",
+      "sitting",
+      "is sitting",
+      "sat"
+     ],
+     "a": 1,
+     "ex": "Rút gọn mệnh đề quan hệ chủ động (who is sitting) → hiện tại phân từ: sitting."
+    },
+    {
+     "q": "______ by heavy floods, many families in the Mekong Delta had to leave their homes.",
+     "opts": [
+      "Having affected",
+      "To affect",
+      "Affecting",
+      "Affected"
+     ],
+     "a": 3,
+     "ex": "Chủ ngữ 'many families' bị lũ ảnh hưởng (bị động) → cụm quá khứ phân từ: Affected by …"
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges.",
+   "qs": [
+    {
+     "q": "Hoa: \"Thanks a lot for helping me with my project on global warming.\" – Khoa: \"______\"",
+     "opts": [
+      "It's my pleasure.",
+      "That's a good idea.",
+      "Yes, I do.",
+      "Of course not."
+     ],
+     "a": 0,
+     "ex": "Đáp lại lời cảm ơn: It's my pleasure. (Rất hân hạnh.)"
+    },
+    {
+     "q": "Jack: \"In my opinion, Gen Z is more creative than older generations.\" – Mary: \"______ Every generation has its own strengths.\"",
+     "opts": [
+      "I don't quite agree.",
+      "Me too.",
+      "You're right.",
+      "Exactly!"
+     ],
+     "a": 0,
+     "ex": "Câu sau phản bác ý kiến của Jack → không đồng ý: I don't quite agree."
+    },
+    {
+     "q": "Mai: \"Shall we use reusable bags when we go shopping?\" – Lan: \"______\"",
+     "opts": [
+      "No, thanks. I'm full.",
+      "Yes, let's do that.",
+      "Yes, we shall go.",
+      "You're welcome."
+     ],
+     "a": 1,
+     "ex": "Đáp lại lời rủ 'Shall we …?' bằng sự đồng ý: Yes, let's do that."
+    },
+    {
+     "q": "Nam: \"You'd better see a doctor about that cough.\" – Tuan: \"______\"",
+     "opts": [
+      "Not at all.",
+      "Congratulations!",
+      "Sorry, I don't know.",
+      "Yes, I think I will."
+     ],
+     "a": 3,
+     "ex": "Đáp lại lời khuyên 'You'd better …': đồng ý làm theo."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "To lose weight, you need to ______ more calories by exercising.",
+     "opts": [
+      "fire",
+      "heat",
+      "cook",
+      "burn"
+     ],
+     "a": 3,
+     "ex": "Collocation: burn calories (đốt cháy calo)."
+    },
+    {
+     "q": "Many young people want to ______ a difference by volunteering in their community.",
+     "opts": [
+      "make",
+      "do",
+      "have",
+      "take"
+     ],
+     "a": 0,
+     "ex": "Collocation: make a difference (tạo ra sự khác biệt)."
+    },
+    {
+     "q": "It is not easy to ______ a bad habit like staying up late.",
+     "opts": [
+      "cut",
+      "fix",
+      "open",
+      "break"
+     ],
+     "a": 3,
+     "ex": "Collocation: break a habit (bỏ một thói quen)."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "She ______ at the gym three times a week to stay healthy.",
+     "opts": [
+      "works out",
+      "works on",
+      "takes off",
+      "gets out"
+     ],
+     "a": 0,
+     "ex": "work out: tập thể dục. work on: làm việc với/cải thiện; get out: ra ngoài; take off: cất cánh/cởi ra."
+    },
+    {
+     "q": "Many parts of the world are ______ fresh water because of droughts and pollution.",
+     "opts": [
+      "looking out for",
+      "running out of",
+      "making up for",
+      "getting out of"
+     ],
+     "a": 1,
+     "ex": "run out of: cạn kiệt, hết. look out for: để ý; make up for: bù đắp."
+    },
+    {
+     "q": "My grandparents ______ me when my parents were at work.",
+     "opts": [
+      "looked for",
+      "looked into",
+      "looked after",
+      "looked up"
+     ],
+     "a": 2,
+     "ex": "look after: chăm sóc. look for: tìm kiếm; look up: tra cứu; look into: điều tra."
+    }
+   ]
+  }
+ ]
+}

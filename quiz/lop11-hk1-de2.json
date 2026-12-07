@@ -1,0 +1,373 @@
+{
+ "id": "lop11-hk1-de2",
+ "title": "Đề ôn thi HKI số 2",
+ "grade": "11",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "[[ch]]aracteristic",
+      "[[ch]]arity",
+      "[[ch]]ange",
+      "[[ch]]oose"
+     ],
+     "a": 0,
+     "ex": "characteristic /ˌkærəktəˈrɪstɪk/: ch đọc /k/. charity /ˈtʃærəti/, change /tʃeɪndʒ/, choose /tʃuːz/: ch đọc /tʃ/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "c[[u]]rious",
+      "b[[u]]rden",
+      "h[[u]]rt",
+      "t[[u]]rn"
+     ],
+     "a": 0,
+     "ex": "curious /ˈkjʊəriəs/: u đọc /jʊə/. burden /ˈbɜːdn/, hurt /hɜːt/, turn /tɜːn/: u đọc /ɜː/."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the word that differs from the other three in the position of primary stress in each of the following questions.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "campaign",
+      "absorb",
+      "landfill",
+      "detect"
+     ],
+     "a": 2,
+     "ex": "landfill /ˈlændfɪl/ nhấn âm 1. campaign /kæmˈpeɪn/, absorb /əbˈzɔːb/, detect /dɪˈtekt/ nhấn âm 2."
+    },
+    {
+     "q": "",
+     "opts": [
+      "pollutant",
+      "emission",
+      "official",
+      "charity"
+     ],
+     "a": 3,
+     "ex": "charity /ˈtʃærəti/ nhấn âm 1. pollutant /pəˈluːtənt/, emission /ɪˈmɪʃn/, official /əˈfɪʃl/ nhấn âm 2."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "Washing your hands regularly can help ______ the spread of germs.",
+     "opts": [
+      "protect",
+      "prevent",
+      "promote",
+      "produce"
+     ],
+     "a": 1,
+     "ex": "prevent (v): ngăn ngừa. protect: bảo vệ (protect sb from sth); promote: thúc đẩy; produce: sản xuất. Dịch: Rửa tay thường xuyên giúp ngăn ngừa vi trùng lây lan."
+    },
+    {
+     "q": "Food ______ can happen when you eat food that has not been cooked or stored properly.",
+     "opts": [
+      "infection",
+      "treatment",
+      "nutrition",
+      "poisoning"
+     ],
+     "a": 3,
+     "ex": "food poisoning: ngộ độc thực phẩm. infection: nhiễm trùng; treatment: điều trị; nutrition: dinh dưỡng."
+    },
+    {
+     "q": "In a ______ family, only parents and their children live together.",
+     "opts": [
+      "nuclear",
+      "large",
+      "extended",
+      "multigenerational"
+     ],
+     "a": 0,
+     "ex": "nuclear family: gia đình hạt nhân (chỉ bố mẹ và con). extended / multigenerational family: gia đình nhiều thế hệ."
+    },
+    {
+     "q": "Teenagers often want more ______ and don't like their parents reading their messages.",
+     "opts": [
+      "permission",
+      "privacy",
+      "belief",
+      "burden"
+     ],
+     "a": 1,
+     "ex": "privacy (n): sự riêng tư. permission: sự cho phép; burden: gánh nặng; belief: niềm tin."
+    },
+    {
+     "q": "Big cities need to invest more in their ______, such as roads, bridges and public transport systems.",
+     "opts": [
+      "inhabitants",
+      "infrastructure",
+      "innovation",
+      "features"
+     ],
+     "a": 1,
+     "ex": "infrastructure (n): cơ sở hạ tầng (đường sá, cầu cống, giao thông công cộng). innovation: sự đổi mới; feature: tính năng; inhabitant: cư dân."
+    },
+    {
+     "q": "Taking part in the ASEAN youth programme was an ______ experience; I learnt so much about other cultures.",
+     "opts": [
+      "eye-opening",
+      "eye-catching",
+      "easy-going",
+      "open-minded"
+     ],
+     "a": 0,
+     "ex": "eye-opening (adj): mở mang tầm mắt. eye-catching: bắt mắt; open-minded: cởi mở (chỉ người); easy-going: dễ tính."
+    },
+    {
+     "q": "Rising temperatures are causing the polar ______ to melt quickly.",
+     "opts": [
+      "sea levels",
+      "ice caps",
+      "landfills",
+      "wildfires"
+     ],
+     "a": 1,
+     "ex": "ice cap: chỏm băng. sea level: mực nước biển; landfill: bãi rác; wildfire: cháy rừng. Dịch: Nhiệt độ tăng khiến các chỏm băng ở cực tan nhanh."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "______ you ever ______ any traditional herbal medicine?",
+     "opts": [
+      "Do / try",
+      "Had / tried",
+      "Did / try",
+      "Have / tried"
+     ],
+     "a": 3,
+     "ex": "'ever' hỏi về trải nghiệm từ trước đến nay → hiện tại hoàn thành: Have you ever tried …?"
+    },
+    {
+     "q": "Alexander Fleming ______ penicillin, the first antibiotic, in 1928.",
+     "opts": [
+      "discovered",
+      "has discovered",
+      "has been discovering",
+      "discovers"
+     ],
+     "a": 0,
+     "ex": "Mốc thời gian xác định 'in 1928' → quá khứ đơn: discovered."
+    },
+    {
+     "q": "Tomorrow is Sunday, so I ______ get up early. I can sleep until nine.",
+     "opts": [
+      "don't have to",
+      "must",
+      "have to",
+      "mustn't"
+     ],
+     "a": 0,
+     "ex": "Không bắt buộc → don't have to (không cần). mustn't = cấm, không hợp nghĩa."
+    },
+    {
+     "q": "The new smart home system ______ very easy to use.",
+     "opts": [
+      "seeming",
+      "is seeming",
+      "seem",
+      "seems"
+     ],
+     "a": 3,
+     "ex": "seem là động từ nối chỉ trạng thái, không dùng tiếp diễn; chủ ngữ số ít → seems."
+    },
+    {
+     "q": "We ______ dinner with our grandparents at the moment, so I'll call you back later.",
+     "opts": [
+      "had",
+      "has",
+      "are having",
+      "have"
+     ],
+     "a": 2,
+     "ex": "have = ăn (have dinner) là hành động nên dùng được ở tiếp diễn; 'at the moment' → are having."
+    },
+    {
+     "q": "______ in a multigenerational family helps children learn respect for older people.",
+     "opts": [
+      "To living",
+      "Live",
+      "Living",
+      "Lived"
+     ],
+     "a": 2,
+     "ex": "Danh động từ (V-ing) làm chủ ngữ: Living in a multigenerational family …"
+    },
+    {
+     "q": "Would you mind ______ me how to apply for the ASEAN scholarship?",
+     "opts": [
+      "telling",
+      "told",
+      "tell",
+      "to tell"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc: Would you mind + V-ing …? → telling."
+    },
+    {
+     "q": "Most of the plastic waste ______ in landfills takes hundreds of years to break down.",
+     "opts": [
+      "is buried",
+      "which buries",
+      "buried",
+      "burying"
+     ],
+     "a": 2,
+     "ex": "Rút gọn mệnh đề quan hệ bị động (which is buried) → quá khứ phân từ: buried."
+    },
+    {
+     "q": "People ______ near the coast are at greater risk from rising sea levels.",
+     "opts": [
+      "who lives",
+      "are living",
+      "lived",
+      "living"
+     ],
+     "a": 3,
+     "ex": "Rút gọn mệnh đề quan hệ chủ động (who live) → hiện tại phân từ: living. 'who lives' sai vì People số nhiều."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the most suitable response to complete each of the following exchanges.",
+   "qs": [
+    {
+     "q": "Student: \"Could you tell me how to apply for the scholarship?\" – Teacher: \"______\"",
+     "opts": [
+      "Never mind.",
+      "No, I couldn't.",
+      "Yes, I could.",
+      "Sure. First, you need to fill in this form."
+     ],
+     "a": 3,
+     "ex": "Đáp lại lời nhờ giúp đỡ: đồng ý và đưa ra hướng dẫn cụ thể."
+    },
+    {
+     "q": "Lan: \"How about walking to school instead of going by motorbike?\" – Minh: \"______ It's good for our health and the environment.\"",
+     "opts": [
+      "I'm afraid I can't.",
+      "You're welcome.",
+      "That's a good idea.",
+      "Not at all."
+     ],
+     "a": 2,
+     "ex": "Đáp lại lời đề nghị 'How about …?' bằng sự đồng tình: That's a good idea."
+    },
+    {
+     "q": "Huy: \"I'm sorry. I forgot to bring your book back.\" – Nga: \"______ You can give it back tomorrow.\"",
+     "opts": [
+      "I'm sorry too.",
+      "Don't worry.",
+      "Yes, please.",
+      "That's right."
+     ],
+     "a": 1,
+     "ex": "Đáp lại lời xin lỗi: Don't worry. (Đừng lo.)"
+    },
+    {
+     "q": "Ann: \"Do you think we should ban plastic bags completely?\" – Peter: \"______ Some people still need them for certain purposes.\"",
+     "opts": [
+      "That's exactly what I think.",
+      "I'm not so sure about that.",
+      "Absolutely.",
+      "I totally agree."
+     ],
+     "a": 1,
+     "ex": "Câu sau cho thấy người nói không đồng ý → bày tỏ sự nghi ngờ nhẹ nhàng: I'm not so sure about that."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "It's important to ______ a balanced diet with plenty of fruit and vegetables.",
+     "opts": [
+      "do",
+      "take",
+      "follow",
+      "make"
+     ],
+     "a": 2,
+     "ex": "Collocation: follow / have a balanced diet (theo chế độ ăn cân bằng)."
+    },
+    {
+     "q": "The campaign aims to ______ awareness of global warming among teenagers.",
+     "opts": [
+      "arise",
+      "raise",
+      "rise",
+      "grow"
+     ],
+     "a": 1,
+     "ex": "Collocation: raise awareness of sth (nâng cao nhận thức). rise / arise là nội động từ, không có tân ngữ."
+    },
+    {
+     "q": "Children should ______ respect for their elders.",
+     "opts": [
+      "show",
+      "do",
+      "make",
+      "take"
+     ],
+     "a": 0,
+     "ex": "Collocation: show respect for sb (thể hiện sự tôn trọng)."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "You should ______ fatty foods if you want to lose weight.",
+     "opts": [
+      "look forward to",
+      "get on with",
+      "cut down on",
+      "run out of"
+     ],
+     "a": 2,
+     "ex": "cut down on: cắt giảm. run out of: hết; look forward to: mong đợi; get on with: hoà hợp với."
+    },
+    {
+     "q": "My grandparents and I ______ very well although we have different opinions on many things.",
+     "opts": [
+      "get up",
+      "get on",
+      "get over",
+      "get off"
+     ],
+     "a": 1,
+     "ex": "get on (well) with sb: hoà hợp với ai."
+    },
+    {
+     "q": "Many old buildings were ______ to make room for skyscrapers.",
+     "opts": [
+      "let down",
+      "turned down",
+      "put down",
+      "pulled down"
+     ],
+     "a": 3,
+     "ex": "pull down: phá dỡ (nhà cửa). put down: đặt xuống; turn down: từ chối; let down: làm thất vọng."
+    }
+   ]
+  }
+ ]
+}
