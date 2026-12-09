@@ -1,0 +1,496 @@
+{
+ "id": "lop12-hk1-de2",
+ "title": "Đề ôn thi HKI số 2",
+ "grade": "12",
+ "series": "Global Success",
+ "sections": [
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "s[[ou]]l",
+      "h[[ou]]sehold",
+      "m[[ou]]ntain",
+      "th[[ou]]sand"
+     ],
+     "a": 0,
+     "ex": "\"soul\" /səʊl/ có \"ou\" đọc /əʊ/. Ba từ còn lại \"ou\" đọc /aʊ/: household /ˈhaʊshəʊld/, mountain /ˈmaʊntən/, thousand /ˈθaʊznd/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "cl[[i]]mate",
+      "pr[[i]]vilege",
+      "pr[[i]]vate",
+      "arr[[i]]val"
+     ],
+     "a": 1,
+     "ex": "\"privilege\" /ˈprɪvəlɪdʒ/ có \"i\" đọc /ɪ/. Các từ còn lại \"i\" đọc /aɪ/: climate /ˈklaɪmət/, private /ˈpraɪvət/, arrival /əˈraɪvl/."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary stress in each of the following questions.",
+   "qs": [
+    {
+     "q": "",
+     "opts": [
+      "cuisine",
+      "compost",
+      "respect",
+      "employ"
+     ],
+     "a": 1,
+     "ex": "\"compost\" /ˈkɒmpɒst/ nhấn âm tiết 1. Các từ còn lại nhấn âm tiết 2: cuisine /kwɪˈziːn/, respect /rɪˈspekt/, employ /ɪmˈplɔɪ/."
+    },
+    {
+     "q": "",
+     "opts": [
+      "pollution",
+      "recycle",
+      "resident",
+      "organic"
+     ],
+     "a": 2,
+     "ex": "\"resident\" /ˈrezɪdənt/ nhấn âm tiết 1. Các từ còn lại nhấn âm tiết 2: pollution /pəˈluːʃn/, recycle /ˌriːˈsaɪkl/, organic /ɔːˈɡænɪk/."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
+   "qs": [
+    {
+     "q": "Steve Jobs ______ out of college after only one semester, but he kept attending the classes he found interesting.",
+     "opts": [
+      "was dropping",
+      "has dropped",
+      "had been dropping",
+      "dropped"
+     ],
+     "a": 3,
+     "ex": "Sự kiện đã xảy ra và kết thúc trong quá khứ (bỏ học sau một học kì), song song với \"kept\" → quá khứ đơn \"dropped\". \"has dropped\" sai vì nhân vật và sự kiện thuộc quá khứ; \"was dropping\" và \"had been dropping\" không hợp với hành động tức thời này. Nhớ: drop out of = bỏ học giữa chừng."
+    },
+    {
+     "q": "– \"What ______ at 8 p.m. yesterday? I called you twice.\" – \"Sorry, I was at the gym.\"",
+     "opts": [
+      "did you do",
+      "were you doing",
+      "have you done",
+      "do you do"
+     ],
+     "a": 1,
+     "ex": "\"at 8 p.m. yesterday\" là một thời điểm xác định trong quá khứ → hỏi việc đang làm lúc đó bằng quá khứ tiếp diễn \"were you doing\". \"did you do\" hỏi việc đã làm nói chung; hai thì còn lại không đi với \"yesterday\"."
+    },
+    {
+     "q": "Pho is one of ______ most famous dishes in Vietnamese cuisine.",
+     "opts": [
+      "a",
+      "an",
+      "the",
+      "Ø"
+     ],
+     "a": 2,
+     "ex": "Trước so sánh nhất luôn dùng \"the\": one of the most famous dishes. Không dùng \"a/an\" hay bỏ mạo từ."
+    },
+    {
+     "q": "______ honesty is highly valued in almost every culture.",
+     "opts": [
+      "A",
+      "An",
+      "The",
+      "Ø"
+     ],
+     "a": 3,
+     "ex": "\"honesty\" (sự trung thực) là danh từ trừu tượng, không đếm được, được nói đến một cách chung chung → không dùng mạo từ. Không dùng \"An\" (danh từ không đếm được) và không dùng \"The\" vì không chỉ một sự trung thực cụ thể nào."
+    },
+    {
+     "q": "Whether we can reduce plastic waste depends ______ the efforts of every individual.",
+     "opts": [
+      "in",
+      "at",
+      "on",
+      "for"
+     ],
+     "a": 2,
+     "ex": "\"depend on/upon sth\" = phụ thuộc vào. Các giới từ còn lại không đi với \"depend\"."
+    },
+    {
+     "q": "Environmentalists often blame fast-food chains ______ producing too much packaging waste.",
+     "opts": [
+      "for",
+      "on",
+      "of",
+      "about"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc: blame sb for (doing) sth = đổ lỗi cho ai về việc gì. Dạng \"blame sth on sb\" thì \"on\" đứng trước người, nên ở đây (sau người là việc làm) phải dùng \"for\"."
+    },
+    {
+     "q": "The factory was fined for dumping waste into the river, ______ made local people very angry.",
+     "opts": [
+      "which",
+      "that",
+      "who",
+      "it"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống thay cho cả sự việc \"nhà máy bị phạt vì xả thải ra sông\", đứng sau dấu phẩy → \", which\". \"that\" không dùng sau dấu phẩy; \"who\" chỉ người; \"it\" tạo lỗi nối hai mệnh đề bằng dấu phẩy."
+    },
+    {
+     "q": "Our city ______ a lot over the past twenty years; it is hardly recognisable now.",
+     "opts": [
+      "changes",
+      "changed",
+      "has changed",
+      "is changing"
+     ],
+     "a": 2,
+     "ex": "\"over the past twenty years\" là khoảng thời gian kéo dài đến hiện tại, kết quả còn thấy ở hiện tại (khó nhận ra) → hiện tại hoàn thành \"has changed\". \"changed\" cần mốc quá khứ đã kết thúc; hai thì hiện tại còn lại không hợp."
+    },
+    {
+     "q": "Ten years ago, this area ______ mostly rice fields, but now it is full of shopping malls.",
+     "opts": [
+      "was",
+      "has been",
+      "has",
+      "is"
+     ],
+     "a": 0,
+     "ex": "\"Ten years ago\" là mốc thời gian đã kết thúc trong quá khứ → quá khứ đơn \"was\". Không dùng hiện tại hoàn thành với \"ago\"; \"has\" và \"is\" sai thì và sai nghĩa."
+    },
+    {
+     "q": "The more people move to the city, ______ housing becomes.",
+     "opts": [
+      "the more expensive",
+      "the most expensive",
+      "more expensive",
+      "the expensiver"
+     ],
+     "a": 0,
+     "ex": "So sánh kép: The more…, the + so sánh hơn… \"expensive\" là tính từ dài → \"the more expensive\". \"the most expensive\" là so sánh nhất; \"more expensive\" thiếu \"the\"; \"expensiver\" sai dạng."
+    },
+    {
+     "q": "Life in big cities is becoming ______ as the population keeps rising.",
+     "opts": [
+      "more and busier",
+      "busier and busier",
+      "the busier",
+      "busiest and busiest"
+     ],
+     "a": 1,
+     "ex": "\"ngày càng…\" với tính từ ngắn: adj-er and adj-er → \"busier and busier\". Các dạng còn lại sai cấu trúc."
+    },
+    {
+     "q": "I'll call you ______ I finish the interview.",
+     "opts": [
+      "although",
+      "unless",
+      "whereas",
+      "as soon as"
+     ],
+     "a": 3,
+     "ex": "Nghĩa: Tôi sẽ gọi cho bạn ngay khi tôi phỏng vấn xong → \"as soon as\" (ngay khi). \"although\" (mặc dù), \"unless\" (trừ khi), \"whereas\" (trong khi đó – tương phản) đều không hợp nghĩa."
+    },
+    {
+     "q": "The job offers a high salary, ______ it requires long working hours.",
+     "opts": [
+      "so",
+      "but",
+      "or",
+      "for"
+     ],
+     "a": 1,
+     "ex": "Hai ý tương phản (lương cao nhưng phải làm việc nhiều giờ) → \"but\". \"so\" chỉ kết quả, \"or\" chỉ sự lựa chọn, \"for\" chỉ nguyên nhân, đều không hợp."
+    },
+    {
+     "q": "______ has made it easier for people around the world to enjoy food from different countries.",
+     "opts": [
+      "Globalisation",
+      "Globalise",
+      "Global",
+      "Globally"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống đứng đầu câu, trước động từ \"has made\" → cần danh từ làm chủ ngữ: \"Globalisation\" (toàn cầu hoá). \"Globalise\" là động từ, \"Global\" là tính từ, \"Globally\" là trạng từ."
+    },
+    {
+     "q": "Working as a volunteer teacher in the mountains was a very ______ experience for me.",
+     "opts": [
+      "reward",
+      "rewarded",
+      "rewardingly",
+      "rewarding"
+     ],
+     "a": 3,
+     "ex": "Sau \"a very\" và trước danh từ \"experience\" cần tính từ; \"rewarding\" = đáng làm, mang lại sự hài lòng (mô tả bản chất của trải nghiệm). \"rewarded\" (được thưởng) dùng cho người; \"reward\" là danh từ/động từ; \"rewardingly\" là trạng từ."
+    },
+    {
+     "q": "When you live abroad, it's important to ______ an open mind about local customs.",
+     "opts": [
+      "make",
+      "take",
+      "do",
+      "keep"
+     ],
+     "a": 3,
+     "ex": "Cụm cố định \"keep an open mind (about sth)\" = giữ tư duy cởi mở. Không nói \"make/take/do an open mind\"."
+    },
+    {
+     "q": "Taking a part-time job is fine as long as it does not ______ your studies.",
+     "opts": [
+      "get on with",
+      "put up with",
+      "interfere with",
+      "come up with"
+     ],
+     "a": 2,
+     "ex": "\"interfere with sth\" = ảnh hưởng xấu, cản trở việc gì → làm thêm không được ảnh hưởng đến việc học. \"get on with\" = hoà hợp/tiếp tục làm, \"put up with\" = chịu đựng, \"come up with\" = nghĩ ra."
+    },
+    {
+     "q": "After the picnic, the students stayed behind to ______ the park.",
+     "opts": [
+      "take up",
+      "give up",
+      "clean up",
+      "make up"
+     ],
+     "a": 2,
+     "ex": "\"clean up (a place)\" = dọn sạch. \"take up\" = bắt đầu (sở thích), \"give up\" = từ bỏ, \"make up\" = bịa ra/trang điểm, đều không hợp với \"the park\"."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the option that best completes each of the following exchanges.",
+   "qs": [
+    {
+     "q": "Tourist: \"Excuse me, could you tell me how to get to the international food fair?\" – Local: \"______\"",
+     "opts": [
+      "Yes, I could.",
+      "Sure. Go straight ahead and turn left at the traffic lights.",
+      "It's very delicious.",
+      "Have a nice day!"
+     ],
+     "a": 1,
+     "ex": "Người hỏi cần chỉ đường → trả lời bằng chỉ dẫn cụ thể \"Sure. Go straight ahead and turn left at the traffic lights.\" \"Yes, I could\" chỉ trả lời có thể hay không mà không giúp; \"It's very delicious\" lạc đề; \"Have a nice day!\" là lời chào tạm biệt."
+    },
+    {
+     "q": "Nam: \"Thank you so much for helping me with my job application.\" – Mai: \"______\"",
+     "opts": [
+      "Yes, of course.",
+      "That's right.",
+      "It was my pleasure.",
+      "I'd love to."
+     ],
+     "a": 2,
+     "ex": "Đáp lại lời cảm ơn → \"It was my pleasure.\" (Rất vui được giúp bạn). \"Yes, of course\" đáp lời đề nghị/xin phép; \"That's right\" thể hiện đồng ý; \"I'd love to\" đáp lại lời mời."
+    },
+    {
+     "q": "Hoa: \"Why don't we join the tree-planting event this Sunday?\" – Lan: \"______\"",
+     "opts": [
+      "Because I'm busy.",
+      "That sounds great! Count me in.",
+      "Yes, we don't.",
+      "No, thanks. I'm full."
+     ],
+     "a": 1,
+     "ex": "\"Why don't we…?\" là lời rủ rê, gợi ý, không phải câu hỏi lí do → đồng ý: \"That sounds great! Count me in.\" \"Because I'm busy\" hiểu nhầm thành câu hỏi \"tại sao\"; \"Yes, we don't\" sai ngữ pháp; \"No, thanks. I'm full\" dùng khi được mời ăn."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the word(s) CLOSEST in meaning to the underlined word(s) in each of the following questions.",
+   "qs": [
+    {
+     "q": "Visitors to the festival were [[captivated]] by the colourful traditional costumes.",
+     "opts": [
+      "fascinated",
+      "bored",
+      "confused",
+      "frightened"
+     ],
+     "a": 0,
+     "ex": "\"captivated\" = bị cuốn hút, say mê ≈ \"fascinated\". \"bored\" = chán, \"confused\" = bối rối, \"frightened\" = sợ hãi."
+    },
+    {
+     "q": "Working as a nurse is quite [[demanding]], so you need to be both physically and mentally strong.",
+     "opts": [
+      "boring",
+      "challenging",
+      "relaxing",
+      "rewarding"
+     ],
+     "a": 1,
+     "ex": "\"demanding\" = đòi hỏi nhiều công sức ≈ \"challenging\" (đầy thử thách), hợp với vế \"cần mạnh mẽ cả thể chất lẫn tinh thần\". \"boring\" = nhàm chán, \"relaxing\" = thư giãn, \"rewarding\" = đáng làm."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the word(s) OPPOSITE in meaning to the underlined word(s) in each of the following questions.",
+   "qs": [
+    {
+     "q": "Many elderly residents found the fast pace of city life quite [[unfamiliar]].",
+     "opts": [
+      "strange",
+      "foreign",
+      "unusual",
+      "familiar"
+     ],
+     "a": 3,
+     "ex": "\"unfamiliar\" = xa lạ, không quen >< \"familiar\" = quen thuộc. \"strange\", \"foreign\" và \"unusual\" đều gần nghĩa với \"unfamiliar\"."
+    },
+    {
+     "q": "Rents in the suburbs are usually more [[affordable]] than those in the city centre.",
+     "opts": [
+      "cheap",
+      "reasonable",
+      "available",
+      "expensive"
+     ],
+     "a": 3,
+     "ex": "\"affordable\" = giá phải chăng, có thể chi trả >< \"expensive\" = đắt đỏ. \"cheap\" và \"reasonable\" gần nghĩa; \"available\" = có sẵn, không liên quan."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the underlined part that needs correction in each of the following questions.",
+   "qs": [
+    {
+     "q": "Over the last few years, the number of high-rise buildings [[in]] our city [[increased]] [[dramatically]], which [[has]] changed its skyline.",
+     "opts": [
+      "in",
+      "increased",
+      "dramatically",
+      "has"
+     ],
+     "a": 1,
+     "ex": "\"Over the last few years\" chỉ khoảng thời gian kéo dài đến hiện tại → dùng hiện tại hoàn thành: sửa \"increased\" thành \"has increased\". Mệnh đề \", which has changed…\" thay cho cả mệnh đề trước, dùng đúng.",
+     "fixed": true
+    },
+    {
+     "q": "[[An]] unique festival [[is held]] in our town [[every]] year to celebrate [[the]] local culture.",
+     "opts": [
+      "An",
+      "is held",
+      "every",
+      "the"
+     ],
+     "a": 0,
+     "ex": "\"unique\" /juˈniːk/ bắt đầu bằng âm /j/ (phụ âm) → dùng \"a\", không dùng \"an\": sửa \"An\" thành \"A\". Chọn a/an theo âm đầu chứ không theo chữ cái đầu.",
+     "fixed": true
+    },
+    {
+     "q": "The manager is looking for someone [[who]] is enthusiastic, [[hard-working]] and [[reliably]] to [[supervise]] the new staff.",
+     "opts": [
+      "who",
+      "hard-working",
+      "reliably",
+      "supervise"
+     ],
+     "a": 2,
+     "ex": "Sau \"is\" là chuỗi tính từ song song \"enthusiastic, hard-working and…\" → cần tính từ: sửa \"reliably\" (trạng từ) thành \"reliable\".",
+     "fixed": true
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the sentence that is closest in meaning to each of the following questions.",
+   "qs": [
+    {
+     "q": "We started using reusable bags two years ago.",
+     "opts": [
+      "We used reusable bags for two years.",
+      "We haven't used reusable bags for two years.",
+      "We have used reusable bags for two years.",
+      "We have used reusable bags two years ago."
+     ],
+     "a": 2,
+     "ex": "S + started + V-ing + khoảng thời gian + ago = S + have/has + V3/ed + for + khoảng thời gian (việc vẫn tiếp diễn). \"used… for two years\" ngụ ý việc đã kết thúc; câu phủ định ngược nghĩa; \"have used… ago\" sai ngữ pháp (HTHT không đi với \"ago\")."
+    },
+    {
+     "q": "Unless you leave now, you will miss the bus.",
+     "opts": [
+      "If you don't leave now, you will miss the bus.",
+      "If you leave now, you will miss the bus.",
+      "If you don't leave now, you won't miss the bus.",
+      "You will miss the bus because you leave now."
+     ],
+     "a": 0,
+     "ex": "\"Unless you leave now\" = \"If you don't leave now\"; mệnh đề chính giữ nguyên \"you will miss the bus\". Các câu còn lại sai hoặc ngược nghĩa."
+    },
+    {
+     "q": "Although Tom has lived in Japan for years, he still can't speak Japanese well.",
+     "opts": [
+      "Because Tom has lived in Japan for years, he can't speak Japanese well.",
+      "Tom can't speak Japanese well, so he has lived in Japan for years.",
+      "Tom has lived in Japan for years, and he can speak Japanese well.",
+      "Tom has lived in Japan for years, but he still can't speak Japanese well."
+     ],
+     "a": 3,
+     "ex": "\"Although A, B\" = \"A, but B\" (giữ quan hệ tương phản). Câu dùng \"because\" và câu dùng \"so\" biến thành quan hệ nhân quả, vô lý; câu \"and he can speak Japanese well\" ngược nghĩa."
+    },
+    {
+     "q": "If you practise speaking more, your English will become more fluent.",
+     "opts": [
+      "The more you practise speaking, the more fluently your English will become.",
+      "The more you practise speaking, the more fluent your English will become.",
+      "The more you practise speaking, the less fluent your English will become.",
+      "The most you practise speaking, the more fluent your English will become."
+     ],
+     "a": 1,
+     "ex": "Hai việc tăng cùng chiều → The more…, the more + adj… Sau \"become\" cần tính từ nên dùng \"the more fluent\", không dùng trạng từ \"fluently\". \"the less fluent\" ngược nghĩa; \"The most\" sai cấu trúc."
+    }
+   ]
+  },
+  {
+   "instr": "Mark the letter A, B, C, or D on your answer sheet to indicate the sentence that best combines each pair of sentences in the following questions.",
+   "qs": [
+    {
+     "q": "The power went out. We were watching a documentary about General Vo Nguyen Giap.",
+     "opts": [
+      "We were watching a documentary about General Vo Nguyen Giap when the power went out.",
+      "While the power went out, we watched a documentary about General Vo Nguyen Giap.",
+      "We watched a documentary about General Vo Nguyen Giap when the power was going out.",
+      "When the power was going out, we were watching a documentary about General Vo Nguyen Giap."
+     ],
+     "a": 0,
+     "ex": "Hành động dài đang xảy ra (đang xem phim tài liệu) bị xen vào bởi hành động ngắn (mất điện) → S + was/were V-ing + when + S + V2/ed. Các câu còn lại đặt sai thì cho hành động dài và hành động ngắn."
+    },
+    {
+     "q": "Lan always carries a reusable water bottle. This helps her avoid buying plastic bottles.",
+     "opts": [
+      "Lan always carries a reusable water bottle, that helps her avoid buying plastic bottles.",
+      "Lan always carries a reusable water bottle, who helps her avoid buying plastic bottles.",
+      "Lan always carries a reusable water bottle, it helps her avoid buying plastic bottles.",
+      "Lan always carries a reusable water bottle, which helps her avoid buying plastic bottles."
+     ],
+     "a": 3,
+     "ex": "\"This\" thay cho cả việc Lan luôn mang bình nước → nối bằng \", which\". \"that\" không đứng sau dấu phẩy; \"who\" chỉ người; câu dùng \", it\" nối hai mệnh đề độc lập chỉ bằng dấu phẩy, sai ngữ pháp."
+    },
+    {
+     "q": "The apartment is small. It is close to my office.",
+     "opts": [
+      "Because the apartment is small, it is close to my office.",
+      "The apartment is small, so it is close to my office.",
+      "Unless the apartment is small, it is close to my office.",
+      "Although the apartment is small, it is close to my office."
+     ],
+     "a": 3,
+     "ex": "Hai ý mang tính tương phản (nhỏ – nhược điểm, gần chỗ làm – ưu điểm) → \"Although…\". \"Because\" và \"so\" tạo quan hệ nhân quả vô lý; \"Unless\" (trừ khi) sai nghĩa."
+    },
+    {
+     "q": "He didn't prepare well for the interview. He didn't get the job.",
+     "opts": [
+      "He didn't prepare well for the interview, but he didn't get the job.",
+      "Although he didn't prepare well for the interview, he didn't get the job.",
+      "He didn't prepare well for the interview, so he didn't get the job.",
+      "He didn't get the job, so he didn't prepare well for the interview."
+     ],
+     "a": 2,
+     "ex": "Không chuẩn bị kĩ là nguyên nhân, không được nhận là kết quả → \"…, so he didn't get the job\". \"but\" và \"although\" tạo quan hệ tương phản vô lý; câu \"He didn't get the job, so…\" đảo ngược nhân quả."
+    }
+   ]
+  }
+ ]
+}
