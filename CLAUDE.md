@@ -1,0 +1,44 @@
+# Ghi chú làm việc cho Claude – web tài liệu Mr. Anh Đinh
+
+Đọc file này trước khi sửa repo. Trả lời thầy bằng tiếng Việt. Thầy muốn Claude tự sửa, commit và push.
+
+## Repo và cách push
+- Repo `andydinhteacher/tailieutienganhanhdinh`, web: https://andydinhteacher.github.io/tailieutienganhanhdinh/
+- Push: `git -c push.negotiate=true push origin HEAD:main`. Commit message tiếng Việt.
+- CSS là Tailwind build sẵn: `tailwind.css?v=...` (đổi `v` khi build lại). Có GitHub Action tự build lại CSS.
+- Kiểm tra bằng Playwright + `/usr/bin/google-chrome`, chạy server local; máy làm việc không ra được Internet nên chặn request ngoài.
+
+## Các trang
+- `index.html` – trang bán: giỏ hàng, VietQR VietinBank **109889005304** (DINH HOANG TUAN ANH, BIN 970415). Ưu đãi: 2 bộ −5%, từ 3 bộ −10%. Giá kiểu …9k. Dải "Mới cập nhật". `?q=` để tìm sẵn.
+- `bai-tap-online.html` – MỘT trang duy nhất, tab theo lớp (6–12). Dữ liệu ở mảng `LEVELS` trong file. Lớp 8, 9 là link Azota; lớp 6, 7, 10, 11, 12 làm trên web (`lam-bai.html?id=...`).
+- `lam-bai.html?id=<tên>` – trang làm bài chung, đọc `quiz/<tên>.json`. Đảo câu trong từng phần, đảo phương án (trừ câu `fixed`), chấm điểm /10, giải thích, "Làm lại câu sai", lưu điểm cao nhất (localStorage).
+- `toeic-part5.html?set=dec2026|ets2023` – TOEIC Part 5 online.
+- `seasonal.js` – giao diện lễ hội tự bật 01/12–02/01, tự tắt. `?xmas=1` / `?xmas=0` để thử. Trang bài tập online dùng `data-snow="off"` (không tuyết).
+
+## Định dạng quiz JSON (`quiz/*.json`)
+```json
+{"id":"lop7-unit4","title":"Unit 4: Music and Arts","grade":"7","series":"Global Success",
+ "sections":[{"instr":"Mark the letter ...","qs":[{"q":"câu hỏi","opts":["A","B","C","D"],"a":0,"ex":"giải thích tiếng Việt"}]}]}
+```
+- `[[...]]` trong `q` hoặc `opts` = phần gạch chân. `u: "ea"` = gạch chân lần xuất hiện đầu của chữ đó trong mỗi phương án (`"s$"` = lần cuối, cho đuôi -s/-es).
+- Câu tìm lỗi sai: 4 phần `[[...]]` trong `q`, `opts` là 4 phần đó theo thứ tự, thêm `"fixed": true` (không đảo phương án, hiện chữ A–D dưới phần gạch chân).
+- Giải thích không được nhắc chữ cái đáp án (vì phương án bị đảo); bỏ tiền tố kiểu "Đáp án C.".
+- Đặt tên: `lop<lớp>-unit<n>` hoặc `lop<lớp>-hk1-de<n>`. Thêm mục vào `LEVELS` trong `bai-tap-online.html` (meta "30 câu · có giải thích").
+
+## Đọc đề docx của thầy trên Drive
+- Drive `read_file_content` làm MẤT gạch chân. Muốn giữ gạch chân: dùng Google Docs `read_doc` với ID file docx (kết quả lớn tự lưu ra file), rồi duyệt `textRun.textStyle.underline` để bọc `[[...]]`.
+- Đối chiếu đáp án trong phần giải chi tiết với bảng đáp án; soát lại câu phát âm/trọng âm trước khi đưa lên.
+
+## Google Sheet
+- Sheet bán hàng "Tài liệu Tiếng Anh - Mr. Anh Đinh" `1aCkgQ7NsVVOivbIjAeC_KF9pZ_3dOgPbGT-CJ4WeqCU`, tab "Kho dữ liệu": A STT, B Khối lớp, C Tên, D Đơn giá, E Link Demo, F Ghi chú.
+  - **KHÔNG ghi vào cột A** (A2 là `=SEQUENCE(COUNTA(C2:C))`, ghi vào là lỗi #REF!).
+  - Ghi chú "Mới" hoặc "Mới dd/mm" (hết hạn sau 30 ngày).
+  - Tab "Báo giá & Đặt hàng" dùng công thức INDEX từ Kho dữ liệu.
+- **Chỉ đưa link DEMO lên web, không bao giờ link cả thư mục sản phẩm.**
+- Kho PR (riêng tư): Sheet `1DP1Tb4X-UlzOBCN_dtdP-HqabX-4JdcGSQQHxP-riuU`, tab "Mẫu PR"; chỗ trống `{GIA}` `{DEMO}` `{WEB}` được trang Kho PR tự điền. Poster ở thư mục Drive "Poster PR" `12eYmXZVJkDT-FWLhukipQm2BCWIrqDZq`. Trang Kho PR là artifact https://claude.ai/artifact/CKPGhD9iD9veCPJimrFcer.
+
+## Context soạn đề
+- Thư mục Drive "Context 6–12 – Mr. Anh Đinh" `1CqCPhBLeCbJyEOkmkJL5E7iQrnncLHjf`: `Context_Lop6..9_GlobalSuccess.md` (mỗi file 8 mục: tổng quan, hướng dẫn, file, 12 Unit, cấu trúc đề, quy ước, lỗi hay gặp, đề đã soạn). Chỉ mở file của lớp cần dùng.
+
+## Thương hiệu
+- Style A (poster, video): nền kem #F6EFE2 chấm bi, tiêu đề Montserrat 900, tag navy #1F3864, highlight vàng #FFD54A, sticker giá đỏ #E53935, chân trang "Mr. Anh Đinh · Zalo 0765 822 911". Chi tiết trong skill `promo-video-style-a`.
