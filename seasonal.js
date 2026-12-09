@@ -17,6 +17,8 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   var isNewYear = m === 1 || (m === 12 && d >= 26);
+  // Trang nào không muốn tuyết rơi: <script src="seasonal.js" data-snow="off">
+  var me = document.currentScript, noSnow = !!(me && me.getAttribute("data-snow") === "off");
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var css = document.createElement("style");
@@ -56,11 +58,11 @@
       strip.innerHTML = "<span>" + (isNewYear
         ? "🎆 Chúc thầy cô và các em <b>Năm mới an khang</b>, dạy vui – học giỏi! ✨"
         : "🎄 Mùa lễ hội ấm áp – Chúc thầy cô và các em <b>Giáng sinh an lành</b>! ✨") + "</span>" +
-        '<button type="button" class="xm-snow" aria-label="Bật/tắt tuyết rơi" title="Bật/tắt tuyết rơi">❄</button>' +
+        (noSnow ? "" : '<button type="button" class="xm-snow" aria-label="Bật/tắt tuyết rơi" title="Bật/tắt tuyết rơi">❄</button>') +
         '<button type="button" class="xm-x" aria-label="Đóng lời chúc" title="Đóng">✕</button>';
       document.body.insertBefore(strip, document.body.firstChild);
       strip.querySelector(".xm-x").addEventListener("click", function () { strip.remove(); store.set(STRIP_KEY, "1"); });
-      strip.querySelector(".xm-snow").addEventListener("click", function () {
+      if (!noSnow) strip.querySelector(".xm-snow").addEventListener("click", function () {
         var off = store.get(SNOW_KEY) === "1";
         store.set(SNOW_KEY, off ? "0" : "1");
         if (off) startSnow(); else stopSnow();
@@ -128,6 +130,6 @@
       })(0);
     }
     function stopSnow() { if (raf) cancelAnimationFrame(raf); raf = 0; if (cv) { cv.remove(); cv = null; } }
-    if (store.get(SNOW_KEY) !== "1") startSnow();
+    if (!noSnow && store.get(SNOW_KEY) !== "1") startSnow();
   });
 })();
