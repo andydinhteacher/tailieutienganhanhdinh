@@ -13,7 +13,7 @@
 - `bai-tap-online.html` – MỘT trang duy nhất, tab theo lớp (6–12). Dữ liệu ở mảng `LEVELS` trong file. Lớp 8, 9 là link Azota; lớp 6, 7, 10, 11, 12 làm trên web (`lam-bai.html?id=...`).
 - `lam-bai.html?id=<tên>` – trang làm bài chung, đọc `quiz/<tên>.json`. Đảo câu trong từng phần, đảo phương án (trừ câu `fixed`), chấm điểm /10, giải thích, "Làm lại câu sai", lưu điểm cao nhất (localStorage).
 - `toeic-part5.html?set=dec2026|ets2023` – TOEIC Part 5 online.
-- `seasonal.js` – giao diện lễ hội tự bật 01/12–02/01, tự tắt. `?xmas=1` / `?xmas=0` để thử. Trang bài tập online dùng `data-snow="off"` (không tuyết).
+- `seasonal.js` – giao diện lễ hội tự bật 01/12–02/01, tự tắt. `?xmas=1` / `?xmas=0` để thử. Đã gỡ hẳn tuyết rơi (10/12/2026, thầy thấy rối mắt) – đừng thêm lại.
 
 ## Định dạng quiz JSON (`quiz/*.json`)
 ```json
