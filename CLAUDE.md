@@ -30,7 +30,9 @@
 - Đối chiếu đáp án trong phần giải chi tiết với bảng đáp án; soát lại câu phát âm/trọng âm trước khi đưa lên.
 
 ## Google Sheet
-- Sheet bán hàng "Tài liệu Tiếng Anh - Mr. Anh Đinh" `1aCkgQ7NsVVOivbIjAeC_KF9pZ_3dOgPbGT-CJ4WeqCU`, tab "Kho dữ liệu": A STT, B Khối lớp, C Tên, D Đơn giá, E Link Demo, F Ghi chú.
+- Sheet bán hàng "Tài liệu Tiếng Anh - Mr. Anh Đinh" `1aCkgQ7NsVVOivbIjAeC_KF9pZ_3dOgPbGT-CJ4WeqCU`, tab "Kho dữ liệu": A STT, B Khối lớp, C Tên, D Đơn giá, E Link Demo, F Ghi chú, G Mã CK.
+  - **Mã CK** (cột G): mã ngắn không dấu (~≤12 ký tự, vd `L9 BoTro HK2`) ghép vào nội dung chuyển khoản sau SĐT. Thêm bộ mới thì điền luôn cột G. Trống thì web tự tạo "L<lớp> M<id>".
+  - Apps Script (gắn với Sheet, Extensions → Apps Script) trả JSON `materials` có thêm `code` = cột G. Sửa script xong phải Deploy → Manage deployments → Edit → New version.
   - **KHÔNG ghi vào cột A** (A2 là `=SEQUENCE(COUNTA(C2:C))`, ghi vào là lỗi #REF!).
   - Ghi chú "Mới" hoặc "Mới dd/mm" (hết hạn sau 30 ngày).
   - Tab "Báo giá & Đặt hàng" dùng công thức INDEX từ Kho dữ liệu.
