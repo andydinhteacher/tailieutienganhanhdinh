@@ -352,7 +352,7 @@
       { id: 16, category: "Lớp 8 - Global Success", title: "Test: 3 tests/unit", price: 399000, demoUrl: "https://drive.google.com/drive/folders/10xc1BckWUKxYS3d-2tE7abDp_2EaRRVN?usp=drive_link", note: "Demo" },
       { id: 17, category: "Lớp 8 - Global Success", title: "Word form (fill in blanks)", price: 299000, demoUrl: "https://drive.google.com/drive/folders/1hvVYlS3LJLBI1_6Hnd_-Ug8p54ht8GTb?usp=drive_link", note: "Demo" },
       { id: 18, category: "Lớp 8 - Global Success", title: "Bộ Vocab Grammar", price: 299000, demoUrl: "https://drive.google.com/drive/folders/1-BI_1V9_i4SWnkvD95sFJmoYl0VWJ0Kg?usp=drive_link", note: "Demo" },
-      { id: 38, category: "Lớp 9 - Global Success", title: "Bài tập bổ trợ 4 kỹ năng HKII (Unit 7–12): 3 buổi × 90 phút/unit, ~970 câu + 6 đề KT 40 câu, 18 file nghe mp3 (HS Word + GV PDF có giải thích)", price: 249000, demoUrl: "https://drive.google.com/drive/folders/1PjbtC-lEHZQT-1KOhxueqCDMQFeZmV4K?usp=sharing", note: "Mới 15/12" },
+      { id: 38, category: "Lớp 9 - Global Success", title: "Bài tập bổ trợ 4 kỹ năng HKII (Unit 7–12): 3 buổi × 90 phút/unit, ~970 câu + 6 đề KT 40 câu, 18 file nghe mp3 (HS Word + GV PDF có giải thích)", price: 249000, demoUrl: "https://drive.google.com/drive/folders/1PjbtC-lEHZQT-1KOhxueqCDMQFeZmV4K?usp=sharing", note: "Mới 15/12", code: "L9 BoTro HK2" },
       { id: 19, category: "Lớp 9 - Global Success", title: "Word form (fill in blanks)", price: 299000, demoUrl: "https://drive.google.com/drive/folders/1F54-9uvlvJF8hK1kut6zwC4c17Pk-s2f?usp=sharing", note: "Demo" },
       { id: 20, category: "Lớp 9 - Global Success", title: "form HCM Tests for Unit (12 units, 36 tests)", price: 499000, demoUrl: "https://drive.google.com/drive/folders/1tM4m7dJ4dp06EsNH6_lQTGO_vu5qbk0z?usp=drive_link", note: "Demo" },
       { id: 21, category: "Lớp 9 - Global Success", title: "BỘ 100 DICTIONARY ENTRY", price: 249000, demoUrl: "https://drive.google.com/drive/folders/1wALis-TY05FgMQNABJJrf0wj7kYPPMQ_?usp=sharing", note: "Demo" },
@@ -483,6 +483,40 @@
     function formatVND(amount) {
       if (!amount) return "0 đ";
       return amount.toLocaleString("vi-VN") + " đ";
+    }
+
+    // Mã CK ngắn cho từng bộ: lấy cột "Mã CK" (item.code); trống thì tự tạo từ lớp + số thứ tự, vd "L9 M109".
+    const CK_MAX = 50;
+    function ckClean(str) {
+      return toAsciiNoAccent(String(str || "")).replace(/[^0-9a-zA-Z ]/g, " ").replace(/\s+/g, " ").trim();
+    }
+    function itemCkCode(item) {
+      const own = ckClean(item.code || item.maCK || "");
+      if (own) return own.slice(0, 16).trim();
+      const g = String(item.category || "").match(/L[ớo]p\s*(\d+)/i);
+      return ((g ? "L" + g[1] + " " : "") + "M" + item.id).trim();
+    }
+    function buildTransferContent(phoneDigits, teacherName, selected) {
+      const head = phoneDigits ? phoneDigits + " " : "";
+      const codes = selected.map(itemCkCode);
+      let body = "";
+      for (let k = codes.length; k >= 1; k--) {
+        const rest = codes.length - k;
+        const cand = codes.slice(0, k).join(" - ") + (rest ? ` va ${rest} bo khac` : "");
+        if ((head + cand).length <= CK_MAX) { body = cand; break; }
+      }
+      if (!body) {
+        const rest = codes.length - 1;
+        const tail = rest ? ` va ${rest} bo khac` : "";
+        body = codes[0].slice(0, Math.max(4, CK_MAX - head.length - tail.length)).trim() + tail;
+      }
+      const name = teacherName ? ckClean(teacherName) : "";
+      const room = CK_MAX - head.length - body.length - 1;
+      // Tên dài thì chỉ giữ tên gọi (chữ cuối), không cắt giữa chữ
+      let namePart = "";
+      if (name && name.length <= room) namePart = name + " ";
+      else if (name) { const last = name.split(" ").pop(); if (last.length <= room) namePart = last + " "; }
+      return (head + namePart + body).replace(/\s+/g, " ").trim().slice(0, CK_MAX).trim();
     }
 
     function toAsciiNoAccent(str) {
@@ -835,17 +869,11 @@
 
       const teacherName = el.teacherNameInput.value.trim();
       const teacherPhone = el.teacherPhoneInput.value.trim();
-      // Nội dung CK: SĐT đứng đầu để không bị cắt khi tên dài (giới hạn 50 ký tự)
+      // Nội dung CK (tối đa 50 ký tự, không dấu): SĐT + mã ngắn của từng bộ (cột "Mã CK" trong Sheet) + tên GV nếu còn chỗ.
+      // Ưu tiên: SĐT > mã tài liệu > tên. Hết chỗ thì ghi "va n bo khac" (đơn Zalo vẫn có đủ tên).
       const phoneDigits = teacherPhone.replace(/\D/g, "");
       const phoneOk = phoneDigits.length >= 9 && phoneDigits.length <= 11;
-      const tail = `TLTA ${selected.length} bo`;
-      const head = phoneDigits ? phoneDigits + " " : "";
-      const nameAscii = teacherName ? toAsciiNoAccent(teacherName).replace(/[^0-9a-zA-Z ]/g, "").trim() : "";
-      const room = 50 - head.length - tail.length - 1;
-      const namePart = nameAscii && room > 0 ? nameAscii.slice(0, room).trim() + " " : "";
-      const addInfo = (teacherName || teacherPhone)
-        ? (head + namePart + tail).replace(/\s+/g, " ").trim()
-        : `TLTA Mr Anh Dinh (${selected.length} bo)`;
+      const addInfo = buildTransferContent(phoneDigits, teacherName, selected);
 
       // Nhắc nhập SĐT ngay cạnh mã QR
       const rem = document.getElementById("phoneReminder");
