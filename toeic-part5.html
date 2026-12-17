@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TOEIC Part 5 – 20 đề online miễn phí (bộ 12-2026 + ETS 2023) | Mr. Anh Đinh</title>
-  <meta name="description" content="20 đề TOEIC Part 5 làm online miễn phí trên Azota: bộ mới 12-2026 by Anh Đinh và bộ ETS 2023. Mr. Anh Đinh, TOEIC 955/990." />
-  <meta property="og:title" content="TOEIC Part 5 – 20 đề online miễn phí | Mr. Anh Đinh" />
+  <title>TOEIC Part 5 – 21 đề online miễn phí (ETS 2027 + bộ 12-2026 + ETS 2023) | Mr. Anh Đinh</title>
+  <meta name="description" content="21 đề TOEIC Part 5 làm online miễn phí trên Azota: ETS 2027 mới, bộ 12-2026 by Anh Đinh và bộ ETS 2023. Mr. Anh Đinh, TOEIC 955/990." />
+  <meta property="og:title" content="TOEIC Part 5 – 21 đề online miễn phí | Mr. Anh Đinh" />
   <meta property="og:description" content="Mỗi đề 30 câu – 20 phút, làm ngay trên điện thoại, có chấm điểm. Mr. Anh Đinh – TOEIC 955/990." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#4338ca" />
@@ -79,8 +79,8 @@
 
     <section class="hero">
       <span class="tag">Miễn phí · Mr. Anh Đinh – TOEIC 955/990</span>
-      <h1>TOEIC Part 5 <span class="y" id="heroSet">12-2026</span><br>10 đề làm online</h1>
-      <p class="sub">20 đề Incomplete Sentences, làm ngay trên điện thoại, có chấm điểm tự động.</p>
+      <h1>TOEIC Part 5 <span class="y" id="heroSet">ETS 2027</span><br><span id="heroCount">1 đề</span> làm online</h1>
+      <p class="sub">21 đề Incomplete Sentences, làm ngay trên điện thoại, có chấm điểm tự động.</p>
       <div class="facts">
         <span class="fact">📝 30 câu / đề</span>
         <span class="fact">⏱ 20 phút / đề</span>
@@ -122,6 +122,9 @@
   <script>
     // Thêm bộ mới: đặt lên đầu danh sách
     const SETS = [
+      { id: "ets2027", label: "ETS 2027", hero: "ETS 2027", name: "TOEIC Part 5 ETS 2027", isNew: true, tests: [
+        "https://azota.vn/de-thi/kzp8ts"
+      ]},
       { id: "dec2026", label: "Bộ 12-2026", hero: "12-2026", name: "Part 5 12-2026 by Anh Đinh", isNew: true, tests: [
         "https://azota.vn/de-thi/cmabpv",
         "https://azota.vn/de-thi/ay02om",
@@ -169,6 +172,7 @@
         `<button type="button" class="set-btn${x.id === current.id ? " active" : ""}" data-set="${x.id}">${x.label}${x.isNew ? ' <span class="new">Mới</span>' : ""}</button>`
       ).join("");
       document.getElementById("heroSet").textContent = current.hero;
+      document.getElementById("heroCount").textContent = current.tests.length + " đề";
       document.getElementById("gridTitle").textContent = `${current.name} – chọn đề để bắt đầu`;
     }
     document.getElementById("setTabs").addEventListener("click", e => {
