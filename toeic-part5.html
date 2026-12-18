@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TOEIC Part 5 – 21 đề online miễn phí (ETS 2027 + bộ 12-2026 + ETS 2023) | Mr. Anh Đinh</title>
-  <meta name="description" content="21 đề TOEIC Part 5 làm online miễn phí trên Azota: ETS 2027 mới, bộ 12-2026 by Anh Đinh và bộ ETS 2023. Mr. Anh Đinh, TOEIC 955/990." />
-  <meta property="og:title" content="TOEIC Part 5 – 21 đề online miễn phí | Mr. Anh Đinh" />
+  <title>TOEIC Part 5 – 26 đề online miễn phí (ETS 2027 + bộ 12-2026 + ETS 2023) | Mr. Anh Đinh</title>
+  <meta name="description" content="26 đề TOEIC Part 5 làm online miễn phí: ETS 2027 mới (có bộ từ vựng ETS 2027 làm ngay trên web, có giải thích), bộ 12-2026 by Anh Đinh và bộ ETS 2023. Mr. Anh Đinh, TOEIC 955/990." />
+  <meta property="og:title" content="TOEIC Part 5 – 26 đề online miễn phí | Mr. Anh Đinh" />
   <meta property="og:description" content="Mỗi đề 30 câu – 20 phút, làm ngay trên điện thoại, có chấm điểm. Mr. Anh Đinh – TOEIC 955/990." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#4338ca" />
@@ -80,7 +80,7 @@
     <section class="hero">
       <span class="tag">Miễn phí · Mr. Anh Đinh – TOEIC 955/990</span>
       <h1>TOEIC Part 5 <span class="y" id="heroSet">ETS 2027</span><br><span id="heroCount">1 đề</span> làm online</h1>
-      <p class="sub">21 đề Incomplete Sentences, làm ngay trên điện thoại, có chấm điểm tự động.</p>
+      <p class="sub">26 đề Incomplete Sentences, làm ngay trên điện thoại, có chấm điểm tự động.</p>
       <div class="facts">
         <span class="fact">📝 30 câu / đề</span>
         <span class="fact">⏱ 20 phút / đề</span>
@@ -99,10 +99,9 @@
     <h2>Cách làm bài</h2>
     <div class="card">
       <ol class="steps">
-        <li>Bấm vào một đề, trang Azota sẽ mở ra.</li>
-        <li>Nhập họ tên rồi bấm <b>"Bắt đầu thi"</b>. Không cần tạo tài khoản.</li>
+        <li>Bấm vào một đề. Đề có nhãn <b>"Làm trên web"</b> mở ngay trên trang này, mỗi lần làm câu hỏi được đảo thứ tự. Các đề còn lại mở trang Azota: nhập họ tên rồi bấm <b>"Bắt đầu thi"</b>, không cần tạo tài khoản.</li>
         <li>Làm 30 câu trong 20 phút (trung bình 40 giây/câu, sát với áp lực thi thật).</li>
-        <li>Nộp bài để xem điểm và đáp án, ghi lại các câu sai để ôn.</li>
+        <li>Nộp bài để xem điểm, đáp án và giải thích tiếng Việt, ghi lại các câu sai để ôn.</li>
       </ol>
       <div class="tip">💡 Mỗi tuần làm 2–3 đề, làm lại đề cũ sau 1 tuần để kiểm tra xem đã nhớ các điểm ngữ pháp và từ vựng chưa. Đề nào đã mở sẽ được đánh dấu ✓ trên máy của bạn.</div>
     </div>
@@ -116,14 +115,19 @@
       <a class="btn" href="./?q=toeic">Xem tài liệu TOEIC →</a>
     </div>
 
-    <footer>© Mr. Anh Đinh · Zalo 0765 822 911 · Đề làm trên nền tảng Azota</footer>
+    <footer>© Mr. Anh Đinh · Zalo 0765 822 911 · Đề làm trên web và trên nền tảng Azota</footer>
   </div>
 
   <script>
     // Thêm bộ mới: đặt lên đầu danh sách
     const SETS = [
       { id: "ets2027", label: "ETS 2027", hero: "ETS 2027", name: "TOEIC Part 5 ETS 2027", isNew: true, tests: [
-        "https://azota.vn/de-thi/kzp8ts"
+        "https://azota.vn/de-thi/kzp8ts",
+        { url: "lam-bai.html?id=toeic-ets2027-b01-de01", lbl: "Bộ 01 · Đề", num: "01", web: true },
+        { url: "lam-bai.html?id=toeic-ets2027-b01-de02", lbl: "Bộ 01 · Đề", num: "02", web: true },
+        { url: "lam-bai.html?id=toeic-ets2027-b01-de03", lbl: "Bộ 01 · Đề", num: "03", web: true },
+        { url: "lam-bai.html?id=toeic-ets2027-b01-de04", lbl: "Bộ 01 · Đề", num: "04", web: true },
+        { url: "lam-bai.html?id=toeic-ets2027-b01-de05", lbl: "Bộ 01 · Đề", num: "05", web: true }
       ]},
       { id: "dec2026", label: "Bộ 12-2026", hero: "12-2026", name: "Part 5 12-2026 by Anh Đinh", isNew: true, tests: [
         "https://azota.vn/de-thi/cmabpv",
@@ -186,13 +190,16 @@
 
     function render() {
       const grid = document.getElementById("testGrid");
-      grid.innerHTML = current.tests.map((url, i) => {
+      grid.innerHTML = current.tests.map((t, i) => {
+        // Mỗi đề: link Azota (chuỗi) hoặc { url, lbl, num, web: true } cho đề làm trên lam-bai.html
+        if (typeof t === "string") t = { url: t };
         const n = i + 1, isDone = done.has(n);
-        return `<a class="test${isDone ? " done" : ""}" href="${url}" target="_blank" rel="noopener noreferrer" data-n="${n}">
+        const tgt = t.web ? "" : ' target="_blank" rel="noopener noreferrer"';
+        return `<a class="test${isDone ? " done" : ""}" href="${t.url}"${tgt} data-n="${n}">
           <span class="check">✓</span>
-          <span class="lbl">Test</span>
-          <span class="num">${n}</span>
-          <span class="go">${isDone ? "Đã làm · làm lại" : "Làm bài →"}</span>
+          <span class="lbl">${t.lbl || "Test"}</span>
+          <span class="num">${t.num || n}</span>
+          <span class="go">${isDone ? "Đã làm · làm lại" : t.web ? "Làm trên web →" : "Làm bài →"}</span>
         </a>`;
       }).join("");
       document.getElementById("progressText").textContent = `Đã làm ${done.size}/${current.tests.length} đề`;

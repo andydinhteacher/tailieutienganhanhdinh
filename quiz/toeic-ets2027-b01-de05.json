@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b01-de05",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 01 – Đề 05",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Employees must submit original receipts to receive ______ for business travel expenses.",
+     "opts": [
+      "reimbursement",
+      "reimburse",
+      "reimbursed",
+      "reimbursable"
+     ],
+     "a": 0,
+     "ex": "Sau động từ \"receive\" cần một danh từ làm tân ngữ, nên \"reimbursement\" (khoản hoàn trả) là đáp án đúng. \"reimburse\" là động từ, \"reimbursed\" là quá khứ phân từ, \"reimbursable\" là tính từ (có thể hoàn trả)."
+    },
+    {
+     "q": "Extra cleaning supplies are kept in the storage shed ______ the employee parking lot.",
+     "opts": [
+      "out of",
+      "next to",
+      "apart from",
+      "instead of"
+     ],
+     "a": 1,
+     "ex": "Câu mô tả vị trí của nhà kho so với bãi đỗ xe, nên giới từ chỉ nơi chốn \"next to\" (bên cạnh) là đáp án đúng. \"out of\" (ra khỏi), \"apart from\" (ngoài ra) và \"instead of\" (thay vì) không chỉ vị trí cố định."
+    },
+    {
+     "q": "If you have questions about the new procedure, please contact Ms. Bayer or me, and one of ______ will respond promptly.",
+     "opts": [
+      "we",
+      "our",
+      "us",
+      "ourselves"
+     ],
+     "a": 2,
+     "ex": "Sau giới từ \"of\" cần đại từ tân ngữ, và \"one of us\" chỉ một trong hai người (bà Bayer và tôi), nên \"us\" (chúng tôi) là đáp án đúng. \"we\" là đại từ chủ ngữ, \"our\" là tính từ sở hữu cần danh từ theo sau, còn \"ourselves\" là đại từ phản thân."
+    },
+    {
+     "q": "The new shelving system makes it ______ easier for warehouse staff to locate supplies quickly.",
+     "opts": [
+      "noticeably",
+      "notice",
+      "noticeable",
+      "noticed"
+     ],
+     "a": 0,
+     "ex": "Trước tính từ so sánh \"easier\" cần một trạng từ chỉ mức độ, nên \"noticeably\" (rõ rệt) là đáp án đúng. \"notice\" là danh từ/động từ, \"noticeable\" là tính từ, \"noticed\" là quá khứ phân từ."
+    },
+    {
+     "q": "The main ballroom at the Bridgeport Hotel can ______ up to 400 guests for banquets and conferences.",
+     "opts": [
+      "acquire",
+      "conduct",
+      "accommodate",
+      "deliver"
+     ],
+     "a": 2,
+     "ex": "Cụm \"accommodate up to 400 guests\" nghĩa là chứa được tối đa 400 khách, nên \"accommodate\" (chứa được) là đáp án đúng. \"acquire\" (mua lại), \"conduct\" (tiến hành) và \"deliver\" (giao hàng) không dùng để nói sức chứa của một phòng tiệc."
+    },
+    {
+     "q": "Last spring, Abington Insurance ______ its main office to a property on Main Street with more parking.",
+     "opts": [
+      "relocates",
+      "will relocate",
+      "has relocated",
+      "relocated"
+     ],
+     "a": 3,
+     "ex": "Cụm \"Last spring\" chỉ một thời điểm đã qua nên động từ chia ở thì quá khứ đơn, vì vậy \"relocated\" (đã chuyển địa điểm) là đáp án đúng. \"relocates\" là hiện tại đơn, \"will relocate\" là tương lai, \"has relocated\" không đi với mốc thời gian quá khứ xác định."
+    },
+    {
+     "q": "The Bergman Studio is known for its ______ designs, which look as fresh today as they did forty years ago.",
+     "opts": [
+      "temporary",
+      "outdated",
+      "punctual",
+      "timeless"
+     ],
+     "a": 3,
+     "ex": "Thiết kế trông vẫn mới như bốn mươi năm trước là thiết kế không bị lỗi thời, nên \"timeless\" (vượt thời gian) là đáp án đúng. \"temporary\" (tạm thời) và \"outdated\" (lỗi thời) mâu thuẫn với mệnh đề sau, còn \"punctual\" (đúng giờ) không dùng cho thiết kế."
+    },
+    {
+     "q": "Ms. Albright made all the travel ______ for the sales team's trip to Toronto.",
+     "opts": [
+      "arrange",
+      "arrangements",
+      "arranged",
+      "arranging"
+     ],
+     "a": 1,
+     "ex": "Sau \"all the travel\" cần một danh từ làm tân ngữ của \"made\", và cụm \"make arrangements\" nghĩa là sắp xếp, chuẩn bị, nên \"arrangements\" (sự sắp xếp) là đáp án đúng. \"arrange\" là động từ, \"arranged\" là quá khứ phân từ, \"arranging\" là V-ing."
+    },
+    {
+     "q": "The lobby renovation is on schedule, ______ the new elevators will not be installed until June.",
+     "opts": [
+      "so",
+      "or",
+      "but",
+      "nor"
+     ],
+     "a": 2,
+     "ex": "Hai vế mang ý tương phản (đúng tiến độ nhưng thang máy mới phải đến tháng Sáu mới lắp), nên liên từ \"but\" (nhưng) là đáp án đúng. \"so\" (vì vậy) chỉ kết quả, \"or\" (hoặc) chỉ sự lựa chọn, còn \"nor\" cần đi sau một vế phủ định."
+    },
+    {
+     "q": "There is ______ storage space left in the basement, so new files must be stored off-site.",
+     "opts": [
+      "few",
+      "many",
+      "little",
+      "several"
+     ],
+     "a": 2,
+     "ex": "Danh từ \"storage space\" là danh từ không đếm được, và vế sau cho thấy còn rất ít chỗ, nên \"little\" (rất ít) là đáp án đúng. \"few\", \"many\" và \"several\" chỉ đi với danh từ đếm được số nhiều."
+    },
+    {
+     "q": "Accurate inventory records are ______ important to a smooth year-end audit at Brockton Hardware.",
+     "opts": [
+      "critic",
+      "critically",
+      "critical",
+      "criticize"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống bổ nghĩa cho tính từ \"important\" nên cần một trạng từ, vì vậy \"critically\" (cực kỳ, then chốt) là đáp án đúng. \"critical\" là tính từ, \"critic\" là danh từ (nhà phê bình), \"criticize\" là động từ."
+    },
+    {
+     "q": "Please pay the attached ______ within 30 days of receipt to avoid a late fee.",
+     "opts": [
+      "invoice",
+      "inventory",
+      "itinerary",
+      "incentive"
+     ],
+     "a": 0,
+     "ex": "Thứ cần thanh toán trong 30 ngày để tránh phí trễ hạn là hóa đơn, nên \"invoice\" (hóa đơn) là đáp án đúng. \"inventory\" (hàng tồn kho), \"itinerary\" (lịch trình) và \"incentive\" (khoản khuyến khích) không phải là thứ để thanh toán."
+    },
+    {
+     "q": "Morale among the sales staff has improved greatly ______ the introduction of flexible working hours.",
+     "opts": [
+      "until",
+      "among",
+      "since",
+      "onto"
+     ],
+     "a": 2,
+     "ex": "Thì hiện tại hoàn thành \"has improved\" đi với \"since\" để chỉ mốc bắt đầu, nên \"since\" (kể từ) là đáp án đúng. \"until\" (cho đến khi) không hợp với thì hiện tại hoàn thành ở đây, còn \"among\" (giữa) và \"onto\" (lên trên) không hợp nghĩa."
+    },
+    {
+     "q": "Customers ______ about bulk discounts should contact our sales department directly by phone.",
+     "opts": [
+      "inquired",
+      "inquiring",
+      "inquire",
+      "inquiry"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống là mệnh đề quan hệ rút gọn mang nghĩa chủ động (khách hàng hỏi về chiết khấu), nên hiện tại phân từ \"inquiring\" (hỏi, tìm hiểu) là đáp án đúng. \"inquired\" mang nghĩa bị động, \"inquire\" là động từ nguyên mẫu, còn \"inquiry\" là danh từ."
+    },
+    {
+     "q": "Do not use ______ cleaners on the marble countertops because they may scratch the surface.",
+     "opts": [
+      "abrasive",
+      "abrade",
+      "abrasion",
+      "abrasively"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"cleaners\" cần một tính từ, nên \"abrasive\" (có tính mài mòn) là đáp án đúng. \"abrade\" là động từ, \"abrasion\" là danh từ (sự mài mòn), \"abrasively\" là trạng từ."
+    },
+    {
+     "q": "The procedure for requesting office supplies has been ______ simplified, so most orders now take less than a minute.",
+     "opts": [
+      "punctually",
+      "formerly",
+      "eagerly",
+      "greatly"
+     ],
+     "a": 3,
+     "ex": "Vế sau cho thấy quy trình đã được đơn giản hóa rất nhiều, nên trạng từ chỉ mức độ \"greatly\" (rất nhiều) là đáp án đúng. \"punctually\" (đúng giờ), \"formerly\" (trước đây) và \"eagerly\" (háo hức) không bổ nghĩa hợp lý cho \"simplified\"."
+    },
+    {
+     "q": "Of all the proposals submitted, Mr. Ballard's was the one ______ impressed the review committee most.",
+     "opts": [
+      "what",
+      "whom",
+      "whose",
+      "that"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống là đại từ quan hệ làm chủ ngữ cho \"impressed\" và thay cho \"the one\" (một bản đề xuất), nên \"that\" là đáp án đúng. \"what\" không có tiền ngữ đứng trước, \"whom\" làm tân ngữ, còn \"whose\" cần danh từ theo sau."
+    },
+    {
+     "q": "The product launch was postponed because the factory ran ______ of a key component.",
+     "opts": [
+      "out",
+      "off",
+      "over",
+      "down"
+     ],
+     "a": 0,
+     "ex": "Cụm động từ \"run out of\" nghĩa là hết, cạn kiệt thứ gì, giải thích vì sao buổi ra mắt bị hoãn, nên \"out\" là đáp án đúng. \"run off\", \"run over\" và \"run down\" không đi với \"of\" để mang nghĩa hết hàng."
+    },
+    {
+     "q": "Bristow Electronics' heavy ______ on a single supplier caused major delays when that supplier's factory closed.",
+     "opts": [
+      "rely",
+      "reliance",
+      "reliable",
+      "reliably"
+     ],
+     "a": 1,
+     "ex": "Sau sở hữu cách và tính từ \"heavy\", trước \"on\" cần một danh từ, nên \"reliance\" (sự phụ thuộc) là đáp án đúng; \"reliance on\" là cụm quen thuộc. \"rely\" là động từ, \"reliable\" là tính từ, \"reliably\" là trạng từ."
+    },
+    {
+     "q": "Installing the new software will ______ much of the billing process and reduce errors in customer invoices.",
+     "opts": [
+      "nominate",
+      "automate",
+      "enroll",
+      "inherit"
+     ],
+     "a": 1,
+     "ex": "Phần mềm mới giúp tự động hóa quy trình lập hóa đơn và giảm lỗi, nên \"automate\" (tự động hóa) là đáp án đúng. \"nominate\" (đề cử), \"enroll\" (ghi danh) và \"inherit\" (thừa kế) không đi với \"the billing process\"."
+    },
+    {
+     "q": "The latest designs from local furniture makers ______ at the Arden Gallery throughout the month of July.",
+     "opts": [
+      "showcase",
+      "are showcasing",
+      "have showcased",
+      "will be showcased"
+     ],
+     "a": 3,
+     "ex": "Các thiết kế là đối tượng được trưng bày nên cần thể bị động, và \"throughout the month of July\" chỉ thời gian sắp tới, vì vậy \"will be showcased\" (sẽ được trưng bày) là đáp án đúng. \"showcase\", \"are showcasing\" và \"have showcased\" là chủ động, cần tân ngữ phía sau."
+    },
+    {
+     "q": "The safety training session was ______ informative, and many participants asked for extra copies of the handouts.",
+     "opts": [
+      "highly",
+      "firmly",
+      "nearly",
+      "sharply"
+     ],
+     "a": 0,
+     "ex": "Cụm \"highly informative\" nghĩa là rất bổ ích, phù hợp với việc nhiều người xin thêm tài liệu, nên \"highly\" (rất) là đáp án đúng. \"firmly\" (chắc chắn), \"nearly\" (gần như) và \"sharply\" (mạnh, đột ngột) không kết hợp tự nhiên với \"informative\"."
+    },
+    {
+     "q": "The board has ______ approved the plan to acquire Benwick Foods, pending a final review of its finances.",
+     "opts": [
+      "condition",
+      "conditionally",
+      "conditional",
+      "conditioned"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống nằm giữa \"has\" và \"approved\" nên cần một trạng từ, và cụm \"pending a final review\" cho thấy sự chấp thuận có điều kiện, vì vậy \"conditionally\" (có điều kiện) là đáp án đúng. \"condition\" là danh từ, \"conditional\" là tính từ, \"conditioned\" là quá khứ phân từ."
+    },
+    {
+     "q": "All project files must be transferred to the new storage server ______ the end of the month.",
+     "opts": [
+      "until",
+      "since",
+      "by",
+      "among"
+     ],
+     "a": 2,
+     "ex": "Câu nêu hạn chót để hoàn tất việc chuyển dữ liệu, nên \"by\" (trước, chậm nhất là) là đáp án đúng. \"until\" chỉ hành động kéo dài liên tục đến một thời điểm, \"since\" (kể từ) đi với thì hoàn thành, còn \"among\" (giữa) không chỉ thời gian."
+    },
+    {
+     "q": "As a ______ to the sales team, Mr. Abrams will spend his first week shadowing senior representatives.",
+     "opts": [
+      "newcomer",
+      "veteran",
+      "founder",
+      "critic"
+     ],
+     "a": 0,
+     "ex": "Việc dành tuần đầu tiên đi theo học hỏi nhân viên lâu năm cho thấy ông Abrams là người mới, nên \"newcomer\" (người mới đến) là đáp án đúng. \"veteran\" (người kỳ cựu) và \"founder\" (người sáng lập) mâu thuẫn với ý câu, còn \"critic\" (nhà phê bình) không hợp nghĩa."
+    },
+    {
+     "q": "Ms. Barton agreed ______ the quarterly safety inspection while the plant manager was away.",
+     "opts": [
+      "conducting",
+      "conducted",
+      "conduct",
+      "to conduct"
+     ],
+     "a": 3,
+     "ex": "Động từ \"agree\" đi với động từ nguyên mẫu có \"to\" (agree to do something), nên \"to conduct\" (tiến hành) là đáp án đúng. \"conducting\" là V-ing, \"conducted\" là quá khứ phân từ, \"conduct\" thiếu \"to\" nên sai cấu trúc."
+    },
+    {
+     "q": "Many small retailers cannot afford the ______ rents charged for storefronts in the downtown shopping district.",
+     "opts": [
+      "timely",
+      "durable",
+      "steep",
+      "eager"
+     ],
+     "a": 2,
+     "ex": "Các nhà bán lẻ nhỏ không đủ khả năng chi trả vì tiền thuê quá cao, nên \"steep\" (cao ngất, đắt đỏ) là đáp án đúng. \"timely\" (kịp thời), \"durable\" (bền) và \"eager\" (háo hức) không dùng để mô tả mức tiền thuê."
+    },
+    {
+     "q": "The storage shed behind the warehouse will be repainted next week ______ the weather remains dry.",
+     "opts": [
+      "even though",
+      "whereas",
+      "so that",
+      "provided that"
+     ],
+     "a": 3,
+     "ex": "Việc sơn lại nhà kho phụ thuộc vào điều kiện thời tiết khô ráo, nên liên từ chỉ điều kiện \"provided that\" (với điều kiện là) là đáp án đúng. \"even though\" (mặc dù), \"whereas\" (trong khi đó) và \"so that\" (để mà) không diễn tả điều kiện."
+    },
+    {
+     "q": "Because the printer is still under ______, the manufacturer will replace the faulty part at no charge.",
+     "opts": [
+      "warranty",
+      "discussion",
+      "construction",
+      "consideration"
+     ],
+     "a": 0,
+     "ex": "Cụm \"under warranty\" nghĩa là còn trong thời hạn bảo hành, giải thích vì sao nhà sản xuất thay linh kiện miễn phí, nên \"warranty\" (bảo hành) là đáp án đúng. \"under discussion\" (đang thảo luận), \"under construction\" (đang xây dựng) và \"under consideration\" (đang xem xét) không hợp với chiếc máy in."
+    },
+    {
+     "q": "Since the new shipping procedure was introduced, packages have ______ arrived on schedule, with only two late deliveries all year.",
+     "opts": [
+      "rarely",
+      "reliably",
+      "scarcely",
+      "hardly"
+     ],
+     "a": 1,
+     "ex": "Cả năm chỉ có hai lần giao trễ nên hàng hóa luôn đến đúng hẹn một cách ổn định, vì vậy \"reliably\" (một cách đáng tin cậy) là đáp án đúng. \"rarely\", \"scarcely\" và \"hardly\" đều mang nghĩa hiếm khi, hầu như không, mâu thuẫn với vế sau."
+    }
+   ]
+  }
+ ]
+}

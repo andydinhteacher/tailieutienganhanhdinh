@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b01-de02",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 01 – Đề 02",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Employees who wish to work overtime must first get approval from their ______.",
+     "opts": [
+      "supervisor",
+      "supervise",
+      "supervisory",
+      "supervised"
+     ],
+     "a": 0,
+     "ex": "Sau tính từ sở hữu \"their\" cần một danh từ, và người phê duyệt việc làm thêm giờ là cấp trên, nên \"supervisor\" (người giám sát) là đáp án đúng. \"supervise\" là động từ, \"supervisory\" là tính từ, \"supervised\" là quá khứ phân từ."
+    },
+    {
+     "q": "Visitors to the laboratory must remain ______ the yellow safety barrier at all times.",
+     "opts": [
+      "across",
+      "among",
+      "behind",
+      "upon"
+     ],
+     "a": 2,
+     "ex": "Vì lý do an toàn, khách phải đứng phía sau rào chắn, nên giới từ chỉ vị trí \"behind\" (phía sau) là đáp án đúng. \"across\" (băng qua) không hợp với \"remain\", \"among\" cần danh từ số nhiều, còn \"upon\" (trên) không hợp nghĩa."
+    },
+    {
+     "q": "Ms. Ashford asked that all questions about the new subscription plans be sent directly to ______.",
+     "opts": [
+      "she",
+      "hers",
+      "herself",
+      "her"
+     ],
+     "a": 3,
+     "ex": "Sau giới từ \"to\" cần đại từ tân ngữ, và người nhận câu hỏi là bà Ashford, nên \"her\" (bà ấy) là đáp án đúng. \"she\" là đại từ chủ ngữ, \"hers\" là đại từ sở hữu, còn \"herself\" chỉ dùng khi chủ ngữ và tân ngữ là một người, mà chủ ngữ ở đây là \"questions\"."
+    },
+    {
+     "q": "The two proposals are ______ the same, differing only in their proposed delivery schedules.",
+     "opts": [
+      "essence",
+      "essentially",
+      "essential",
+      "essentials"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống bổ nghĩa cho cụm \"the same\" nên cần một trạng từ, vì vậy \"essentially\" (về cơ bản) là đáp án đúng. \"essential\" là tính từ (thiết yếu), còn \"essence\" và \"essentials\" là danh từ."
+    },
+    {
+     "q": "The marketing team will recruit two freelance designers to help ______ its holiday advertising plan.",
+     "opts": [
+      "reside",
+      "execute",
+      "hesitate",
+      "retire"
+     ],
+     "a": 1,
+     "ex": "Cụm \"execute a plan\" nghĩa là thực hiện một kế hoạch, nên \"execute\" (thực hiện) là đáp án đúng. \"reside\" (cư trú), \"hesitate\" (do dự) và \"retire\" (nghỉ hưu) là nội động từ, không đi với tân ngữ \"its holiday advertising plan\"."
+    },
+    {
+     "q": "Foot traffic at the downtown mall ______ steadily since a larger shopping center opened nearby last year.",
+     "opts": [
+      "declines",
+      "will decline",
+      "has declined",
+      "declining"
+     ],
+     "a": 2,
+     "ex": "Cụm \"since + mệnh đề quá khứ đơn\" cho biết hành động kéo dài từ quá khứ đến hiện tại, nên động từ chính chia ở thì hiện tại hoàn thành, vì vậy \"has declined\" (đã giảm) là đáp án đúng. \"declines\" là hiện tại đơn, \"will decline\" là tương lai, \"declining\" không phải động từ chính."
+    },
+    {
+     "q": "The new printer is ______ enough to fit on a small desk yet fast enough for a busy office.",
+     "opts": [
+      "vacant",
+      "generous",
+      "compact",
+      "punctual"
+     ],
+     "a": 2,
+     "ex": "Chiếc máy in đặt vừa trên một chiếc bàn nhỏ nên phải có kích thước nhỏ gọn, vì vậy \"compact\" (nhỏ gọn) là đáp án đúng. \"vacant\" (bỏ trống), \"generous\" (hào phóng) và \"punctual\" (đúng giờ) không mô tả kích thước."
+    },
+    {
+     "q": "Ms. Bowen signed a three-year ______ for the retail space on Alder Street last week.",
+     "opts": [
+      "leased",
+      "lease",
+      "leasing",
+      "leases"
+     ],
+     "a": 1,
+     "ex": "Sau mạo từ \"a\" và tính từ ghép \"three-year\" cần một danh từ số ít, nên \"lease\" (hợp đồng thuê) là đáp án đúng. \"leases\" là số nhiều nên không đi với \"a\", \"leased\" là quá khứ phân từ, \"leasing\" chỉ hoạt động cho thuê, không phải bản hợp đồng được ký."
+    },
+    {
+     "q": "Please consult the staff directory ______ you need to contact someone in another department.",
+     "opts": [
+      "whereas",
+      "unless",
+      "so that",
+      "whenever"
+     ],
+     "a": 3,
+     "ex": "Nhân viên nên tra danh bạ vào bất cứ lúc nào cần liên lạc với phòng ban khác, nên \"whenever\" (bất cứ khi nào) là đáp án đúng. \"whereas\" (trong khi) dùng để đối lập, \"unless\" (trừ khi) và \"so that\" (để mà) không hợp nghĩa câu."
+    },
+    {
+     "q": "Mr. Brennan has reviewed ______ of the job applications submitted for the receptionist position.",
+     "opts": [
+      "most",
+      "much",
+      "every",
+      "little"
+     ],
+     "a": 0,
+     "ex": "Trước \"of the + danh từ số nhiều đếm được\" có thể dùng \"most of\", nên \"most\" (hầu hết) là đáp án đúng. \"much of\" và \"little of\" dùng với danh từ không đếm được, còn \"every\" không đứng trước \"of\"."
+    },
+    {
+     "q": "The new budget software calculates monthly expenses more ______ than our previous spreadsheet program.",
+     "opts": [
+      "accurately",
+      "accurate",
+      "accuracy",
+      "accurateness"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc so sánh \"more ... than\" bổ nghĩa cho động từ \"calculates\" nên cần một trạng từ, vì vậy \"accurately\" (một cách chính xác) là đáp án đúng. \"accurate\" là tính từ, còn \"accuracy\" và \"accurateness\" là danh từ."
+    },
+    {
+     "q": "Despite the recent economic ______, Baxter Furniture reported higher profits than in the previous year.",
+     "opts": [
+      "downturn",
+      "outlet",
+      "venue",
+      "tribute"
+     ],
+     "a": 0,
+     "ex": "Cụm \"economic downturn\" nghĩa là suy thoái kinh tế, và \"Despite\" cho thấy sự tương phản với việc lợi nhuận tăng, nên \"downturn\" (sự suy thoái) là đáp án đúng. \"outlet\" (cửa hàng), \"venue\" (địa điểm) và \"tribute\" (sự tưởng nhớ) không đi với \"economic\" trong ngữ cảnh này."
+    },
+    {
+     "q": "Employees can be reimbursed for travel expenses ______ the limits set out in the company handbook.",
+     "opts": [
+      "between",
+      "within",
+      "along",
+      "toward"
+     ],
+     "a": 1,
+     "ex": "Chi phí chỉ được hoàn trả nếu nằm trong giới hạn quy định, nên \"within\" (trong phạm vi) là đáp án đúng. \"between\" cần hai mốc cụ thể, \"along\" (dọc theo) và \"toward\" (về phía) không hợp nghĩa với \"the limits\"."
+    },
+    {
+     "q": "Ms. Ayala was ______ to learn that her team had won this year's regional sales award.",
+     "opts": [
+      "thrilling",
+      "thrilled",
+      "thrills",
+      "thrill"
+     ],
+     "a": 1,
+     "ex": "Chủ ngữ là người cảm thấy vui mừng nên dùng tính từ dạng quá khứ phân từ, vì vậy \"thrilled\" (vô cùng phấn khởi) là đáp án đúng. \"thrilling\" mô tả sự việc gây hứng thú, còn \"thrills\" và \"thrill\" là động từ hoặc danh từ, không đứng sau \"was\" ở đây."
+    },
+    {
+     "q": "Moving the warehouse closer to the port has led to ______ savings in transportation costs.",
+     "opts": [
+      "substance",
+      "substantially",
+      "substantial",
+      "substantiate"
+     ],
+     "a": 2,
+     "ex": "Trước danh từ \"savings\" cần một tính từ, nên \"substantial\" (đáng kể) là đáp án đúng. \"substance\" là danh từ, \"substantially\" là trạng từ, \"substantiate\" là động từ."
+    },
+    {
+     "q": "Brightfield Coffee buys its beans only from farms that are managed ______ and pay workers fair wages.",
+     "opts": [
+      "sustainably",
+      "eagerly",
+      "patiently",
+      "cordially"
+     ],
+     "a": 0,
+     "ex": "Công ty chú trọng trách nhiệm môi trường và xã hội, nên các trang trại được quản lý theo cách bền vững, vì vậy \"sustainably\" (một cách bền vững) là đáp án đúng. \"eagerly\" (háo hức), \"patiently\" (kiên nhẫn) và \"cordially\" (thân ái) không hợp với \"managed\"."
+    },
+    {
+     "q": "Staff members may relax in the lounge on the third floor, which is reserved for ______ use only.",
+     "opts": [
+      "they",
+      "their",
+      "them",
+      "theirs"
+     ],
+     "a": 1,
+     "ex": "Trước danh từ \"use\" cần một tính từ sở hữu, nên \"their\" (của họ) là đáp án đúng. \"they\" là đại từ chủ ngữ, \"them\" là đại từ tân ngữ, còn \"theirs\" là đại từ sở hữu không đi kèm danh từ."
+    },
+    {
+     "q": "The new line of lightweight laptops is ______ toward students and business travelers who need portable devices.",
+     "opts": [
+      "consisted",
+      "entitled",
+      "relied",
+      "geared"
+     ],
+     "a": 3,
+     "ex": "Cụm cố định \"be geared toward\" nghĩa là hướng đến, dành cho đối tượng nào, nên \"geared\" là đáp án đúng. \"consisted\" đi với \"of\", \"entitled\" đi với \"to\", \"relied\" đi với \"on\", và các từ này không dùng với \"toward\"."
+    },
+    {
+     "q": "The new hiring manager will oversee the ______ of qualified engineers for the research laboratory.",
+     "opts": [
+      "recruit",
+      "recruiter",
+      "recruitment",
+      "recruited"
+     ],
+     "a": 2,
+     "ex": "Sau mạo từ \"the\" và trước \"of\" cần một danh từ chỉ hoạt động, nên \"recruitment\" (việc tuyển dụng) là đáp án đúng. \"recruiter\" là người tuyển dụng, \"recruit\" là người mới được tuyển hoặc động từ, \"recruited\" là quá khứ phân từ, đều không hợp nghĩa."
+    },
+    {
+     "q": "Young visitors ______ the museum's interactive exhibits, which is why weekend attendance has doubled since March.",
+     "opts": [
+      "address",
+      "justify",
+      "withstand",
+      "adore"
+     ],
+     "a": 3,
+     "ex": "Lượng khách tăng gấp đôi vì các em nhỏ rất thích các khu trưng bày tương tác, nên \"adore\" (rất yêu thích) là đáp án đúng. \"address\" (giải quyết), \"justify\" (biện minh) và \"withstand\" (chịu đựng) không giải thích được việc lượng khách tăng."
+    },
+    {
+     "q": "The original wooden floors of the historic Bellamy Hotel ______ during last year's renovation.",
+     "opts": [
+      "were preserved",
+      "preserved",
+      "have preserved",
+      "are preserving"
+     ],
+     "a": 0,
+     "ex": "Sàn gỗ là đối tượng được giữ lại nên cần thể bị động, và \"last year's renovation\" chỉ quá khứ, nên \"were preserved\" (đã được bảo tồn) là đáp án đúng. \"preserved\", \"have preserved\" và \"are preserving\" đều ở thể chủ động nên cần tân ngữ phía sau."
+    },
+    {
+     "q": "Advance ticket sales for the summer jazz festival were ______ strong, so organizers expect a sellout by Friday.",
+     "opts": [
+      "formerly",
+      "mutually",
+      "remarkably",
+      "hardly"
+     ],
+     "a": 2,
+     "ex": "Ban tổ chức dự đoán bán hết vé nên doanh số phải rất mạnh, vì vậy \"remarkably\" (đáng chú ý, rất) là đáp án đúng. \"formerly\" (trước đây) và \"mutually\" (lẫn nhau) không bổ nghĩa cho \"strong\", còn \"hardly\" (hầu như không) mâu thuẫn với vế sau."
+    },
+    {
+     "q": "Each department must justify any expense that ______ exceeds its approved quarterly budget.",
+     "opts": [
+      "significant",
+      "significance",
+      "significantly",
+      "signify"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống đứng trước động từ \"exceeds\" nên cần một trạng từ bổ nghĩa, vì vậy \"significantly\" (một cách đáng kể) là đáp án đúng. \"significant\" là tính từ, \"significance\" là danh từ, \"signify\" là động từ."
+    },
+    {
+     "q": "______ the rising cost of materials, Benton Construction has raised its prices for the first time in five years.",
+     "opts": [
+      "Except for",
+      "In light of",
+      "Instead of",
+      "On behalf of"
+     ],
+     "a": 1,
+     "ex": "Công ty tăng giá vì chi phí vật liệu tăng, nên \"In light of\" (xét đến, do) là đáp án đúng. \"Except for\" (ngoại trừ), \"Instead of\" (thay vì) và \"On behalf of\" (thay mặt cho) không diễn tả nguyên nhân."
+    },
+    {
+     "q": "According to industry ______, the two regional airlines will announce their merger later this month.",
+     "opts": [
+      "residents",
+      "spectators",
+      "tenants",
+      "insiders"
+     ],
+     "a": 3,
+     "ex": "Thông tin về việc sáp nhập chưa công bố thường đến từ người trong ngành, nên \"insiders\" (người trong cuộc) là đáp án đúng. \"residents\" (cư dân), \"spectators\" (khán giả) và \"tenants\" (người thuê nhà) không đi với \"industry\" để chỉ nguồn tin."
+    },
+    {
+     "q": "The finance team is considering ______ the cost of software subscriptions by switching to an annual plan.",
+     "opts": [
+      "reducing",
+      "to reduce",
+      "reduced",
+      "reduce"
+     ],
+     "a": 0,
+     "ex": "Động từ \"consider\" đi với V-ing (consider doing something), nên \"reducing\" (cắt giảm) là đáp án đúng. \"to reduce\" sai cấu trúc sau \"consider\", \"reduced\" là quá khứ phân từ, \"reduce\" là động từ nguyên mẫu."
+    },
+    {
+     "q": "The apartments on the top floor are fully ______, so tenants do not need to bring their own beds or sofas.",
+     "opts": [
+      "furnished",
+      "staffed",
+      "insured",
+      "vacant"
+     ],
+     "a": 0,
+     "ex": "Người thuê không cần mang giường hay ghế sofa vì căn hộ đã có sẵn nội thất, nên \"furnished\" (có sẵn nội thất) là đáp án đúng. \"staffed\" (có nhân viên), \"insured\" (được bảo hiểm) và \"vacant\" (bỏ trống) không giải thích được vế sau."
+    },
+    {
+     "q": "The consultants will assess not only the factory's energy use ______ its water consumption.",
+     "opts": [
+      "as well",
+      "either",
+      "so that",
+      "but also"
+     ],
+     "a": 3,
+     "ex": "Cấu trúc tương quan \"not only ... but also\" nghĩa là không chỉ ... mà còn, nên \"but also\" là đáp án đúng. \"as well\" cần đứng cuối câu hoặc đi với \"as\", \"either\" đi với \"or\", còn \"so that\" (để mà) không hợp cấu trúc."
+    },
+    {
+     "q": "Mr. Brandt will ______ in for Ms. Alcott while she attends the trade show in Chicago.",
+     "opts": [
+      "take",
+      "make",
+      "fill",
+      "turn"
+     ],
+     "a": 2,
+     "ex": "Cụm động từ \"fill in for someone\" nghĩa là làm thay ai đó trong thời gian họ vắng mặt, nên \"fill\" là đáp án đúng. \"take in\", \"make in\" và \"turn in\" (nộp) không đi với \"for\" để mang nghĩa làm thay."
+    },
+    {
+     "q": "Tickets for the conference are ______ sold online, though a limited number will also be offered at the box office.",
+     "opts": [
+      "mutually",
+      "punctually",
+      "cordially",
+      "primarily"
+     ],
+     "a": 3,
+     "ex": "Vế sau với \"though\" cho thấy vé chủ yếu bán trực tuyến, chỉ một ít bán tại quầy vé, nên \"primarily\" (chủ yếu) là đáp án đúng. \"mutually\" (lẫn nhau), \"punctually\" (đúng giờ) và \"cordially\" (thân ái) không hợp nghĩa với \"sold online\"."
+    }
+   ]
+  }
+ ]
+}

@@ -292,7 +292,7 @@
         <div class="actions">
           <button class="btn" type="button" id="againBtn">🔁 Làm lại (đảo câu)</button>
           ${wrongKeys.length ? `<button class="btn warn" type="button" id="wrongBtn">✗ Làm lại ${wrongKeys.length} câu sai</button>` : ""}
-          <a class="btn ghost" href="bai-tap-online.html?lop=${encodeURIComponent(data.grade || "")}">Bài khác</a>
+          <a class="btn ghost" href="${esc(backHref())}">Bài khác</a>
         </div></div>`;
       $("againBtn").onclick = () => { mode = "full"; build(null); window.scrollTo({ top: 0, behavior: "smooth" }); count(`quiz-${quizId}-lamlai`, `${data.title} · làm lại`); };
       const wb = $("wrongBtn");
@@ -307,18 +307,24 @@
         + (best ? `<span class="fact best">🏆 Điểm cao nhất: ${String(best.score).replace(".", ",")}/10</span>` : "");
     }
 
+    function backHref() {
+      return data && data.back ? data.back : "bai-tap-online.html?lop=" + encodeURIComponent((data && data.grade) || "");
+    }
+
     async function init() {
       if (!quizId) throw new Error("no id");
       const res = await fetch("quiz/" + quizId + ".json", { cache: "no-cache" });
       if (!res.ok) throw new Error("HTTP " + res.status);
       data = await res.json();
       total = data.sections.reduce((s, x) => s + x.qs.length, 0);
-      const level = "Lớp " + data.grade + (data.series ? " " + data.series : "");
+      // TOEIC và bài ngoài lớp: JSON có thể có level, back, backText, upsellQ
+      const level = data.level || ("Lớp " + data.grade + (data.series ? " " + data.series : ""));
       document.title = `${level} – ${data.title} | Làm bài online | Mr. Anh Đinh`;
       $("heroTag").textContent = level + " · Miễn phí";
       $("heroTitle").textContent = data.title;
-      $("backLink").href = "bai-tap-online.html?lop=" + encodeURIComponent(data.grade || "");
-      $("upsellBtn").href = "./?q=" + encodeURIComponent("Lớp " + data.grade + (data.series ? " - " + data.series : ""));
+      $("backLink").href = backHref();
+      if (data.backText) $("backLink").textContent = data.backText;
+      $("upsellBtn").href = "./?q=" + encodeURIComponent(data.upsellQ || ("Lớp " + data.grade + (data.series ? " - " + data.series : "")));
       renderFacts();
       build(null);
     }

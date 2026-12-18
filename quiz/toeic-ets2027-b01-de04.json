@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b01-de04",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 01 – Đề 04",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Mr. Boyle requested a written ______ before approving the repairs to the warehouse roof.",
+     "opts": [
+      "estimated",
+      "estimating",
+      "estimates",
+      "estimate"
+     ],
+     "a": 3,
+     "ex": "Sau mạo từ \"a\" và tính từ \"written\" cần một danh từ số ít, nên \"estimate\" (bản dự toán) là đáp án đúng. \"estimates\" là số nhiều nên không đi với \"a\", còn \"estimated\" và \"estimating\" là dạng phân từ của động từ."
+    },
+    {
+     "q": "All furniture orders placed ______ noon are shipped on the same business day.",
+     "opts": [
+      "among",
+      "before",
+      "beside",
+      "onto"
+     ],
+     "a": 1,
+     "ex": "Đơn hàng đặt trước mười hai giờ trưa được gửi đi ngay trong ngày, nên giới từ chỉ thời gian \"before\" (trước) là đáp án đúng. \"among\" cần danh từ số nhiều, còn \"beside\" (bên cạnh) và \"onto\" (lên trên) chỉ vị trí, không đi với \"noon\"."
+    },
+    {
+     "q": "Customers who assemble the bookcase ______ can save forty dollars on the delivery fee.",
+     "opts": [
+      "they",
+      "them",
+      "themselves",
+      "their"
+     ],
+     "a": 2,
+     "ex": "Câu nhấn mạnh rằng chính khách hàng tự lắp ráp kệ sách, nên đại từ phản thân \"themselves\" (tự họ) là đáp án đúng. \"they\" là đại từ chủ ngữ, \"them\" là đại từ tân ngữ, còn \"their\" là tính từ sở hữu cần danh từ theo sau."
+    },
+    {
+     "q": "The new warehouse will be used ______ for storing furniture awaiting shipment to retail stores.",
+     "opts": [
+      "principal",
+      "principals",
+      "principle",
+      "principally"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống bổ nghĩa cho cụm động từ bị động \"will be used\" nên cần một trạng từ, vì vậy \"principally\" (chủ yếu) là đáp án đúng. \"principal\" là tính từ/danh từ, \"principals\" là danh từ số nhiều, \"principle\" là danh từ (nguyên tắc)."
+    },
+    {
+     "q": "Shoppers can ______ their orders online at any time before the items leave our warehouse.",
+     "opts": [
+      "expire",
+      "consume",
+      "resign",
+      "modify"
+     ],
+     "a": 3,
+     "ex": "Khách hàng có thể chỉnh sửa đơn hàng trước khi hàng rời kho, nên \"modify\" (chỉnh sửa) là đáp án đúng. \"expire\" (hết hạn) và \"resign\" (từ chức) là nội động từ, còn \"consume\" (tiêu thụ) không hợp nghĩa với \"their orders\"."
+    },
+    {
+     "q": "Analysts predict that by next spring the company's online revenue ______ the income from its retail stores.",
+     "opts": [
+      "surpass",
+      "surpassed",
+      "have surpassed",
+      "will have surpassed"
+     ],
+     "a": 3,
+     "ex": "Cụm \"by next spring\" chỉ một mốc tương lai mà hành động sẽ hoàn tất trước đó, nên thì tương lai hoàn thành \"will have surpassed\" (sẽ vượt qua) là đáp án đúng. \"surpass\" và \"have surpassed\" không hợp chủ ngữ số ít \"revenue\", còn \"surpassed\" là quá khứ, trái với ý dự đoán."
+    },
+    {
+     "q": "Guests staying in our executive suites receive ______ breakfast and free access to the fitness center.",
+     "opts": [
+      "complimentary",
+      "mandatory",
+      "defective",
+      "anonymous"
+     ],
+     "a": 0,
+     "ex": "Bữa sáng được tặng kèm cùng quyền dùng phòng tập miễn phí, nên \"complimentary\" (miễn phí, tặng kèm) là đáp án đúng. \"mandatory\" (bắt buộc), \"defective\" (bị lỗi) và \"anonymous\" (ẩn danh) không hợp nghĩa với \"breakfast\" trong ngữ cảnh ưu đãi khách."
+    },
+    {
+     "q": "Reviewers praised the soft ______ of the fabric used in Ashby Furniture's new sofa cushions.",
+     "opts": [
+      "texture",
+      "textured",
+      "textural",
+      "texturize"
+     ],
+     "a": 0,
+     "ex": "Sau mạo từ \"the\" và tính từ \"soft\", trước \"of\" cần một danh từ, nên \"texture\" (kết cấu, độ mịn) là đáp án đúng. \"textured\" và \"textural\" là tính từ, còn \"texturize\" là động từ."
+    },
+    {
+     "q": "The contract will not take effect ______ both parties have signed and returned it.",
+     "opts": [
+      "while",
+      "since",
+      "until",
+      "whereas"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"not ... until\" nghĩa là mãi đến khi ... mới, đúng với ý hợp đồng chỉ có hiệu lực sau khi hai bên ký, nên \"until\" là đáp án đúng. \"while\" (trong khi), \"since\" (kể từ khi, bởi vì) và \"whereas\" (trong khi đó) không hợp nghĩa."
+    },
+    {
+     "q": "______ employees in the stockroom will help take inventory on Saturday morning.",
+     "opts": [
+      "Every",
+      "Each",
+      "Much",
+      "All"
+     ],
+     "a": 3,
+     "ex": "Danh từ \"employees\" ở dạng số nhiều nên cần từ hạn định đi với danh từ số nhiều, vì vậy \"All\" (tất cả) là đáp án đúng. \"Every\" và \"Each\" đi với danh từ số ít, còn \"Much\" đi với danh từ không đếm được."
+    },
+    {
+     "q": "Employees are expected to dress ______ when meeting with clients at the downtown office.",
+     "opts": [
+      "appropriate",
+      "appropriateness",
+      "appropriately",
+      "appropriated"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"dress\" nên cần một trạng từ, vì vậy \"appropriately\" (một cách phù hợp) là đáp án đúng. \"appropriate\" là tính từ, \"appropriateness\" là danh từ, \"appropriated\" là quá khứ phân từ."
+    },
+    {
+     "q": "Under the terms of the new contract, ______ are responsible for minor repairs inside their apartments.",
+     "opts": [
+      "tenants",
+      "spectators",
+      "commuters",
+      "donors"
+     ],
+     "a": 0,
+     "ex": "Người chịu trách nhiệm sửa chữa nhỏ trong căn hộ theo hợp đồng thuê là người thuê nhà, nên \"tenants\" (người thuê) là đáp án đúng. \"spectators\" (khán giả), \"commuters\" (người đi làm xa) và \"donors\" (nhà tài trợ) không liên quan đến căn hộ."
+    },
+    {
+     "q": "The transition to the new accounting software will take place ______ the first two weeks of March.",
+     "opts": [
+      "onto",
+      "beside",
+      "over",
+      "toward"
+     ],
+     "a": 2,
+     "ex": "Việc chuyển đổi diễn ra trong suốt một khoảng thời gian, nên giới từ \"over\" (trong suốt) là đáp án đúng. \"onto\" (lên trên) và \"beside\" (bên cạnh) chỉ vị trí, còn \"toward\" (về phía) chỉ hướng, không đi với khoảng thời gian."
+    },
+    {
+     "q": "The newly ______ contract gives our delivery drivers higher wages and more flexible schedules.",
+     "opts": [
+      "negotiating",
+      "negotiates",
+      "negotiation",
+      "negotiated"
+     ],
+     "a": 3,
+     "ex": "Giữa trạng từ \"newly\" và danh từ \"contract\" cần quá khứ phân từ mang nghĩa bị động (hợp đồng được thương lượng), nên \"negotiated\" (đã được thương lượng) là đáp án đúng. \"negotiating\" mang nghĩa chủ động, \"negotiates\" là động từ chia thì, \"negotiation\" là danh từ."
+    },
+    {
+     "q": "Ms. Blake's draft of the report was so ______ that the director approved it without any changes.",
+     "opts": [
+      "impress",
+      "impression",
+      "impressive",
+      "impressively"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"so + tính từ + that\" cần một tính từ sau \"was so\", nên \"impressive\" (ấn tượng) là đáp án đúng. \"impress\" là động từ, \"impression\" là danh từ, \"impressively\" là trạng từ."
+    },
+    {
+     "q": "Forklifts in the assembly plant are inspected ______ so that any worn parts can be replaced before they fail.",
+     "opts": [
+      "previously",
+      "periodically",
+      "hesitantly",
+      "mutually"
+     ],
+     "a": 1,
+     "ex": "Xe nâng được kiểm tra định kỳ để kịp thay linh kiện mòn, nên \"periodically\" (định kỳ) là đáp án đúng. \"previously\" (trước đây) không hợp với thì hiện tại đơn, còn \"hesitantly\" (do dự) và \"mutually\" (lẫn nhau) không bổ nghĩa hợp lý cho \"inspected\"."
+    },
+    {
+     "q": "The office beside the copy room belongs to Ms. Aldridge, and the one across the hall is ______.",
+     "opts": [
+      "she",
+      "hers",
+      "her",
+      "herself"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống đứng sau \"is\" ở cuối câu và thay cho \"her office\", nên đại từ sở hữu \"hers\" (của bà ấy) là đáp án đúng. \"she\" là đại từ chủ ngữ, \"her\" cần danh từ theo sau khi mang nghĩa sở hữu, còn \"herself\" là đại từ phản thân."
+    },
+    {
+     "q": "The new training program is designed to ______ with the company's overall goals for customer satisfaction.",
+     "opts": [
+      "consist",
+      "interfere",
+      "align",
+      "dispose"
+     ],
+     "a": 2,
+     "ex": "Cụm \"align with\" nghĩa là phù hợp, khớp với, đúng với mục đích thiết kế chương trình theo mục tiêu chung, nên \"align\" là đáp án đúng. \"consist\" đi với \"of\", \"dispose\" đi với \"of\", còn \"interfere with\" (cản trở) ngược với ý câu."
+    },
+    {
+     "q": "More than 20,000 ______ watched the final match of the regional tennis tournament.",
+     "opts": [
+      "spectators",
+      "spectate",
+      "spectacular",
+      "spectacle"
+     ],
+     "a": 0,
+     "ex": "Sau số đếm \"20,000\" và làm chủ ngữ của \"watched\" cần một danh từ số nhiều chỉ người, nên \"spectators\" (khán giả) là đáp án đúng. \"spectate\" là động từ, \"spectacular\" là tính từ, \"spectacle\" là danh từ số ít chỉ cảnh tượng, không thể \"watched\"."
+    },
+    {
+     "q": "Ashton Appliances hopes that higher sales of its premium models will ______ the rising cost of raw materials.",
+     "opts": [
+      "enroll",
+      "offset",
+      "persuade",
+      "inherit"
+     ],
+     "a": 1,
+     "ex": "Doanh số cao hơn sẽ bù lại chi phí nguyên liệu tăng, nên \"offset\" (bù đắp) là đáp án đúng. \"enroll\" (đăng ký học), \"persuade\" (thuyết phục) và \"inherit\" (thừa kế) không hợp nghĩa với chủ ngữ \"higher sales\" và tân ngữ \"the rising cost\"."
+    },
+    {
+     "q": "Each of the machines on the main assembly line ______ a full safety inspection every January.",
+     "opts": [
+      "undergoes",
+      "undergo",
+      "undergoing",
+      "have undergone"
+     ],
+     "a": 0,
+     "ex": "Chủ ngữ \"Each of the machines\" là số ít và \"every January\" chỉ thói quen, nên động từ chia hiện tại đơn số ít, vì vậy \"undergoes\" (trải qua) là đáp án đúng. \"undergo\" và \"have undergone\" dùng cho chủ ngữ số nhiều, còn \"undergoing\" không làm động từ chính."
+    },
+    {
+     "q": "Shipping costs have risen ______ since the carrier introduced a fuel surcharge in March.",
+     "opts": [
+      "drastically",
+      "punctually",
+      "cordially",
+      "mutually"
+     ],
+     "a": 0,
+     "ex": "Phụ phí nhiên liệu khiến chi phí vận chuyển tăng mạnh, nên \"drastically\" (mạnh mẽ, đột ngột) là đáp án đúng khi bổ nghĩa cho \"risen\". \"punctually\" (đúng giờ), \"cordially\" (thân ái) và \"mutually\" (lẫn nhau) không mô tả mức độ tăng."
+    },
+    {
+     "q": "The hotel's lobby is ______ designed, with comfortable seating areas and charging stations for business travelers.",
+     "opts": [
+      "thoughtful",
+      "thoughtfully",
+      "thought",
+      "thoughtfulness"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống bổ nghĩa cho quá khứ phân từ \"designed\" nên cần một trạng từ, vì vậy \"thoughtfully\" (một cách chu đáo) là đáp án đúng. \"thoughtful\" là tính từ, còn \"thought\" và \"thoughtfulness\" là danh từ."
+    },
+    {
+     "q": "______ the brief delay in shipping, all furniture orders should arrive in time for the store's grand opening.",
+     "opts": [
+      "Due to",
+      "Despite",
+      "Instead of",
+      "Along with"
+     ],
+     "a": 1,
+     "ex": "Hai vế đối lập nhau (có chậm trễ nhưng vẫn kịp khai trương), nên giới từ chỉ sự tương phản \"Despite\" (mặc dù) là đáp án đúng. \"Due to\" (do) tạo nghĩa vô lý, còn \"Instead of\" (thay vì) và \"Along with\" (cùng với) không hợp nghĩa."
+    },
+    {
+     "q": "Bancroft Industries will hold its annual meeting on May 3, when ______ will vote on the proposed merger.",
+     "opts": [
+      "shareholders",
+      "newcomers",
+      "retailers",
+      "pedestrians"
+     ],
+     "a": 0,
+     "ex": "Người bỏ phiếu về việc sáp nhập tại cuộc họp thường niên của công ty là cổ đông, nên \"shareholders\" (cổ đông) là đáp án đúng. \"newcomers\" (người mới), \"retailers\" (nhà bán lẻ) và \"pedestrians\" (người đi bộ) không có quyền biểu quyết này."
+    },
+    {
+     "q": "Mr. Barrett recommended ______ the errors in the contract draft before sending it to the client.",
+     "opts": [
+      "to correct",
+      "correcting",
+      "correct",
+      "corrected"
+     ],
+     "a": 1,
+     "ex": "Động từ \"recommend\" theo sau trực tiếp bởi V-ing khi không có tân ngữ chỉ người, nên \"correcting\" (sửa) là đáp án đúng. \"to correct\" sai cấu trúc sau \"recommend\", \"correct\" là nguyên mẫu, \"corrected\" là quá khứ phân từ."
+    },
+    {
+     "q": "The consultant's report offers ______ recommendations that managers can put into practice immediately.",
+     "opts": [
+      "rechargeable",
+      "spacious",
+      "vacant",
+      "actionable"
+     ],
+     "a": 3,
+     "ex": "Mệnh đề \"that managers can put into practice immediately\" mô tả các đề xuất có thể áp dụng ngay, nên \"actionable\" (có thể áp dụng ngay) là đáp án đúng. \"rechargeable\" (sạc lại được), \"spacious\" (rộng rãi) và \"vacant\" (bỏ trống) không dùng cho \"recommendations\"."
+    },
+    {
+     "q": "______ the transition to the new inventory system is complete, staff should continue to record orders manually.",
+     "opts": [
+      "Once",
+      "Until",
+      "Whereas",
+      "So that"
+     ],
+     "a": 1,
+     "ex": "Nhân viên tiếp tục ghi đơn thủ công cho đến khi việc chuyển đổi hoàn tất, nên \"Until\" (cho đến khi) là đáp án đúng. \"Once\" (một khi) tạo nghĩa vô lý vì hệ thống mới đã xong thì không cần ghi tay, còn \"Whereas\" (trong khi đó) và \"So that\" (để mà) không hợp nghĩa."
+    },
+    {
+     "q": "Colleagues held a ______ luncheon for Mr. Ainsley, who is retiring after thirty years with the company.",
+     "opts": [
+      "welcome",
+      "launch",
+      "farewell",
+      "kickoff"
+     ],
+     "a": 2,
+     "ex": "Ông Ainsley sắp nghỉ hưu nên đồng nghiệp tổ chức bữa tiệc chia tay, và cụm \"farewell luncheon\" là kết hợp quen thuộc, nên \"farewell\" (chia tay) là đáp án đúng. \"welcome\" (chào đón), \"launch\" (ra mắt) và \"kickoff\" (khởi động) không hợp với việc nghỉ hưu."
+    },
+    {
+     "q": "The overall response to the new product line has been ______ positive, with only a few minor complaints.",
+     "opts": [
+      "scarcely",
+      "punctually",
+      "overwhelmingly",
+      "formerly"
+     ],
+     "a": 2,
+     "ex": "Vế sau cho biết chỉ có vài phàn nàn nhỏ, nên phản hồi tích cực áp đảo, vì vậy \"overwhelmingly\" (áp đảo) là đáp án đúng. \"scarcely\" (hầu như không) mâu thuẫn với vế sau, còn \"punctually\" (đúng giờ) và \"formerly\" (trước đây) không bổ nghĩa cho \"positive\"."
+    }
+   ]
+  }
+ ]
+}

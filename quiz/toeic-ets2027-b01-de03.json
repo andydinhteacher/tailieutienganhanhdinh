@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b01-de03",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 01 – Đề 03",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Light ______ will be served to all attendees in the lobby during the intermission.",
+     "opts": [
+      "refresh",
+      "refreshments",
+      "refreshing",
+      "refreshed"
+     ],
+     "a": 1,
+     "ex": "Sau tính từ \"Light\" và làm chủ ngữ của \"will be served\" cần một danh từ, nên \"refreshments\" (đồ ăn nhẹ, nước uống) là đáp án đúng. \"refresh\" là động từ, \"refreshing\" là tính từ (sảng khoái), \"refreshed\" là quá khứ phân từ."
+    },
+    {
+     "q": "Please use the stairway ______ the main entrance while the elevators are being repaired.",
+     "opts": [
+      "onto",
+      "among",
+      "near",
+      "until"
+     ],
+     "a": 2,
+     "ex": "Câu chỉ vị trí của cầu thang so với lối vào chính, nên giới từ nơi chốn \"near\" (gần) là đáp án đúng. \"onto\" chỉ sự di chuyển lên bề mặt, \"among\" cần danh từ số nhiều, còn \"until\" chỉ thời gian."
+    },
+    {
+     "q": "Mr. Bradley and ______ assistant will keep track of all equipment loaned to the field teams.",
+     "opts": [
+      "he",
+      "him",
+      "himself",
+      "his"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ \"assistant\" cần một tính từ sở hữu, nên \"his\" (của ông ấy) là đáp án đúng. \"he\" là đại từ chủ ngữ, \"him\" là đại từ tân ngữ, còn \"himself\" là đại từ phản thân, đều không đứng trước danh từ."
+    },
+    {
+     "q": "Visitor parking behind the building will be ______ closed while painters refinish the exterior.",
+     "opts": [
+      "temporary",
+      "temporariness",
+      "temporarily",
+      "temporaries"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho \"closed\" trong cấu trúc bị động \"will be closed\", nên cần một trạng từ, vì vậy \"temporarily\" (tạm thời) là đáp án đúng. \"temporary\" là tính từ, còn \"temporariness\" và \"temporaries\" là danh từ."
+    },
+    {
+     "q": "In her opening remarks, Ms. Barnes will briefly ______ the main goals of the merger.",
+     "opts": [
+      "outline",
+      "retire",
+      "persuade",
+      "recycle"
+     ],
+     "a": 0,
+     "ex": "Trong phần phát biểu mở đầu, bà Barnes sẽ trình bày ngắn gọn các mục tiêu chính, nên \"outline\" (phác thảo, nêu ý chính) là đáp án đúng. \"retire\" (nghỉ hưu), \"persuade\" (thuyết phục người nào đó) và \"recycle\" (tái chế) không đi với \"the main goals\"."
+    },
+    {
+     "q": "Next month, Blackwood Motors ______ its first electric delivery van at the national auto show.",
+     "opts": [
+      "unveiled",
+      "will unveil",
+      "has unveiled",
+      "unveiling"
+     ],
+     "a": 1,
+     "ex": "Trạng từ \"Next month\" chỉ tương lai nên động từ chia ở thì tương lai đơn, vì vậy \"will unveil\" (sẽ ra mắt) là đáp án đúng. \"unveiled\" là quá khứ, \"has unveiled\" là hiện tại hoàn thành, còn \"unveiling\" không thể làm động từ chính."
+    },
+    {
+     "q": "Families traveling together can request ______ rooms that are connected by an inner door.",
+     "opts": [
+      "punctual",
+      "anonymous",
+      "thoughtful",
+      "adjoining"
+     ],
+     "a": 3,
+     "ex": "Các phòng được nối với nhau bằng một cửa bên trong là phòng liền kề, nên \"adjoining\" (liền kề) là đáp án đúng. \"punctual\" (đúng giờ), \"anonymous\" (ẩn danh) và \"thoughtful\" (chu đáo) không dùng để mô tả phòng ở."
+    },
+    {
+     "q": "Opening three new branches in a single year was a remarkable ______ for the small bakery chain.",
+     "opts": [
+      "accomplish",
+      "accomplished",
+      "accomplishment",
+      "accomplishing"
+     ],
+     "a": 2,
+     "ex": "Sau mạo từ \"a\" và tính từ \"remarkable\" cần một danh từ, nên \"accomplishment\" (thành tựu) là đáp án đúng. \"accomplish\" là động từ, \"accomplished\" là tính từ/quá khứ phân từ, \"accomplishing\" là V-ing."
+    },
+    {
+     "q": "Customers can check the status of their orders online ______ they receive a tracking number by e-mail.",
+     "opts": [
+      "as soon as",
+      "even though",
+      "whereas",
+      "unless"
+     ],
+     "a": 0,
+     "ex": "Khách có thể kiểm tra đơn hàng ngay sau khi nhận được mã theo dõi, nên \"as soon as\" (ngay khi) là đáp án đúng. \"even though\" (mặc dù), \"whereas\" (trong khi) và \"unless\" (trừ khi) không diễn tả đúng quan hệ thời gian giữa hai vế."
+    },
+    {
+     "q": "______ attendee will receive a printed program and a name badge at the registration desk.",
+     "opts": [
+      "Each",
+      "All",
+      "Many",
+      "Few"
+     ],
+     "a": 0,
+     "ex": "Danh từ \"attendee\" ở dạng số ít đếm được và động từ đi sau ở số ít, nên \"Each\" (mỗi) là đáp án đúng. \"All\", \"Many\" và \"Few\" đều phải đi với danh từ số nhiều như \"attendees\"."
+    },
+    {
+     "q": "Several shop owners on Maple Avenue contributed ______ to this spring's fund-raising drive for the community center.",
+     "opts": [
+      "generous",
+      "generosity",
+      "generously",
+      "generousness"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"contributed\" nên cần một trạng từ, vì vậy \"generously\" (một cách hào phóng) là đáp án đúng. \"generous\" là tính từ, còn \"generosity\" và \"generousness\" là danh từ."
+    },
+    {
+     "q": "Many young families are moving from the city center to quieter ______ where housing is more affordable.",
+     "opts": [
+      "suburbs",
+      "outlets",
+      "venues",
+      "fares"
+     ],
+     "a": 0,
+     "ex": "Các gia đình chuyển từ trung tâm thành phố đến khu vực yên tĩnh hơn, nhà ở rẻ hơn, nên \"suburbs\" (vùng ngoại ô) là đáp án đúng. \"outlets\" (cửa hàng), \"venues\" (địa điểm tổ chức) và \"fares\" (giá vé) không phải là nơi để sinh sống."
+    },
+    {
+     "q": "Registration forms must be submitted at least two weeks ______ advance of the workshop.",
+     "opts": [
+      "at",
+      "in",
+      "by",
+      "on"
+     ],
+     "a": 1,
+     "ex": "Cụm cố định \"in advance of\" nghĩa là trước (một sự kiện), nên \"in\" là đáp án đúng. \"at\", \"by\" và \"on\" không kết hợp với \"advance\" để tạo nghĩa này."
+    },
+    {
+     "q": "The renovation project, ______ by Ms. Bailey, is expected to finish two weeks ahead of schedule.",
+     "opts": [
+      "overseeing",
+      "oversees",
+      "oversight",
+      "overseen"
+     ],
+     "a": 3,
+     "ex": "Dự án được bà Bailey giám sát nên cần quá khứ phân từ mang nghĩa bị động trong mệnh đề rút gọn, vì vậy \"overseen\" (được giám sát) là đáp án đúng. \"overseeing\" mang nghĩa chủ động, \"oversees\" là động từ chia thì, \"oversight\" là danh từ."
+    },
+    {
+     "q": "New employees receive a ______ guide that explains company policies, benefits, and safety procedures.",
+     "opts": [
+      "comprehend",
+      "comprehension",
+      "comprehensively",
+      "comprehensive"
+     ],
+     "a": 3,
+     "ex": "Giữa mạo từ \"a\" và danh từ \"guide\" cần một tính từ, nên \"comprehensive\" (toàn diện, đầy đủ) là đáp án đúng. \"comprehend\" là động từ, \"comprehension\" là danh từ (sự hiểu), \"comprehensively\" là trạng từ."
+    },
+    {
+     "q": "The new office layout has been ______ praised by staff for its open design and natural light.",
+     "opts": [
+      "punctually",
+      "universally",
+      "densely",
+      "remotely"
+     ],
+     "a": 1,
+     "ex": "Bố cục văn phòng mới được hầu hết nhân viên khen ngợi, nên \"universally\" (một cách rộng rãi, ai cũng) là đáp án đúng. \"punctually\" (đúng giờ), \"densely\" (dày đặc) và \"remotely\" (từ xa) không bổ nghĩa hợp lý cho \"praised\"."
+    },
+    {
+     "q": "Ms. Bell, ______ coordinates logistics for the trade fair, has asked exhibitors to arrive early.",
+     "opts": [
+      "whom",
+      "who",
+      "whose",
+      "which"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống là đại từ quan hệ làm chủ ngữ cho động từ \"coordinates\" và thay cho người (Ms. Bell), nên \"who\" là đáp án đúng. \"whom\" làm tân ngữ, \"whose\" cần danh từ theo sau, còn \"which\" dùng cho vật."
+    },
+    {
+     "q": "After reviewing forty applications, the hiring committee has ______ down the list to five suitable candidates.",
+     "opts": [
+      "turned",
+      "narrowed",
+      "settled",
+      "calmed"
+     ],
+     "a": 1,
+     "ex": "Cụm động từ \"narrow down\" nghĩa là thu hẹp phạm vi lựa chọn, đúng với việc rút từ bốn mươi hồ sơ xuống năm ứng viên, nên \"narrowed\" là đáp án đúng. \"turned down\" (từ chối), \"settled down\" (ổn định) và \"calmed down\" (bình tĩnh lại) không hợp nghĩa."
+    },
+    {
+     "q": "The city has introduced new rules to reduce ______ from trucks that make deliveries downtown.",
+     "opts": [
+      "pollute",
+      "polluted",
+      "polluting",
+      "pollution"
+     ],
+     "a": 3,
+     "ex": "Sau động từ \"reduce\" cần một danh từ làm tân ngữ, nên \"pollution\" (sự ô nhiễm) là đáp án đúng. \"pollute\" là động từ, \"polluted\" là tính từ/quá khứ phân từ, \"polluting\" là V-ing hoặc tính từ."
+    },
+    {
+     "q": "Albion Repair Services will ______ a technician to your home within 24 hours of receiving your request.",
+     "opts": [
+      "dispatch",
+      "conclude",
+      "retrieve",
+      "deposit"
+     ],
+     "a": 0,
+     "ex": "Công ty sẽ cử kỹ thuật viên đến nhà khách hàng, nên \"dispatch\" (cử đi, điều động) là đáp án đúng. \"conclude\" (kết thúc), \"retrieve\" (lấy lại) và \"deposit\" (gửi, đặt cọc) không đi hợp lý với \"a technician to your home\"."
+    },
+    {
+     "q": "The layout of the exhibition hall ______ last night to make room for two additional booths.",
+     "opts": [
+      "altered",
+      "has altered",
+      "is altering",
+      "was altered"
+     ],
+     "a": 3,
+     "ex": "Bố cục hội trường là đối tượng bị thay đổi nên cần thể bị động, và \"last night\" chỉ quá khứ, vì vậy \"was altered\" (đã được thay đổi) là đáp án đúng. \"altered\", \"has altered\" và \"is altering\" là chủ động, cần tân ngữ phía sau."
+    },
+    {
+     "q": "Ms. Ames ______ checks the status of every shipment to make sure that orders arrive on time.",
+     "opts": [
+      "routinely",
+      "formerly",
+      "partly",
+      "newly"
+     ],
+     "a": 0,
+     "ex": "Việc kiểm tra mọi lô hàng là công việc thường xuyên ở thì hiện tại đơn, nên \"routinely\" (thường lệ) là đáp án đúng. \"formerly\" (trước đây) mâu thuẫn với thì hiện tại, còn \"partly\" (một phần) và \"newly\" (mới) không bổ nghĩa hợp lý cho \"checks\"."
+    },
+    {
+     "q": "The new air filters have ______ improved indoor air quality, reducing pollution levels in the plant by half.",
+     "opts": [
+      "dramatically",
+      "dramatic",
+      "drama",
+      "dramatize"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống nằm giữa trợ động từ \"have\" và động từ \"improved\" nên cần một trạng từ, vì vậy \"dramatically\" (đáng kể, mạnh mẽ) là đáp án đúng. \"dramatic\" là tính từ, \"drama\" là danh từ, \"dramatize\" là động từ."
+    },
+    {
+     "q": "Exhibitors may not begin setting up their displays ______ the official opening time of 8:00 A.M.",
+     "opts": [
+      "prior to",
+      "in front of",
+      "according to",
+      "along with"
+     ],
+     "a": 0,
+     "ex": "Câu quy định thời điểm được phép dựng gian hàng, nên giới từ chỉ thời gian \"prior to\" (trước) là đáp án đúng. \"in front of\" chỉ vị trí, \"according to\" (theo như) và \"along with\" (cùng với) không hợp nghĩa với \"the official opening time\"."
+    },
+    {
+     "q": "Customer retention and average order size are the two main ______ we use to evaluate store performance.",
+     "opts": [
+      "minutes",
+      "venues",
+      "metrics",
+      "royalties"
+     ],
+     "a": 2,
+     "ex": "Tỷ lệ giữ chân khách và giá trị đơn hàng trung bình là các chỉ số để đánh giá hiệu quả cửa hàng, nên \"metrics\" (chỉ số, thước đo) là đáp án đúng. \"minutes\" (biên bản), \"venues\" (địa điểm) và \"royalties\" (tiền bản quyền) không dùng để đo lường hiệu quả."
+    },
+    {
+     "q": "The facilities manager reminded staff ______ any equipment in the hallways or on the stairway.",
+     "opts": [
+      "to not leaving",
+      "not to leave",
+      "not leaving",
+      "no leave"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"remind someone (not) to do something\" nghĩa là nhắc ai (không) làm gì, nên \"not to leave\" (không để lại) là đáp án đúng. \"to not leaving\" sai hình thức động từ, \"not leaving\" sai cấu trúc sau \"remind someone\", còn \"no leave\" không đúng ngữ pháp."
+    },
+    {
+     "q": "Ms. Burke has received ______ awards for her work in sustainable architecture over the years.",
+     "opts": [
+      "extensive",
+      "spacious",
+      "punctual",
+      "numerous"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ số nhiều \"awards\" cần tính từ chỉ số lượng nhiều, nên \"numerous\" (nhiều) là đáp án đúng. \"extensive\" (rộng lớn, bao quát) không dùng để đếm giải thưởng, còn \"spacious\" (rộng rãi) và \"punctual\" (đúng giờ) không hợp nghĩa."
+    },
+    {
+     "q": "______ attendees register online or in person, they will receive the same conference materials.",
+     "opts": [
+      "Either",
+      "Unless",
+      "Whether",
+      "Despite"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"Whether ... or ...\" nghĩa là dù ... hay ..., đúng với ý đăng ký cách nào cũng nhận tài liệu như nhau, nên \"Whether\" (dù) là đáp án đúng. \"Either ... or\" không mở đầu mệnh đề phụ, \"Unless\" (trừ khi) sai nghĩa, còn \"Despite\" là giới từ, không đi với mệnh đề."
+    },
+    {
+     "q": "Smoking is prohibited anywhere on the ______, including the parking garage and the outdoor seating areas.",
+     "opts": [
+      "contents",
+      "premises",
+      "margins",
+      "ingredients"
+     ],
+     "a": 1,
+     "ex": "Cụm cố định \"on the premises\" nghĩa là trong khuôn viên (của một tòa nhà, cơ sở), nên \"premises\" (khuôn viên, cơ sở) là đáp án đúng. \"contents\" (nội dung), \"margins\" (lề, biên) và \"ingredients\" (nguyên liệu) không hợp với ý bãi đỗ xe và khu ngồi ngoài trời."
+    },
+    {
+     "q": "Although the new supplier charges ______ more than our previous vendor, its shipments arrive much faster.",
+     "opts": [
+      "closely",
+      "readily",
+      "slightly",
+      "formerly"
+     ],
+     "a": 2,
+     "ex": "Trước \"more ... than\" cần một trạng từ chỉ mức độ, và mệnh đề \"Although\" cho thấy giá chỉ cao hơn một chút, nên \"slightly\" (một chút) là đáp án đúng. \"closely\" (sát sao), \"readily\" (sẵn sàng) và \"formerly\" (trước đây) không bổ nghĩa cho so sánh hơn."
+    }
+   ]
+  }
+ ]
+}
