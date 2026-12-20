@@ -162,7 +162,7 @@
           <p class="promo-sub text-xs sm:text-sm text-amber-800">Tự động áp dụng khi tạo mã VietQR, không cần nhập mã. Áp dụng cho tài liệu trả phí.</p>
         </div>
       </div>
-      <div class="flex gap-2 shrink-0">
+      <div class="flex flex-wrap gap-2 shrink-0">
         <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900">
           <span class="text-[11px] font-medium leading-tight">Mua 2 bộ</span>
           <span class="text-base font-extrabold leading-tight text-rose-600">-5%</span>
@@ -170,6 +170,10 @@
         <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900">
           <span class="text-[11px] font-medium leading-tight">Từ 3 bộ</span>
           <span class="text-base font-extrabold leading-tight text-rose-600">-10%</span>
+        </span>
+        <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900" title="Mua đủ 4 bộ Bài tập bổ trợ 4 kỹ năng HKII lớp 6, 7, 8, 9">
+          <span class="text-[11px] font-medium leading-tight">Combo bổ trợ HK2 lớp 6–9</span>
+          <span class="text-base font-extrabold leading-tight text-rose-600">-15%</span>
         </span>
       </div>
     </div>
@@ -778,21 +782,59 @@
       return rate;
     }
 
+    // Combo theo bộ: đủ TẤT CẢ mã CK trong `codes` thì các bộ đó được giảm `rate`
+    // (thay cho ưu đãi mua nhiều bộ trên phần combo). Các bộ còn lại vẫn tính theo mốc ở trên.
+    const COMBOS = [
+      { name: "Combo bổ trợ HK2 lớp 6–9", rate: 0.15,
+        codes: ["L6 BoTro HK2", "L7 BoTro HK2", "L8 BoTro HK2", "L9 BoTro HK2"],
+        labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] }
+    ];
+    const comboKey = item => String(item.code || "").trim().toUpperCase();
+    const roundUpK = v => Math.ceil(v / 1000) * 1000; // làm tròn tiền giảm LÊN hàng nghìn (có lợi cho GV)
+    const pct = r => Math.round(r * 100);
+
     function calcPricing(selected) {
       const paidItems = selected.filter(m => m.price > 0);
       const paidCount = paidItems.length;
       const subtotal = paidItems.reduce((sum, m) => sum + m.price, 0);
+
+      let rest = paidItems.slice();
+      const parts = [];   // các dòng ưu đãi
+      let comboNudge = "";
+      COMBOS.forEach(c => {
+        const want = c.codes.map(x => x.toUpperCase());
+        const found = want.map(code => rest.find(m => comboKey(m) === code));
+        const have = found.filter(Boolean).length;
+        if (have === want.length) {
+          const sub = found.reduce((s, m) => s + m.price, 0);
+          parts.push({ label: `${c.name} (-${pct(c.rate)}%)`, amount: roundUpK(sub * c.rate), rate: c.rate });
+          rest = rest.filter(m => !found.includes(m));
+        } else if (have >= 2 && !comboNudge) {
+          const missing = c.labels.filter((_, i) => !found[i]);
+          comboNudge = `Thêm bộ bổ trợ HK2 ${missing.join(", ")} để được combo -${pct(c.rate)}%`;
+        }
+      });
+
+      // Ưu đãi mua nhiều bộ cho phần còn lại (mốc tính theo tổng số bộ trả phí trong giỏ)
+      const restSub = rest.reduce((s, m) => s + m.price, 0);
       const rate = getDiscountRate(paidCount);
-      // Làm tròn tiền giảm LÊN hàng nghìn (có lợi cho GV, số tiền CK gọn)
-      const discount = rate > 0 ? Math.ceil((subtotal * rate) / 1000) * 1000 : 0;
-      const total = subtotal - discount;
-      const nextTier = BULK_DISCOUNT_TIERS.find(t => t.minItems > paidCount) || null;
-      let nudge = "";
-      if (nextTier) {
-        const need = nextTier.minItems - paidCount;
-        nudge = `Thêm ${need} bộ nữa: giảm ${Math.round(nextTier.rate * 100)}%`;
+      if (rate > 0 && restSub > 0) {
+        const label = parts.length ? `Ưu đãi ${rest.length} bộ còn lại (-${pct(rate)}%)` : `Ưu đãi mua ${paidCount} bộ (-${pct(rate)}%)`;
+        parts.push({ label, amount: roundUpK(restSub * rate), rate });
       }
-      return { paidCount, subtotal, rate, discount, total, nudge };
+
+      const discount = parts.reduce((s, x) => s + x.amount, 0);
+      const total = subtotal - discount;
+      const badge = discount > 0
+        ? (parts.length === 1 ? `-${pct(parts[0].rate)}%` : `-${formatVND(discount)}`)
+        : "";
+
+      let nudge = comboNudge;
+      if (!nudge) {
+        const nextTier = BULK_DISCOUNT_TIERS.find(t => t.minItems > paidCount) || null;
+        if (nextTier) nudge = `Thêm ${nextTier.minItems - paidCount} bộ nữa: giảm ${pct(nextTier.rate)}%`;
+      }
+      return { paidCount, subtotal, rate, discount, total, nudge, parts, badge };
     }
 
     function updateCartSummary() {
@@ -808,7 +850,7 @@
       if (p.discount > 0) {
         subEl.textContent = formatVND(p.subtotal);
         subEl.classList.remove("hidden");
-        badgeEl.textContent = `-${Math.round(p.rate * 100)}%`;
+        badgeEl.textContent = p.badge;
         badgeEl.classList.remove("hidden");
       } else {
         subEl.classList.add("hidden");
@@ -835,8 +877,8 @@
       document.getElementById("bdTotal").textContent = formatVND(total);
       const bdRow = document.getElementById("bdDiscountRow");
       if (pricing.discount > 0) {
-        document.getElementById("bdDiscountLabel").textContent = `Ưu đãi mua ${pricing.paidCount} bộ (-${Math.round(pricing.rate * 100)}%):`;
-        document.getElementById("bdDiscount").textContent = "-" + formatVND(pricing.discount);
+        document.getElementById("bdDiscountLabel").innerHTML = pricing.parts.map(x => escapeHtml(x.label) + ":").join("<br>");
+        document.getElementById("bdDiscount").innerHTML = pricing.parts.map(x => "-" + escapeHtml(formatVND(x.amount))).join("<br>");
         bdRow.classList.remove("hidden");
       } else {
         bdRow.classList.add("hidden");
@@ -907,7 +949,7 @@
       lines.push(...selected.map((item, idx) => `${idx + 1}. [${item.category}] ${item.title} - ${formatVND(item.price)}`));
       if (pricing.discount > 0) {
         lines.push(`Tạm tính: ${formatVND(pricing.subtotal)}`);
-        lines.push(`Ưu đãi mua ${pricing.paidCount} bộ (-${Math.round(pricing.rate * 100)}%): -${formatVND(pricing.discount)}`);
+        pricing.parts.forEach(x => lines.push(`${x.label}: -${formatVND(x.amount)}`));
       }
       lines.push(`Tổng cộng: ${formatVND(total)}`);
       lines.push(`Nội dung CK: ${addInfo}`);
