@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b03-de14",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 03 – Đề 14",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "The job fair at the civic center will help local residents find ______ in the manufacturing sector.",
+     "opts": [
+      "employ",
+      "employed",
+      "employment",
+      "employing"
+     ],
+     "a": 2,
+     "ex": "Sau động từ \"find\" cần một danh từ làm tân ngữ, nên \"employment\" (việc làm) là đáp án đúng. \"employ\" là động từ, còn \"employed\" và \"employing\" là dạng phân từ của động từ. "
+    },
+    {
+     "q": "Guests are asked to check out of their rooms ______ 11:00 A.M. on the day of departure.",
+     "opts": [
+      "by",
+      "since",
+      "within",
+      "among"
+     ],
+     "a": 0,
+     "ex": "Giới từ \"by\" (trước, chậm nhất là) dùng để chỉ hạn chót, nên \"by\" là đáp án đúng. \"since\" (kể từ) cần thì hoàn thành, \"within\" (trong vòng) cần một khoảng thời gian, \"among\" (giữa nhiều người hoặc vật) không hợp nghĩa. "
+    },
+    {
+     "q": "The interns completed the customer survey analysis by ______ without any help from their supervisor.",
+     "opts": [
+      "them",
+      "their",
+      "they",
+      "themselves"
+     ],
+     "a": 3,
+     "ex": "Cụm \"by + đại từ phản thân\" nghĩa là \"tự mình, một mình\", và chủ ngữ là \"The interns\", nên \"themselves\" là đáp án đúng. \"them\" là đại từ tân ngữ, \"their\" là tính từ sở hữu, \"they\" là đại từ chủ ngữ. "
+    },
+    {
+     "q": "Customer complaints have decreased ______ since the store hired more staff to handle weekend crowds.",
+     "opts": [
+      "marked",
+      "marking",
+      "markedly",
+      "marker"
+     ],
+     "a": 2,
+     "ex": "Sau động từ nội động \"decreased\" cần một trạng từ chỉ mức độ, nên \"markedly\" (một cách rõ rệt) là đáp án đúng. \"marked\" là tính từ, \"marking\" và \"marker\" là danh từ. "
+    },
+    {
+     "q": "Garrison Rentals will ______ the engines of all its moving trucks before the busy summer season.",
+     "opts": [
+      "retreat",
+      "apologize",
+      "consent",
+      "overhaul"
+     ],
+     "a": 3,
+     "ex": "Cụm \"overhaul the engines\" nghĩa là \"đại tu động cơ\", phù hợp với việc chuẩn bị cho mùa cao điểm, nên \"overhaul\" là đáp án đúng. \"retreat\" (rút lui), \"apologize\" (xin lỗi) và \"consent\" (đồng ý) là nội động từ, không đi với tân ngữ \"the engines\". "
+    },
+    {
+     "q": "The television commercial for Fenton Sportswear ______ for the first time during last night's championship game.",
+     "opts": [
+      "airs",
+      "aired",
+      "will air",
+      "has aired"
+     ],
+     "a": 1,
+     "ex": "Cụm \"last night's\" chỉ một thời điểm đã kết thúc trong quá khứ, nên thì quá khứ đơn \"aired\" (được phát sóng) là đáp án đúng. \"airs\" là thì hiện tại, \"will air\" là tương lai, \"has aired\" không đi với mốc quá khứ cụ thể. "
+    },
+    {
+     "q": "Candidates for the front-desk position should have strong ______ skills and a friendly manner.",
+     "opts": [
+      "edible",
+      "vacant",
+      "interpersonal",
+      "spacious"
+     ],
+     "a": 2,
+     "ex": "Cụm \"interpersonal skills\" nghĩa là \"kỹ năng giao tiếp, ứng xử với người khác\", rất cần cho vị trí lễ tân, nên \"interpersonal\" là đáp án đúng. \"edible\" (ăn được), \"vacant\" (trống) và \"spacious\" (rộng rãi) không đi với \"skills\". "
+    },
+    {
+     "q": "Members of the Eldridge Café customer ______ program receive a free drink after every tenth purchase.",
+     "opts": [
+      "loyal",
+      "loyalty",
+      "loyally",
+      "loyalist"
+     ],
+     "a": 1,
+     "ex": "Cụm danh từ ghép \"customer loyalty program\" nghĩa là \"chương trình khách hàng thân thiết\", nên danh từ \"loyalty\" (lòng trung thành) là đáp án đúng. \"loyal\" là tính từ, \"loyally\" là trạng từ, \"loyalist\" (người trung thành) không hợp nghĩa. "
+    },
+    {
+     "q": "Dinner at the awards banquet will be served ______ all the guests have taken their seats.",
+     "opts": [
+      "once",
+      "unless",
+      "whereas",
+      "though"
+     ],
+     "a": 0,
+     "ex": "Mệnh đề sau chỉ thời điểm bắt đầu phục vụ bữa tối (khi tất cả khách đã ngồi vào chỗ), nên \"once\" (một khi, ngay khi) là đáp án đúng. \"unless\" (trừ khi), \"whereas\" (trong khi) và \"though\" (mặc dù) không hợp logic. "
+    },
+    {
+     "q": "There are only a ______ rakes left in the storage shed, so volunteers should bring their own.",
+     "opts": [
+      "little",
+      "few",
+      "lot",
+      "much"
+     ],
+     "a": 1,
+     "ex": "\"rakes\" là danh từ đếm được số nhiều, nên cụm \"a few\" (một vài) là phù hợp và \"few\" là đáp án đúng. \"little\" và \"much\" đi với danh từ không đếm được, còn \"lot\" cần có \"of\" (a lot of). "
+    },
+    {
+     "q": "The recent uptick in online orders is ______ attributed to the holiday advertising campaign.",
+     "opts": [
+      "large",
+      "larger",
+      "largeness",
+      "largely"
+     ],
+     "a": 3,
+     "ex": "Giữa động từ \"is\" và phân từ \"attributed\" cần một trạng từ, nên \"largely\" (phần lớn) là đáp án đúng. \"large\" là tính từ, \"larger\" là dạng so sánh hơn của tính từ, \"largeness\" là danh từ. "
+    },
+    {
+     "q": "This year's staff ______ will include a boat tour and a picnic lunch at Gilford Park.",
+     "opts": [
+      "donor",
+      "deadline",
+      "invoice",
+      "outing"
+     ],
+     "a": 3,
+     "ex": "Chuyến tham quan bằng thuyền và bữa trưa dã ngoại là hoạt động của một chuyến đi chơi tập thể, nên \"outing\" (chuyến đi chơi) là đáp án đúng. \"donor\" (người hiến tặng), \"deadline\" (hạn chót) và \"invoice\" (hóa đơn) không thể bao gồm các hoạt động này. "
+    },
+    {
+     "q": "Mr. Emery will substitute ______ Ms. Falk at the client meeting while she is attending a trade show.",
+     "opts": [
+      "at",
+      "with",
+      "for",
+      "by"
+     ],
+     "a": 2,
+     "ex": "Cụm \"substitute for someone\" nghĩa là \"thay thế cho ai\", nên \"for\" là đáp án đúng. \"at\", \"with\" và \"by\" không tạo nghĩa \"thay mặt, thay thế cho ai\" khi đi với \"substitute\". "
+    },
+    {
+     "q": "The recommendations ______ in the consultant's report will be discussed at Monday's staff meeting.",
+     "opts": [
+      "included",
+      "including",
+      "includes",
+      "inclusion"
+     ],
+     "a": 0,
+     "ex": "Phân từ quá khứ \"included\" rút gọn mệnh đề quan hệ bị động (\"which are included\") để bổ nghĩa cho \"recommendations\", nên \"included\" là đáp án đúng. \"including\" mang nghĩa chủ động, \"includes\" là động từ chia thì, \"inclusion\" là danh từ. "
+    },
+    {
+     "q": "The hotel shuttle follows a ______ route along the coast on its way to the convention center.",
+     "opts": [
+      "scenic",
+      "scene",
+      "scenery",
+      "scenically"
+     ],
+     "a": 0,
+     "ex": "Giữa mạo từ \"a\" và danh từ \"route\" cần một tính từ, nên \"scenic\" (có phong cảnh đẹp) là đáp án đúng. \"scene\" và \"scenery\" là danh từ, \"scenically\" là trạng từ. "
+    },
+    {
+     "q": "The renovated Glenrock Public Library will ______ reopen on May 3 with a ribbon-cutting ceremony.",
+     "opts": [
+      "officially",
+      "lately",
+      "hardly",
+      "closely"
+     ],
+     "a": 0,
+     "ex": "Lễ cắt băng khánh thành đánh dấu việc mở cửa trở lại một cách chính thức, nên \"officially\" (chính thức) là đáp án đúng. \"lately\" (gần đây) thường dùng với thì hoàn thành, \"hardly\" (hầu như không) và \"closely\" (chặt chẽ) không hợp nghĩa. "
+    },
+    {
+     "q": "Employees ______ wish to use the exercise room after hours must register at the security desk.",
+     "opts": [
+      "whom",
+      "whose",
+      "which",
+      "who"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống cần một đại từ quan hệ làm chủ ngữ cho động từ \"wish\" và thay cho danh từ chỉ người \"Employees\", nên \"who\" là đáp án đúng. \"whom\" làm tân ngữ, \"whose\" chỉ sở hữu, \"which\" dùng cho vật. "
+    },
+    {
+     "q": "Elmwood Catering ______ itself on using only fresh, locally grown ingredients in every dish it serves.",
+     "opts": [
+      "takes",
+      "prides",
+      "holds",
+      "keeps"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"pride oneself on something\" nghĩa là \"tự hào về điều gì\", nên \"prides\" là đáp án đúng. \"takes\", \"holds\" và \"keeps\" không kết hợp với \"itself on\" để tạo nghĩa phù hợp. "
+    },
+    {
+     "q": "A well-known ______ from Fairview University will give a public lecture at the science museum on Saturday.",
+     "opts": [
+      "astronomy",
+      "astronomical",
+      "astronomically",
+      "astronomer"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống cần một danh từ chỉ người vì đứng sau mạo từ \"A\" và làm chủ ngữ của \"will give a public lecture\", nên \"astronomer\" (nhà thiên văn học) là đáp án đúng. \"astronomy\" là danh từ chỉ ngành học, \"astronomical\" là tính từ, \"astronomically\" là trạng từ. "
+    },
+    {
+     "q": "Gardner Logistics hired seasonal workers to ______ the heavy workload at its distribution center during the holidays.",
+     "opts": [
+      "comply",
+      "emerge",
+      "alleviate",
+      "persist"
+     ],
+     "a": 2,
+     "ex": "Thuê thêm nhân viên thời vụ nhằm giảm bớt khối lượng công việc nặng nề, nên \"alleviate\" (làm giảm bớt) là đáp án đúng. \"comply\" (tuân thủ), \"emerge\" (xuất hiện) và \"persist\" (kéo dài) là nội động từ, không đi với tân ngữ \"the heavy workload\". "
+    },
+    {
+     "q": "Each of the volunteers who rake leaves in Elm Park this weekend ______ a free lunch from a local café.",
+     "opts": [
+      "will be received",
+      "will receive",
+      "are received",
+      "receive"
+     ],
+     "a": 1,
+     "ex": "Chủ ngữ \"Each of the volunteers\" ở số ít, là người chủ động nhận bữa trưa, và \"this weekend\" chỉ tương lai, nên \"will receive\" là đáp án đúng. \"will be received\" và \"are received\" là thể bị động, \"receive\" không hòa hợp với chủ ngữ số ít \"Each\". "
+    },
+    {
+     "q": "The airport shuttle will leave ______ after the closing ceremony, so guests should check out of the hotel beforehand.",
+     "opts": [
+      "highly",
+      "shortly",
+      "closely",
+      "partly"
+     ],
+     "a": 1,
+     "ex": "Cụm \"shortly after\" nghĩa là \"ngay sau khi\", phù hợp với lời khuyên khách nên trả phòng trước đó, nên \"shortly\" là đáp án đúng. \"highly\" (rất, cao), \"closely\" (chặt chẽ) và \"partly\" (một phần) không đi với \"after\" theo nghĩa này. "
+    },
+    {
+     "q": "Responses to the employee survey were ______ positive, although several staff members requested more flexible schedules.",
+     "opts": [
+      "overwhelming",
+      "overwhelm",
+      "overwhelmingly",
+      "overwhelmed"
+     ],
+     "a": 2,
+     "ex": "Trước tính từ \"positive\" cần một trạng từ chỉ mức độ, nên \"overwhelmingly\" (một cách áp đảo) là đáp án đúng. \"overwhelming\" là tính từ, \"overwhelm\" là động từ, \"overwhelmed\" là dạng phân từ quá khứ. "
+    },
+    {
+     "q": "______ earlier reports, the banquet hall at the Gale Hotel will remain open throughout the renovation.",
+     "opts": [
+      "Contrary to",
+      "Due to",
+      "Prior to",
+      "Along with"
+     ],
+     "a": 0,
+     "ex": "Thông tin hội trường vẫn mở cửa trái ngược với các báo cáo trước đó, nên \"Contrary to\" (trái với) là đáp án đúng. \"Due to\" (do), \"Prior to\" (trước khi) và \"Along with\" (cùng với) không thể hiện sự trái ngược. "
+    },
+    {
+     "q": "Hourly employees at the plant receive ______ pay for any hours worked beyond forty per week.",
+     "opts": [
+      "retreat",
+      "donor",
+      "overtime",
+      "venue"
+     ],
+     "a": 2,
+     "ex": "Tiền trả cho số giờ làm vượt quá bốn mươi giờ mỗi tuần là tiền làm thêm giờ, nên \"overtime\" (giờ làm thêm) là đáp án đúng. \"retreat\" (nơi nghỉ dưỡng), \"donor\" (người hiến tặng) và \"venue\" (địa điểm) không đi với \"pay\" theo nghĩa này. "
+    },
+    {
+     "q": "Visitors to the gallery are kindly asked ______ touch the paintings or use flash photography.",
+     "opts": [
+      "no",
+      "don't",
+      "not to",
+      "not"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"ask somebody not to do something\" (yêu cầu ai không làm gì) ở dạng bị động là \"be asked not to do\", nên \"not to\" là đáp án đúng. \"no\", \"don't\" và \"not\" không đứng giữa \"asked\" và động từ nguyên mẫu \"touch\". "
+    },
+    {
+     "q": "All ______ orders will be shipped as soon as the warehouse receives new inventory next week.",
+     "opts": [
+      "pending",
+      "mature",
+      "durable",
+      "obvious"
+     ],
+     "a": 0,
+     "ex": "Những đơn hàng chưa được xử lý sẽ được giao khi kho nhận hàng mới, nên \"pending\" (đang chờ xử lý) là đáp án đúng. \"mature\" (trưởng thành), \"durable\" (bền) và \"obvious\" (hiển nhiên) không hợp nghĩa với \"orders\". "
+    },
+    {
+     "q": "______ the directions posted on the website were clear, several guests had difficulty finding the venue.",
+     "opts": [
+      "Because",
+      "Although",
+      "Once",
+      "Unless"
+     ],
+     "a": 1,
+     "ex": "Hai mệnh đề có quan hệ tương phản (chỉ dẫn rõ ràng nhưng khách vẫn khó tìm địa điểm), nên \"Although\" (mặc dù) là đáp án đúng. \"Because\" (bởi vì), \"Once\" (một khi) và \"Unless\" (trừ khi) không thể hiện sự tương phản. "
+    },
+    {
+     "q": "The roof repairs will be done on weekends so that they do not ______ with the hotel's regular operations.",
+     "opts": [
+      "prevent",
+      "interfere",
+      "disturb",
+      "obstruct"
+     ],
+     "a": 1,
+     "ex": "Cụm động từ \"interfere with\" nghĩa là \"cản trở, ảnh hưởng đến\", và giới từ \"with\" đứng sau chỗ trống, nên \"interfere\" là đáp án đúng. \"prevent\", \"disturb\" và \"obstruct\" là ngoại động từ, không đi với giới từ \"with\" theo cách này. "
+    },
+    {
+     "q": "Although the merger agreement has been signed, the two firms will continue to operate ______ until next spring.",
+     "opts": [
+      "accidentally",
+      "hesitantly",
+      "abundantly",
+      "independently"
+     ],
+     "a": 3,
+     "ex": "Dù đã ký thỏa thuận sáp nhập, hai công ty vẫn hoạt động riêng rẽ cho đến mùa xuân năm sau, nên \"independently\" (một cách độc lập) là đáp án đúng. \"accidentally\" (vô tình), \"hesitantly\" (do dự) và \"abundantly\" (dồi dào) không hợp nghĩa với \"operate\". "
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b03-de12",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 03 – Đề 12",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Payment will be made upon ______ of the kitchen renovation, including the installation of new countertops.",
+     "opts": [
+      "complete",
+      "completion",
+      "completely",
+      "completed"
+     ],
+     "a": 1,
+     "ex": "Sau giới từ \"upon\" và trước giới từ \"of\" cần một danh từ, nên \"completion\" (sự hoàn thành) là đáp án đúng. \"complete\" là động từ hoặc tính từ, \"completely\" là trạng từ, \"completed\" là dạng phân từ. "
+    },
+    {
+     "q": "Please direct all questions that pertain ______ the new travel policy to Ms. Gaines in human resources.",
+     "opts": [
+      "with",
+      "of",
+      "to",
+      "at"
+     ],
+     "a": 2,
+     "ex": "Động từ \"pertain\" luôn đi với giới từ \"to\" tạo thành cụm \"pertain to\" (liên quan đến), nên \"to\" là đáp án đúng. \"with\", \"of\" và \"at\" không kết hợp với \"pertain\". "
+    },
+    {
+     "q": "Mr. Fowler and ______ team put together a detailed proposal for the new branch office.",
+     "opts": [
+      "his",
+      "him",
+      "he",
+      "himself"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"team\" cần một tính từ sở hữu, nên \"his\" (của anh ấy) là đáp án đúng. \"him\" là đại từ tân ngữ, \"he\" là đại từ chủ ngữ, \"himself\" là đại từ phản thân, đều không đứng trước danh từ. "
+    },
+    {
+     "q": "The difference between the two customer groups was too small to be ______ significant.",
+     "opts": [
+      "statistical",
+      "statistics",
+      "statistically",
+      "statistician"
+     ],
+     "a": 2,
+     "ex": "Trước tính từ \"significant\" cần một trạng từ để bổ nghĩa, nên \"statistically\" (về mặt thống kê) là đáp án đúng. \"statistical\" là tính từ, \"statistics\" và \"statistician\" là danh từ. "
+    },
+    {
+     "q": "Customers of Glenmore Savings can ______ checks at any branch or through the mobile app.",
+     "opts": [
+      "deposit",
+      "inform",
+      "retire",
+      "persuade"
+     ],
+     "a": 0,
+     "ex": "Cụm \"deposit checks\" nghĩa là \"gửi séc vào tài khoản\", phù hợp với ngữ cảnh ngân hàng, nên \"deposit\" là đáp án đúng. \"inform\" (thông báo), \"retire\" (nghỉ hưu) và \"persuade\" (thuyết phục) không đi với \"checks\". "
+    },
+    {
+     "q": "Ms. Evers ______ the panel discussion at next month's retail conference in Denver.",
+     "opts": [
+      "moderated",
+      "has moderated",
+      "will moderate",
+      "moderating"
+     ],
+     "a": 2,
+     "ex": "Cụm \"next month's\" chỉ sự việc trong tương lai, nên thì tương lai đơn \"will moderate\" (sẽ điều phối) là đáp án đúng. \"moderated\" và \"has moderated\" diễn tả việc đã xảy ra, \"moderating\" thiếu trợ động từ. "
+    },
+    {
+     "q": "The loan has a ______ interest rate, so the monthly payments will not change for ten years.",
+     "opts": [
+      "fixed",
+      "ancient",
+      "eager",
+      "absent"
+     ],
+     "a": 0,
+     "ex": "Vì khoản trả hàng tháng không thay đổi trong mười năm, lãi suất phải là lãi suất cố định, nên \"fixed\" (cố định) là đáp án đúng. \"ancient\" (cổ xưa), \"eager\" (háo hức) và \"absent\" (vắng mặt) không dùng để mô tả \"interest rate\". "
+    },
+    {
+     "q": "Health inspectors visit every dining ______ in the district at least once a year.",
+     "opts": [
+      "establish",
+      "established",
+      "establishment",
+      "establishing"
+     ],
+     "a": 2,
+     "ex": "Sau từ hạn định \"every\" và danh từ bổ nghĩa \"dining\" cần một danh từ số ít, nên \"establishment\" (cơ sở kinh doanh) là đáp án đúng. \"establish\" là động từ, \"established\" và \"establishing\" là dạng phân từ. "
+    },
+    {
+     "q": "Please tidy up your workstation ______ you leave the office for the holiday weekend.",
+     "opts": [
+      "unless",
+      "before",
+      "although",
+      "whether"
+     ],
+     "a": 1,
+     "ex": "Mệnh đề sau chỉ thời điểm rời văn phòng, việc dọn dẹp phải làm trước thời điểm đó, nên \"before\" (trước khi) là đáp án đúng. \"unless\" (trừ khi), \"although\" (mặc dù) và \"whether\" (liệu) không hợp nghĩa. "
+    },
+    {
+     "q": "Because very ______ parking spaces remain near the construction site, workers are encouraged to carpool.",
+     "opts": [
+      "little",
+      "few",
+      "much",
+      "less"
+     ],
+     "a": 1,
+     "ex": "\"parking spaces\" là danh từ đếm được số nhiều, nên \"few\" (rất ít) là đáp án đúng. \"little\", \"much\" và \"less\" đi với danh từ không đếm được. "
+    },
+    {
+     "q": "The hotel lobby has been ______ redesigned with modern light fixtures and leather furniture.",
+     "opts": [
+      "beautiful",
+      "beautify",
+      "beautifully",
+      "beauty"
+     ],
+     "a": 2,
+     "ex": "Giữa trợ động từ \"has been\" và phân từ \"redesigned\" cần một trạng từ, nên \"beautifully\" (một cách đẹp đẽ) là đáp án đúng. \"beautiful\" là tính từ, \"beautify\" là động từ, \"beauty\" là danh từ. "
+    },
+    {
+     "q": "Online orders through Ewing Apparel's ______ platform now account for nearly half of its total sales.",
+     "opts": [
+      "endeavor",
+      "e-commerce",
+      "souvenir",
+      "applause"
+     ],
+     "a": 1,
+     "ex": "Đơn hàng trực tuyến đi qua nền tảng thương mại điện tử, nên \"e-commerce\" (thương mại điện tử) là đáp án đúng. \"endeavor\" (nỗ lực), \"souvenir\" (quà lưu niệm) và \"applause\" (tràng pháo tay) không thể bổ nghĩa cho \"platform\". "
+    },
+    {
+     "q": "Employees who work the night shift receive two dollars per hour ______ their regular wage.",
+     "opts": [
+      "in addition to",
+      "in spite of",
+      "in front of",
+      "in charge of"
+     ],
+     "a": 0,
+     "ex": "Khoản hai đô la mỗi giờ được cộng thêm vào lương thường, nên \"in addition to\" (ngoài, thêm vào) là đáp án đúng. \"in spite of\" (mặc dù), \"in front of\" (phía trước) và \"in charge of\" (phụ trách) không hợp nghĩa. "
+    },
+    {
+     "q": "______ by the promise of free gifts, hundreds of shoppers lined up outside Goldleaf Bakery before it opened.",
+     "opts": [
+      "Luring",
+      "Lured",
+      "Lures",
+      "Lure"
+     ],
+     "a": 1,
+     "ex": "Chủ ngữ \"shoppers\" bị thu hút bởi lời hứa tặng quà (nghĩa bị động, có \"by\"), nên phân từ quá khứ \"Lured\" (bị lôi kéo, thu hút) là đáp án đúng. \"Luring\" mang nghĩa chủ động, \"Lures\" và \"Lure\" là động từ chia thì. "
+    },
+    {
+     "q": "Gilchrist Hardware's new drills offer ______ performance at a lower price than competing models.",
+     "opts": [
+      "superiority",
+      "superiorly",
+      "superiors",
+      "superior"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ \"performance\" cần một tính từ, nên \"superior\" (vượt trội) là đáp án đúng. \"superiority\" và \"superiors\" là danh từ, \"superiorly\" là trạng từ. "
+    },
+    {
+     "q": "All fire extinguishers in the building are inspected ______, usually in January before the busy season.",
+     "opts": [
+      "nearly",
+      "hardly",
+      "evenly",
+      "annually"
+     ],
+     "a": 3,
+     "ex": "Cụm \"usually in January\" cho biết việc kiểm tra diễn ra mỗi năm một lần, nên \"annually\" (hằng năm) là đáp án đúng. \"nearly\" (gần như), \"hardly\" (hầu như không) và \"evenly\" (đều nhau) không hợp nghĩa. "
+    },
+    {
+     "q": "Ms. Goddard asked the interns to come up with marketing slogans of ______ own before Friday's meeting.",
+     "opts": [
+      "their",
+      "them",
+      "they",
+      "theirs"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc \"of + tính từ sở hữu + own\" nghĩa là \"của riêng ai\", nên \"their\" là đáp án đúng. \"them\" là đại từ tân ngữ, \"they\" là đại từ chủ ngữ, \"theirs\" là đại từ sở hữu, không đứng trước \"own\". "
+    },
+    {
+     "q": "The air-conditioning filters should be replaced on a regular ______ to keep the system running efficiently.",
+     "opts": [
+      "base",
+      "basis",
+      "routine",
+      "habit"
+     ],
+     "a": 1,
+     "ex": "Cụm cố định \"on a regular basis\" nghĩa là \"một cách đều đặn, định kỳ\", nên \"basis\" là đáp án đúng. \"base\" (nền móng), \"routine\" (thói quen) và \"habit\" (tập quán) không dùng trong cụm này. "
+    },
+    {
+     "q": "Requests for reimbursement of travel ______ must include original receipts and be submitted within thirty days.",
+     "opts": [
+      "expensive",
+      "expensively",
+      "expend",
+      "expenses"
+     ],
+     "a": 3,
+     "ex": "Sau giới từ \"of\" và danh từ bổ nghĩa \"travel\" cần một danh từ, nên \"expenses\" (các khoản chi phí) là đáp án đúng. \"expensive\" là tính từ (đắt đỏ), \"expensively\" là trạng từ, \"expend\" là động từ (tiêu dùng). "
+    },
+    {
+     "q": "Once the customer feedback forms have been collected, Mr. Ferris will ______ the responses in a spreadsheet.",
+     "opts": [
+      "unwind",
+      "apologize",
+      "tabulate",
+      "depart"
+     ],
+     "a": 2,
+     "ex": "Sau khi thu thập phiếu góp ý, câu trả lời cần được sắp xếp thành bảng trong bảng tính, nên \"tabulate\" (lập bảng) là đáp án đúng. \"unwind\" (thư giãn), \"apologize\" (xin lỗi) và \"depart\" (khởi hành) là nội động từ, không đi với tân ngữ \"the responses\". "
+    },
+    {
+     "q": "The new countertops for the staff kitchen ______ by Fleming Builders yesterday afternoon.",
+     "opts": [
+      "was installed",
+      "installed",
+      "have been installed",
+      "were installed"
+     ],
+     "a": 3,
+     "ex": "Chủ ngữ số nhiều \"The new countertops\" chịu tác động (được lắp đặt) và \"yesterday afternoon\" chỉ quá khứ, nên \"were installed\" là đáp án đúng. \"was installed\" sai hòa hợp chủ-vị, \"installed\" là chủ động, \"have been installed\" không đi với \"yesterday\". "
+    },
+    {
+     "q": "Frozen ingredients should be thawed ______ in the refrigerator rather than quickly on a kitchen counter.",
+     "opts": [
+      "recently",
+      "accidentally",
+      "gradually",
+      "apparently"
+     ],
+     "a": 2,
+     "ex": "Vế \"rather than quickly\" tạo sự đối lập với tốc độ chậm, nên \"gradually\" (dần dần, từ từ) là đáp án đúng. \"recently\" (gần đây), \"accidentally\" (vô tình) và \"apparently\" (có vẻ như) không tạo được sự tương phản với \"quickly\". "
+    },
+    {
+     "q": "On the advice of its legal counsel, the board responded ______ to the proposed merger with Edgewood Realty.",
+     "opts": [
+      "cautious",
+      "cautiously",
+      "caution",
+      "cautioned"
+     ],
+     "a": 1,
+     "ex": "Sau động từ nội động \"responded\" cần một trạng từ chỉ cách thức, nên \"cautiously\" (một cách thận trọng) là đáp án đúng. \"cautious\" là tính từ, \"caution\" là danh từ, \"cautioned\" là động từ chia quá khứ. "
+    },
+    {
+     "q": "______ a mistaken entry in the billing database, several customers received duplicate invoices last week.",
+     "opts": [
+      "Except for",
+      "Owing to",
+      "In place of",
+      "Prior to"
+     ],
+     "a": 1,
+     "ex": "Lỗi nhập liệu là nguyên nhân khiến khách hàng nhận hóa đơn trùng lặp, nên giới từ \"Owing to\" (do, vì) là đáp án đúng. \"Except for\" (ngoại trừ), \"In place of\" (thay cho) và \"Prior to\" (trước khi) không diễn tả quan hệ nguyên nhân. "
+    },
+    {
+     "q": "A detailed ______ listing flight times, hotel addresses, and meeting locations will be e-mailed to each conference participant.",
+     "opts": [
+      "itinerary",
+      "endeavor",
+      "ingredient",
+      "outcome"
+     ],
+     "a": 0,
+     "ex": "Tài liệu liệt kê giờ bay, địa chỉ khách sạn và địa điểm họp chính là lịch trình chuyến đi, nên \"itinerary\" (lịch trình) là đáp án đúng. \"endeavor\" (nỗ lực), \"ingredient\" (nguyên liệu) và \"outcome\" (kết quả) không hợp nghĩa. "
+    },
+    {
+     "q": "We look forward to ______ with your team on the expansion of the downtown store.",
+     "opts": [
+      "work",
+      "worked",
+      "working",
+      "be worked"
+     ],
+     "a": 2,
+     "ex": "Trong cụm \"look forward to\", \"to\" là giới từ nên theo sau phải là danh động từ (V-ing), vì vậy \"working\" là đáp án đúng. \"work\" và \"be worked\" sai cấu trúc sau giới từ \"to\", \"worked\" là dạng quá khứ. "
+    },
+    {
+     "q": "The mountain lodge's ______ decor, with its wooden beams and stone fireplace, appeals to guests looking for a quiet getaway.",
+     "opts": [
+      "fluent",
+      "generous",
+      "obedient",
+      "rustic"
+     ],
+     "a": 3,
+     "ex": "Dầm gỗ và lò sưởi bằng đá là đặc điểm của phong cách mộc mạc, nên \"rustic\" (mộc mạc, kiểu đồng quê) là đáp án đúng. \"fluent\" (trôi chảy), \"generous\" (hào phóng) và \"obedient\" (vâng lời) không dùng để mô tả \"decor\". "
+    },
+    {
+     "q": "______ the crew finishes the ground floor by Friday, the new café can open on schedule next month.",
+     "opts": [
+      "Even though",
+      "So that",
+      "As if",
+      "Provided that"
+     ],
+     "a": 3,
+     "ex": "Mệnh đề đầu nêu điều kiện để quán cà phê có thể khai trương đúng hạn, nên \"Provided that\" (miễn là, với điều kiện là) là đáp án đúng. \"Even though\" (mặc dù) chỉ nhượng bộ, \"So that\" (để mà) chỉ mục đích, \"As if\" (như thể) không hợp logic. "
+    },
+    {
+     "q": "The budget meeting is expected to ______ over its scheduled time because of the many items on the agenda.",
+     "opts": [
+      "come",
+      "turn",
+      "hand",
+      "run"
+     ],
+     "a": 3,
+     "ex": "Cụm động từ \"run over\" nghĩa là \"kéo dài quá (thời gian dự kiến)\", phù hợp với việc chương trình họp có nhiều mục, nên \"run\" là đáp án đúng. \"come over\" (ghé thăm), \"turn over\" (lật, chuyển giao) và \"hand over\" (bàn giao) không hợp nghĩa. "
+    },
+    {
+     "q": "Although first-quarter sales at the downtown store were ______ lower than projected, the regional manager remained optimistic.",
+     "opts": [
+      "slightly",
+      "closely",
+      "newly",
+      "solely"
+     ],
+     "a": 0,
+     "ex": "Trạng từ \"slightly\" (hơi, một chút) bổ nghĩa cho tính từ so sánh hơn \"lower\", phù hợp với việc quản lý vẫn lạc quan, nên \"slightly\" là đáp án đúng. \"closely\" (sát sao), \"newly\" (mới) và \"solely\" (duy nhất) không bổ nghĩa cho dạng so sánh hơn. "
+    }
+   ]
+  }
+ ]
+}
