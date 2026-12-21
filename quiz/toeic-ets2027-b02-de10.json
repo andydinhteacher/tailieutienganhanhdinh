@@ -235,11 +235,11 @@
      "opts": [
       "have been consolidated",
       "has been consolidated",
-      "have consolidated",
+      "are consolidating",
       "consolidating"
      ],
      "a": 0,
-     "ex": "Chủ ngữ số nhiều \"three regional warehouses\" chịu tác động (được hợp nhất) và có cụm \"Over the past year\", nên cần bị động hiện tại hoàn thành số nhiều \"have been consolidated\". \"has been consolidated\" sai hòa hợp, \"have consolidated\" là chủ động, \"consolidating\" không làm động từ chính. "
+     "ex": "Chủ ngữ số nhiều \"three regional warehouses\" chịu tác động (được hợp nhất) và có cụm \"Over the past year\", nên cần bị động hiện tại hoàn thành số nhiều \"have been consolidated\". \"has been consolidated\" sai hòa hợp chủ ngữ, \"are consolidating\" là hiện tại tiếp diễn, không đi với \"Over the past year\", còn \"consolidating\" không thể làm động từ chính."
     },
     {
      "q": "The new printer is ______ easy to set up, even for employees with no technical experience.",
