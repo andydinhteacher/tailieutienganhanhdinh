@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b02-de07",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 02 – Đề 07",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Each ______ at the weekend clothing market must display a price list for all items on sale.",
+     "opts": [
+      "vendor",
+      "vend",
+      "vended",
+      "vending"
+     ],
+     "a": 0,
+     "ex": "Sau từ hạn định \"Each\" cần một danh từ đếm được số ít chỉ người, nên \"vendor\" (người bán hàng) là đáp án đúng. \"vend\" là động từ (bán), \"vended\" là dạng quá khứ, \"vending\" là danh động từ hoặc tính từ (bán hàng tự động). "
+    },
+    {
+     "q": "Ms. Dawson has worked at the front desk ______ more than fifteen years and is planning her retirement next spring.",
+     "opts": [
+      "since",
+      "during",
+      "until",
+      "for"
+     ],
+     "a": 3,
+     "ex": "Giới từ \"for\" dùng trước một khoảng thời gian như \"more than fifteen years\" trong thì hiện tại hoàn thành, nên đây là đáp án đúng. \"since\" đi với mốc thời gian, \"during\" (trong suốt) đi với danh từ chỉ sự kiện, \"until\" (cho đến khi) không hợp nghĩa. "
+    },
+    {
+     "q": "Customers who received a faulty heater may return ______ to any of our stores for a full refund.",
+     "opts": [
+      "its",
+      "itself",
+      "it",
+      "theirs"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống là tân ngữ của động từ \"return\" và thay thế cho danh từ số ít \"a faulty heater\", nên \"it\" là đáp án đúng. \"its\" là tính từ sở hữu, \"itself\" là đại từ phản thân, \"theirs\" là đại từ sở hữu số nhiều. "
+    },
+    {
+     "q": "The hotel's interactive map helps guests ______ locate restaurants and shops within walking distance.",
+     "opts": [
+      "easy",
+      "easily",
+      "ease",
+      "easier"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống đứng trước động từ \"locate\" để bổ nghĩa cho nó, nên cần trạng từ \"easily\" (một cách dễ dàng). \"easy\" là tính từ, \"ease\" là danh từ hoặc động từ, \"easier\" là tính từ so sánh hơn. "
+    },
+    {
+     "q": "Small retailers must ______ quickly to changes in customer preferences in order to stay competitive.",
+     "opts": [
+      "adopt",
+      "obtain",
+      "inform",
+      "adapt"
+     ],
+     "a": 3,
+     "ex": "Cụm \"adapt to something\" nghĩa là thích nghi với điều gì, nên \"adapt\" (thích nghi, điều chỉnh) là đáp án đúng. \"adopt\" (áp dụng) không đi với \"to\" theo nghĩa này, \"obtain\" (đạt được) và \"inform\" (thông báo) cần tân ngữ và không hợp nghĩa. "
+    },
+    {
+     "q": "By the time the upcoming trade show begins, Crestline Apparel ______ its new line of winter jackets.",
+     "opts": [
+      "has completed",
+      "completed",
+      "will have completed",
+      "completes"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"By the time + hiện tại đơn\" diễn tả một việc sẽ hoàn tất trước một thời điểm trong tương lai, nên cần thì tương lai hoàn thành \"will have completed\". \"has completed\", \"completed\" và \"completes\" không diễn tả được mốc tương lai này. "
+    },
+    {
+     "q": "By purchasing directly from a ______ supplier, Dalemark Hotels reduced its monthly food costs by twelve percent.",
+     "opts": [
+      "mandatory",
+      "sincere",
+      "absent",
+      "wholesale"
+     ],
+     "a": 3,
+     "ex": "Mua trực tiếp từ nhà cung cấp bán buôn giúp giảm chi phí, nên \"wholesale\" (bán buôn, bán sỉ) là đáp án đúng. \"mandatory\" (bắt buộc), \"sincere\" (chân thành) và \"absent\" (vắng mặt) không dùng để mô tả nhà cung cấp trong ngữ cảnh này. "
+    },
+    {
+     "q": "A receipt will be e-mailed to customers immediately after each ______ is completed at the self-checkout counter.",
+     "opts": [
+      "transact",
+      "transaction",
+      "transacted",
+      "transactional"
+     ],
+     "a": 1,
+     "ex": "Sau từ hạn định \"each\" cần một danh từ số ít làm chủ ngữ cho \"is completed\", nên \"transaction\" (giao dịch) là đáp án đúng. \"transact\" là động từ, \"transacted\" là quá khứ phân từ, \"transactional\" là tính từ. "
+    },
+    {
+     "q": "______ the building is in disrepair, the owners plan to sell it at a price well below market value.",
+     "opts": [
+      "Since",
+      "Unless",
+      "Whether",
+      "Until"
+     ],
+     "a": 0,
+     "ex": "Mệnh đề đầu nêu lý do (tòa nhà bị hư hỏng) khiến chủ sở hữu bán với giá thấp, nên \"Since\" (vì) là đáp án đúng. \"Unless\" (trừ khi) chỉ điều kiện phủ định, \"Whether\" (liệu) cần đi với \"or\", \"Until\" (cho đến khi) chỉ thời gian. "
+    },
+    {
+     "q": "Staff members may enroll in ______ of the two insurance plans, but not both.",
+     "opts": [
+      "either",
+      "all",
+      "every",
+      "much"
+     ],
+     "a": 0,
+     "ex": "\"either of the two\" nghĩa là một trong hai, phù hợp với ý \"but not both\" (nhưng không phải cả hai), nên \"either\" là đáp án đúng. \"all\" dùng cho ba đối tượng trở lên, \"every\" không đi với \"of\", \"much\" dùng với danh từ không đếm được. "
+    },
+    {
+     "q": "Ms. Duvall spoke ______ about the company's new marketing strategy during Tuesday's staff meeting.",
+     "opts": [
+      "confident",
+      "confidence",
+      "confide",
+      "confidently"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"spoke\" nên cần một trạng từ, vì vậy \"confidently\" (một cách tự tin) là đáp án đúng. \"confident\" là tính từ, \"confidence\" là danh từ, \"confide\" là động từ (tâm sự). "
+    },
+    {
+     "q": "The store closes early on the last day of each month so that employees can count the ______.",
+     "opts": [
+      "qualification",
+      "insight",
+      "inventory",
+      "hospitality"
+     ],
+     "a": 2,
+     "ex": "Cửa hàng đóng cửa sớm để nhân viên kiểm đếm hàng hóa còn lại, nên \"inventory\" (hàng tồn kho) là đáp án đúng. \"qualification\" (bằng cấp), \"insight\" (sự thấu hiểu) và \"hospitality\" (sự hiếu khách) không phải là thứ có thể kiểm đếm trong cửa hàng. "
+    },
+    {
+     "q": "Copperleaf Consulting specializes ______ helping small local businesses design effective online marketing campaigns.",
+     "opts": [
+      "in",
+      "on",
+      "at",
+      "with"
+     ],
+     "a": 0,
+     "ex": "Động từ \"specialize\" luôn đi với giới từ \"in\" tạo thành cụm \"specialize in\" (chuyên về), nên \"in\" là đáp án đúng. \"on\", \"at\" và \"with\" không kết hợp với \"specialize\" theo nghĩa này. "
+    },
+    {
+     "q": "Shoppers ______ in joining the loyalty program can sign up at any register and receive an immediate discount.",
+     "opts": [
+      "interesting",
+      "interest",
+      "interests",
+      "interested"
+     ],
+     "a": 3,
+     "ex": "Cần quá khứ phân từ \"interested\" để rút gọn mệnh đề quan hệ \"who are interested in\" (quan tâm đến). \"interesting\" mang nghĩa gây hứng thú, còn \"interest\" và \"interests\" là danh từ hoặc động từ chia. "
+    },
+    {
+     "q": "Only technicians with ______ training are permitted to repair the elevators in the building.",
+     "opts": [
+      "specialize",
+      "specialized",
+      "specialization",
+      "specially"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống đứng trước danh từ \"training\" nên cần một tính từ, vì vậy \"specialized\" (chuyên biệt) là đáp án đúng. \"specialize\" là động từ, \"specialization\" là danh từ (sự chuyên môn hóa), \"specially\" là trạng từ. "
+    },
+    {
+     "q": "Seating at the cooking workshop is ______ limited, so participants are advised to register early.",
+     "opts": [
+      "mutually",
+      "faintly",
+      "gratefully",
+      "strictly"
+     ],
+     "a": 3,
+     "ex": "Cụm \"strictly limited\" (giới hạn nghiêm ngặt) thường dùng để nói số chỗ có hạn, nên \"strictly\" là đáp án đúng. \"mutually\" (lẫn nhau), \"faintly\" (mờ nhạt) và \"gratefully\" (biết ơn) không hợp nghĩa khi bổ nghĩa cho \"limited\". "
+    },
+    {
+     "q": "Discounts on winter clothing are available only to ______ who have registered for the store's rewards program.",
+     "opts": [
+      "them",
+      "they",
+      "those",
+      "whose"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"those who\" (những người mà) dùng để chỉ một nhóm người được xác định bởi mệnh đề quan hệ, nên \"those\" là đáp án đúng. \"them\" và \"they\" không đứng trước \"who\" theo cách này, \"whose\" là đại từ quan hệ sở hữu. "
+    },
+    {
+     "q": "If the jacket you want is not currently ______, a sales associate can order it from another branch.",
+     "opts": [
+      "in charge",
+      "in stock",
+      "on duty",
+      "at stake"
+     ],
+     "a": 1,
+     "ex": "Cụm \"in stock\" nghĩa là còn hàng; nếu chiếc áo không còn hàng thì nhân viên sẽ đặt từ chi nhánh khác, nên \"in stock\" là đáp án đúng. \"in charge\" (phụ trách), \"on duty\" (đang làm nhiệm vụ) và \"at stake\" (bị đe dọa) không hợp nghĩa. "
+    },
+    {
+     "q": "Before purchasing new software, please check its ______ with the operating system installed on your office computer.",
+     "opts": [
+      "compatibility",
+      "compatible",
+      "compatibly",
+      "incompatible"
+     ],
+     "a": 0,
+     "ex": "Sau tính từ sở hữu \"its\" cần một danh từ, nên \"compatibility\" (tính tương thích) là đáp án đúng. \"compatible\" là tính từ (tương thích), \"compatibly\" là trạng từ, \"incompatible\" là tính từ mang nghĩa không tương thích. "
+    },
+    {
+     "q": "The outdoor furniture sold by Dovetail Furnishings is designed to ______ strong winds and heavy rain.",
+     "opts": [
+      "withdraw",
+      "withhold",
+      "withstand",
+      "uphold"
+     ],
+     "a": 2,
+     "ex": "Đồ nội thất ngoài trời được thiết kế để chịu được gió mạnh và mưa lớn, nên \"withstand\" (chịu được) là đáp án đúng. \"withdraw\" (rút lại), \"withhold\" (giữ lại, từ chối cung cấp) và \"uphold\" (duy trì, ủng hộ) không hợp nghĩa. "
+    },
+    {
+     "q": "Only applicants who ______ for the marketing position will be contacted for a second interview next week.",
+     "opts": [
+      "have shortlisted",
+      "has been shortlisted",
+      "have been shortlisted",
+      "shortlisting"
+     ],
+     "a": 2,
+     "ex": "Ứng viên là đối tượng được chọn vào danh sách rút gọn và \"who\" thay cho danh từ số nhiều \"applicants\", nên cần bị động số nhiều \"have been shortlisted\". \"have shortlisted\" là chủ động, \"has been shortlisted\" sai hòa hợp, \"shortlisting\" không làm động từ chính. "
+    },
+    {
+     "q": "The retirement party for Mr. Drummond was ______ attended, with nearly every employee in the company present.",
+     "opts": [
+      "well",
+      "very",
+      "such",
+      "far"
+     ],
+     "a": 0,
+     "ex": "Cụm cố định \"well attended\" (có đông người tham dự) phù hợp với chi tiết hầu hết nhân viên đều có mặt, nên \"well\" là đáp án đúng. \"very\" không bổ nghĩa trực tiếp cho phân từ \"attended\", còn \"such\" và \"far\" không hợp ngữ pháp ở đây. "
+    },
+    {
+     "q": "The board has promised to communicate ______ with shareholders about the costs of the upcoming expansion.",
+     "opts": [
+      "transparently",
+      "transparent",
+      "transparency",
+      "transparencies"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"communicate\" nên cần một trạng từ, vì vậy \"transparently\" (một cách minh bạch) là đáp án đúng. \"transparent\" là tính từ, còn \"transparency\" và \"transparencies\" là danh từ. "
+    },
+    {
+     "q": "______ its limited budget, the design team produced an impressive interactive display for the trade fair.",
+     "opts": [
+      "Because",
+      "Despite",
+      "Although",
+      "Due to"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống đứng trước cụm danh từ \"its limited budget\" và hai vế mang ý tương phản, nên giới từ \"Despite\" (mặc dù) là đáp án đúng. \"Because\" và \"Although\" là liên từ cần mệnh đề, \"Due to\" (do) chỉ nguyên nhân nên không hợp nghĩa. "
+    },
+    {
+     "q": "A glass ______ was installed between the two desks to give each employee more privacy without blocking natural light.",
+     "opts": [
+      "ventilation",
+      "pavement",
+      "partition",
+      "inscription"
+     ],
+     "a": 2,
+     "ex": "Tấm kính được lắp giữa hai bàn làm việc để tạo sự riêng tư, nên \"partition\" (vách ngăn) là đáp án đúng. \"ventilation\" (sự thông gió), \"pavement\" (vỉa hè) và \"inscription\" (dòng chữ khắc) không phù hợp với ngữ cảnh. "
+    },
+    {
+     "q": "In an effort ______ experienced staff, Duskfield Travel offers flexible work schedules and generous retirement benefits.",
+     "opts": [
+      "retaining",
+      "to retain",
+      "retained",
+      "retain"
+     ],
+     "a": 1,
+     "ex": "Cụm \"in an effort\" được theo sau bởi động từ nguyên mẫu có \"to\" để chỉ mục đích, nên \"to retain\" (để giữ chân) là đáp án đúng. \"retaining\", \"retained\" và \"retain\" không dùng được sau \"in an effort\". "
+    },
+    {
+     "q": "Ms. Chiu thanked the hotel staff for making her company's anniversary banquet such a ______ evening.",
+     "opts": [
+      "obedient",
+      "memorable",
+      "accountable",
+      "deliberate"
+     ],
+     "a": 1,
+     "ex": "Bữa tiệc kỷ niệm được tổ chức chu đáo khiến khách khó quên, nên \"memorable\" (đáng nhớ) là đáp án đúng. \"obedient\" (vâng lời), \"accountable\" (chịu trách nhiệm) và \"deliberate\" (có chủ ý) không dùng để mô tả một buổi tối như vậy. "
+    },
+    {
+     "q": "Visitors may take photographs inside the gallery ______ they do not use a flash or disturb other guests.",
+     "opts": [
+      "even though",
+      "so that",
+      "whereas",
+      "as long as"
+     ],
+     "a": 3,
+     "ex": "Khách được chụp ảnh với điều kiện không dùng đèn flash, nên \"as long as\" (miễn là) là đáp án đúng. \"even though\" (mặc dù) chỉ sự nhượng bộ, \"so that\" (để mà) chỉ mục đích, \"whereas\" (trong khi) chỉ sự đối lập. "
+    },
+    {
+     "q": "To reduce waste, Cobalt Grocers now packs online orders in ______ bags made from recycled paper.",
+     "opts": [
+      "eco-friendly",
+      "well-informed",
+      "short-staffed",
+      "last-minute"
+     ],
+     "a": 0,
+     "ex": "Túi làm từ giấy tái chế giúp giảm rác thải, nên \"eco-friendly\" (thân thiện với môi trường) là đáp án đúng. \"well-informed\" (am hiểu), \"short-staffed\" (thiếu nhân sự) và \"last-minute\" (vào phút chót) không dùng để mô tả túi đựng hàng. "
+    },
+    {
+     "q": "The faulty wiring was discovered during a routine inspection and was ______ repaired by the building's electricians.",
+     "opts": [
+      "narrowly",
+      "promptly",
+      "mutually",
+      "loosely"
+     ],
+     "a": 1,
+     "ex": "Hệ thống dây điện lỗi được phát hiện và sửa chữa ngay sau đó, nên \"promptly\" (nhanh chóng, kịp thời) là đáp án đúng. \"narrowly\" (suýt soát), \"mutually\" (lẫn nhau) và \"loosely\" (lỏng lẻo) không hợp nghĩa khi bổ nghĩa cho \"repaired\". "
+    }
+   ]
+  }
+ ]
+}

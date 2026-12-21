@@ -1,0 +1,346 @@
+{
+ "id": "toeic-ets2027-b02-de09",
+ "title": "TOEIC Part 5 · ETS 2027 Vocab · Bộ 02 – Đề 09",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · ETS 2027 Vocab",
+ "back": "toeic-part5.html?set=ets2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Every new ______ to the magazine published by Dalton Media gets a canvas tote bag as a welcome gift.",
+     "opts": [
+      "subscriber",
+      "subscribe",
+      "subscribed",
+      "subscribing"
+     ],
+     "a": 0,
+     "ex": "Sau từ hạn định \"Every\" và tính từ \"new\" cần một danh từ số ít chỉ người, nên \"subscriber\" (người đăng ký, người đặt mua) là đáp án đúng. \"subscribe\" là động từ, còn \"subscribed\" và \"subscribing\" là các dạng phân từ. "
+    },
+    {
+     "q": "All delivery trucks must finish unloading ______ 9 A.M., when the store opens to customers.",
+     "opts": [
+      "since",
+      "by",
+      "within",
+      "among"
+     ],
+     "a": 1,
+     "ex": "Giới từ \"by\" (trước, chậm nhất là) đi với mốc thời gian làm hạn chót \"9 A.M.\", nên đây là đáp án đúng. \"since\" đi với thì hoàn thành, \"within\" đi với một khoảng thời gian, \"among\" (giữa nhiều đối tượng) không hợp nghĩa. "
+    },
+    {
+     "q": "Mr. Coleman asked a coworker to review the report because ______ wanted a second opinion before submitting it.",
+     "opts": [
+      "him",
+      "he",
+      "his",
+      "himself"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống đứng trước động từ \"wanted\" nên cần một đại từ làm chủ ngữ, vì vậy \"he\" (anh ấy) là đáp án đúng. \"him\" là tân ngữ, \"his\" là tính từ hoặc đại từ sở hữu, \"himself\" là đại từ phản thân. "
+    },
+    {
+     "q": "Customers can ______ check their account balance at any time using our mobile application.",
+     "opts": [
+      "convenient",
+      "convenience",
+      "conveniences",
+      "conveniently"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống đứng trước động từ \"check\" để bổ nghĩa cho nó, nên cần trạng từ \"conveniently\" (một cách thuận tiện). \"convenient\" là tính từ, còn \"convenience\" và \"conveniences\" là danh từ. "
+    },
+    {
+     "q": "The human resources department will ______ a mentoring program that pairs new hires with experienced coworkers.",
+     "opts": [
+      "comply",
+      "resign",
+      "initiate",
+      "interfere"
+     ],
+     "a": 2,
+     "ex": "Phòng nhân sự sẽ bắt đầu một chương trình kèm cặp mới, nên \"initiate\" (khởi xướng, bắt đầu) là đáp án đúng. \"comply\" (tuân thủ), \"resign\" (từ chức) và \"interfere\" (can thiệp) là nội động từ, không đi trực tiếp với tân ngữ \"a mentoring program\". "
+    },
+    {
+     "q": "Ms. Delaney ______ the company's European sales team since she joined Cortland Foods in 2019.",
+     "opts": [
+      "has led",
+      "leads",
+      "will lead",
+      "led"
+     ],
+     "a": 0,
+     "ex": "Mệnh đề \"since she joined ... in 2019\" cho thấy hành động bắt đầu trong quá khứ và kéo dài đến hiện tại, nên cần thì hiện tại hoàn thành \"has led\" (đã dẫn dắt). \"leads\", \"will lead\" và \"led\" không đi với \"since\" trong câu này. "
+    },
+    {
+     "q": "The tour will be led by a ______ guide who has been showing visitors around the city for over twenty years.",
+     "opts": [
+      "perishable",
+      "seasoned",
+      "vacant",
+      "refundable"
+     ],
+     "a": 1,
+     "ex": "Hướng dẫn viên đã làm việc hơn hai mươi năm nên rất dày dạn kinh nghiệm, vì vậy \"seasoned\" là đáp án đúng. \"perishable\" (dễ hư hỏng), \"vacant\" (bỏ trống) và \"refundable\" (có thể hoàn tiền) không dùng để mô tả một người. "
+    },
+    {
+     "q": "The ______ of the new expense reporting system will begin in March after all staff have been trained.",
+     "opts": [
+      "implement",
+      "implemented",
+      "implements",
+      "implementation"
+     ],
+     "a": 3,
+     "ex": "Sau mạo từ \"The\" và trước giới từ \"of\" cần một danh từ, nên \"implementation\" (việc triển khai, thực hiện) là đáp án đúng. \"implement\" và \"implements\" là động từ (thực hiện), \"implemented\" là quá khứ phân từ. "
+    },
+    {
+     "q": "Ms. Carlisle will review the applications ______ Mr. Dalby schedules interviews with the top candidates.",
+     "opts": [
+      "unless",
+      "although",
+      "so",
+      "while"
+     ],
+     "a": 3,
+     "ex": "Hai việc (xem xét hồ sơ và lên lịch phỏng vấn) diễn ra cùng lúc, nên \"while\" (trong khi) là đáp án đúng. \"unless\" (trừ khi) chỉ điều kiện, \"although\" (mặc dù) chỉ sự nhượng bộ, \"so\" (vì vậy) chỉ kết quả, đều không hợp nghĩa. "
+    },
+    {
+     "q": "Seats on the express train recline, and ______ seat has a built-in power outlet for charging devices.",
+     "opts": [
+      "all",
+      "every",
+      "many",
+      "few"
+     ],
+     "a": 1,
+     "ex": "Danh từ \"seat\" là số ít và động từ \"has\" chia số ít, nên \"every\" (mọi) là đáp án đúng. \"all\", \"many\" và \"few\" đều phải đi với danh từ đếm được số nhiều. "
+    },
+    {
+     "q": "The new office chairs are ______ designed to support good posture during long working hours.",
+     "opts": [
+      "ergonomic",
+      "ergonomics",
+      "ergonomist",
+      "ergonomically"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống nằm giữa \"are\" và phân từ \"designed\" nên cần một trạng từ, vì vậy \"ergonomically\" (theo công thái học) là đáp án đúng. \"ergonomic\" là tính từ, \"ergonomics\" là danh từ (môn công thái học), \"ergonomist\" là danh từ chỉ người. "
+    },
+    {
+     "q": "Part of the company's profits is placed in a special ______ to pay for employee training programs.",
+     "opts": [
+      "expenditure",
+      "fare",
+      "fund",
+      "response"
+     ],
+     "a": 2,
+     "ex": "Một phần lợi nhuận được đưa vào một quỹ riêng để chi trả cho đào tạo, nên \"fund\" (quỹ) là đáp án đúng. \"expenditure\" (khoản chi tiêu), \"fare\" (giá vé) và \"response\" (phản hồi) không phải là nơi để \"placed in\" tiền. "
+    },
+    {
+     "q": "The quarterly report will appear on the company website ______ the annual shareholders' meeting.",
+     "opts": [
+      "prior to",
+      "according to",
+      "instead of",
+      "regardless of"
+     ],
+     "a": 0,
+     "ex": "Báo cáo sẽ được đăng lên trang web trước cuộc họp cổ đông, nên \"prior to\" (trước) là đáp án đúng. \"according to\" (theo như), \"instead of\" (thay vì) và \"regardless of\" (bất kể) không hợp nghĩa trong câu. "
+    },
+    {
+     "q": "Visitors must park only in ______ areas marked with blue signs near the warehouse entrance.",
+     "opts": [
+      "designating",
+      "designate",
+      "designation",
+      "designated"
+     ],
+     "a": 3,
+     "ex": "Khu vực đỗ xe được chỉ định (bị tác động), nên cần quá khứ phân từ \"designated\" (được chỉ định) để bổ nghĩa cho \"areas\". \"designating\" mang nghĩa chủ động, \"designate\" là động từ nguyên mẫu, \"designation\" là danh từ. "
+    },
+    {
+     "q": "Every pair of our work boots is crafted from ______ materials that can handle years of use on construction sites.",
+     "opts": [
+      "durably",
+      "durability",
+      "durable",
+      "durableness"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống đứng trước danh từ \"materials\" nên cần một tính từ, vì vậy \"durable\" (bền) là đáp án đúng. \"durably\" là trạng từ, còn \"durability\" và \"durableness\" là danh từ (độ bền). "
+    },
+    {
+     "q": "Response times have improved ______ since the company hired three additional support representatives.",
+     "opts": [
+      "dramatically",
+      "punctually",
+      "mutually",
+      "previously"
+     ],
+     "a": 0,
+     "ex": "Thời gian phản hồi được cải thiện rõ rệt sau khi tuyển thêm nhân viên, nên \"dramatically\" (đáng kể, mạnh mẽ) là đáp án đúng. \"punctually\" (đúng giờ), \"mutually\" (lẫn nhau) và \"previously\" (trước đây) không hợp nghĩa với \"have improved ... since\". "
+    },
+    {
+     "q": "Employees who wish to work from home must obtain approval from ______ supervisors in advance.",
+     "opts": [
+      "they",
+      "them",
+      "their",
+      "theirs"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống đứng trước danh từ \"supervisors\" nên cần tính từ sở hữu \"their\" (của họ). \"they\" là đại từ chủ ngữ, \"them\" là tân ngữ, \"theirs\" là đại từ sở hữu và không đứng trước danh từ. "
+    },
+    {
+     "q": "Tickets for the Dunbar Theater's holiday concert are expected to ______ within days, so we recommend booking early.",
+     "opts": [
+      "break down",
+      "sell out",
+      "hand in",
+      "set off"
+     ],
+     "a": 1,
+     "ex": "Vé được dự đoán sẽ bán hết trong vài ngày nên khách được khuyên đặt sớm, vì vậy \"sell out\" (bán hết) là đáp án đúng. \"break down\" (hỏng), \"hand in\" (nộp) và \"set off\" (khởi hành) không hợp nghĩa. "
+    },
+    {
+     "q": "Many job applicants say that the ______ to work from home is as important to them as salary.",
+     "opts": [
+      "flexible",
+      "flexibility",
+      "flexibly",
+      "flex"
+     ],
+     "a": 1,
+     "ex": "Sau mạo từ \"the\" cần một danh từ làm chủ ngữ cho động từ \"is\", nên \"flexibility\" (sự linh hoạt) là đáp án đúng. \"flexible\" là tính từ, \"flexibly\" là trạng từ, \"flex\" là động từ (uốn cong). "
+    },
+    {
+     "q": "Account holders who withdraw money before the end of the term will ______ a small penalty fee.",
+     "opts": [
+      "invest",
+      "insist",
+      "incur",
+      "inform"
+     ],
+     "a": 2,
+     "ex": "Cụm \"incur a fee/penalty\" nghĩa là phải chịu một khoản phí hoặc tiền phạt, nên \"incur\" (phát sinh, gánh chịu) là đáp án đúng. \"invest\" (đầu tư), \"insist\" (khăng khăng) và \"inform\" (thông báo) không kết hợp với \"a penalty fee\". "
+    },
+    {
+     "q": "By next December, the new distribution center ______, according to the construction company's schedule.",
+     "opts": [
+      "will have completed",
+      "will have been completed",
+      "has been completed",
+      "completes"
+     ],
+     "a": 1,
+     "ex": "Cụm \"By next December\" chỉ mốc tương lai và trung tâm là đối tượng được xây dựng, nên cần bị động tương lai hoàn thành \"will have been completed\". \"will have completed\" là chủ động, \"has been completed\" là hiện tại hoàn thành, \"completes\" là chủ động hiện tại. "
+    },
+    {
+     "q": "Marketing expenditure was ______ increased this year to support the release of three new product lines.",
+     "opts": [
+      "accidentally",
+      "hesitantly",
+      "substantially",
+      "narrowly"
+     ],
+     "a": 2,
+     "ex": "Chi tiêu tiếp thị được tăng mạnh để hỗ trợ ra mắt ba dòng sản phẩm mới, nên \"substantially\" (đáng kể) là đáp án đúng. \"accidentally\" (vô tình), \"hesitantly\" (ngập ngừng) và \"narrowly\" (suýt soát) không phù hợp với một quyết định có chủ đích. "
+    },
+    {
+     "q": "Mr. Crane ______ thanked the warehouse staff for unloading the delayed delivery so quickly.",
+     "opts": [
+      "personally",
+      "personal",
+      "personalize",
+      "personality"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống đứng giữa chủ ngữ và động từ \"thanked\" để bổ nghĩa cho động từ, nên cần trạng từ \"personally\" (đích thân). \"personal\" là tính từ, \"personalize\" là động từ, \"personality\" là danh từ. "
+    },
+    {
+     "q": "Applications for the summer internship must be submitted ______ the online portal rather than by e-mail.",
+     "opts": [
+      "via",
+      "beside",
+      "toward",
+      "onto"
+     ],
+     "a": 0,
+     "ex": "Hồ sơ phải được nộp thông qua cổng trực tuyến chứ không qua e-mail, nên \"via\" (qua, bằng cách) là đáp án đúng. \"beside\" (bên cạnh), \"toward\" (về phía) và \"onto\" (lên trên) không diễn tả phương tiện nộp hồ sơ. "
+    },
+    {
+     "q": "Because the machines are too heavy for standard parcel delivery, they will be shipped as ______ by sea.",
+     "opts": [
+      "revenue",
+      "royalty",
+      "venue",
+      "freight"
+     ],
+     "a": 3,
+     "ex": "Hàng quá nặng nên được vận chuyển dưới dạng hàng hóa chuyên chở bằng đường biển, vì vậy \"freight\" (hàng hóa vận chuyển) là đáp án đúng. \"revenue\" (doanh thu), \"royalty\" (tiền bản quyền) và \"venue\" (địa điểm tổ chức) không hợp nghĩa. "
+    },
+    {
+     "q": "The safety officer reminded all employees ______ the emergency exits with boxes or equipment.",
+     "opts": [
+      "not to block",
+      "no blocking",
+      "not block",
+      "not blocked"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc \"remind somebody (not) to do something\" yêu cầu động từ nguyên mẫu có \"to\", dạng phủ định là \"not to block\" (đừng chặn). \"no blocking\", \"not block\" và \"not blocked\" không đúng cấu trúc sau \"remind somebody\". "
+    },
+    {
+     "q": "The weekend workshop offers practical advice to ______ writers who hope to publish their first novel.",
+     "opts": [
+      "aspiring",
+      "obsolete",
+      "durable",
+      "spacious"
+     ],
+     "a": 0,
+     "ex": "Những người viết mong muốn xuất bản cuốn tiểu thuyết đầu tay là người có hoài bão trở thành nhà văn, nên \"aspiring\" là đáp án đúng. \"obsolete\" (lỗi thời), \"durable\" (bền) và \"spacious\" (rộng rãi) không dùng để mô tả người viết. "
+    },
+    {
+     "q": "______ the old printers are replaced, coworkers in the accounting department will continue to share a single machine.",
+     "opts": [
+      "Because",
+      "Until",
+      "Whether",
+      "So that"
+     ],
+     "a": 1,
+     "ex": "Nhân viên sẽ tiếp tục dùng chung một máy cho đến khi máy in cũ được thay thế, nên \"Until\" (cho đến khi) là đáp án đúng. \"Because\" (bởi vì) chỉ nguyên nhân, \"Whether\" (liệu) thường đi với \"or\", \"So that\" (để mà) chỉ mục đích. "
+    },
+    {
+     "q": "Ms. Dempsey will ______ the role of regional representative when the current manager retires in June.",
+     "opts": [
+      "turn out",
+      "look up",
+      "call off",
+      "take over"
+     ],
+     "a": 3,
+     "ex": "Cụm động từ \"take over\" (tiếp quản) phù hợp với việc đảm nhận vai trò của người sắp nghỉ hưu, nên đây là đáp án đúng. \"turn out\" (hóa ra), \"look up\" (tra cứu) và \"call off\" (hủy bỏ) không hợp nghĩa với \"the role of regional representative\". "
+    },
+    {
+     "q": "The quarterly sales figures are posted online ______ after they are approved by the finance director.",
+     "opts": [
+      "lately",
+      "nearly",
+      "shortly",
+      "briefly"
+     ],
+     "a": 2,
+     "ex": "Cụm \"shortly after\" (ngay sau khi) cho biết số liệu được đăng ngay sau khi được duyệt, nên \"shortly\" là đáp án đúng. \"lately\" (gần đây), \"nearly\" (gần như) và \"briefly\" (ngắn gọn) không kết hợp hợp lý với \"after\" trong câu. "
+    }
+   ]
+  }
+ ]
+}
