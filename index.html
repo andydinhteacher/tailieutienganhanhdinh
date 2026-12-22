@@ -94,12 +94,18 @@
     html[data-theme="dark-blue"] #bdNudge { color: #fcd34d !important; background-color: transparent !important; border-color: #a16207 !important; }
     html[data-theme="dark-blue"] #refreshBtn { background-color: #1c2e59 !important; color: #93c5fd !important; border-color: #324a85 !important; }
     html[data-theme="dark-blue"] #syncBadge { background-color: #18274d !important; color: #93c5fd !important; border-color: #2a3f73 !important; }
+    /* Header tự thu gọn khi cuộn (màn ngang từ 1024px): phần thông tin trôi đi, cuộn xuống ẩn cả thanh lọc, cuộn lên hiện lại */
+    @media (min-width: 1024px) {
+      #siteHeader { top: min(0px, calc(12px - var(--header-info-h, 0px))); transition: transform .22s ease; }
+      #siteHeader.header-hidden { transform: translateY(-100%); }
+    }
+    @media (prefers-reduced-motion: reduce) { #siteHeader { transition: none; } }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen pb-28">
   <!-- Header -->
-  <header class="bg-white border-b border-slate-200 relative lg:sticky lg:top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+  <header id="siteHeader" class="bg-white border-b border-slate-200 relative lg:sticky lg:top-0 z-30">
+    <div id="headerInfo" class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <div>
         <div class="flex items-center gap-2 flex-wrap">
           <h1 class="text-lg sm:text-xl font-bold text-slate-900">Tài liệu Tiếng Anh — Mr. Anh Đinh</h1>
@@ -1148,6 +1154,33 @@
     window.addEventListener("scroll", () => {
       el.scrollTopBtn.classList.toggle("hidden", window.scrollY < 260);
     }, { passive: true });
+
+    // Header: cuộn xuống thì ẩn, cuộn lên thì hiện thanh tìm kiếm + lọc (CSS chỉ áp dụng từ 1024px)
+    (function setupAutoHideHeader() {
+      const header = document.getElementById("siteHeader");
+      const info = document.getElementById("headerInfo");
+      const DOWN = 10, UP = 16; // số px cuộn liên tục trước khi ẩn / hiện, tránh nhấp nháy
+      let lastY = window.scrollY, anchorY = lastY, dir = 0;
+      const show = () => { header.classList.remove("header-hidden"); anchorY = window.scrollY; };
+      const measure = () => header.style.setProperty("--header-info-h", info.offsetHeight + "px");
+      measure();
+      if ("ResizeObserver" in window) new ResizeObserver(measure).observe(info);
+      window.addEventListener("resize", measure);
+      window.addEventListener("scroll", () => {
+        const y = Math.max(0, window.scrollY);
+        if (y === lastY) return;
+        const d = y > lastY ? 1 : -1;
+        if (d !== dir) { dir = d; anchorY = lastY; }
+        lastY = y;
+        // Chỉ ẩn khi đã qua hết chỗ header chiếm trong trang, để không lộ khoảng trống
+        const pastHeader = document.querySelector("main").getBoundingClientRect().top <= 0;
+        if (!pastHeader) header.classList.remove("header-hidden");
+        else if (d > 0 && y - anchorY > DOWN) header.classList.add("header-hidden");
+        else if (d < 0 && anchorY - y > UP) header.classList.remove("header-hidden");
+      }, { passive: true });
+      header.addEventListener("focusin", show);
+      header.addEventListener("input", show);
+    })();
 
     try {
       el.teacherNameInput.value = localStorage.getItem("tlta_teacher_name") || "";
