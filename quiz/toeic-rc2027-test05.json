@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test05",
+ "title": "TOEIC Part 5 · RC 2027 · Test 05",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Ms. Rinaldi attached a map of the campus to ______ message.",
+     "opts": [
+      "hers",
+      "herself",
+      "she",
+      "her"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ \"message\" cần tính từ sở hữu nên dùng \"her\". \"she\" là đại từ chủ ngữ, \"hers\" là đại từ sở hữu đứng một mình, \"herself\" là đại từ phản thân."
+    },
+    {
+     "q": "The school choir washes cars every spring to earn ______ for its annual trip.",
+     "opts": [
+      "funds",
+      "noise",
+      "distance",
+      "weather"
+     ],
+     "a": 0,
+     "ex": "\"earn funds\" nghĩa là kiếm kinh phí, đúng mục đích của việc rửa xe. \"noise\" (tiếng ồn), \"weather\" (thời tiết) và \"distance\" (khoảng cách) không đi với \"earn\"."
+    },
+    {
+     "q": "Each glass is wrapped ______ to prevent damage during shipping.",
+     "opts": [
+      "separation",
+      "separately",
+      "separate",
+      "separateness"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống bổ nghĩa cho động từ bị động \"is wrapped\" nên cần trạng từ \"separately\" (riêng từng cái). \"separate\" là tính từ hoặc động từ, \"separation\" và \"separateness\" là danh từ."
+    },
+    {
+     "q": "Attendance at the art fair has doubled over the ______ three years.",
+     "opts": [
+      "distant",
+      "past",
+      "open",
+      "ready"
+     ],
+     "a": 1,
+     "ex": "\"over the past three years\" nghĩa là trong ba năm qua, đi với hiện tại hoàn thành. \"ready\" (sẵn sàng), \"open\" (mở) và \"distant\" (xa xôi) không tạo thành cụm chỉ thời gian này."
+    },
+    {
+     "q": "Questions about the warranty can be ______ to our customer service department.",
+     "opts": [
+      "inherited",
+      "swallowed",
+      "decorated",
+      "directed"
+     ],
+     "a": 3,
+     "ex": "\"direct questions to\" nghĩa là chuyển câu hỏi đến ai. \"decorated\" (trang trí), \"inherited\" (thừa kế) và \"swallowed\" (nuốt) không đi với \"questions\"."
+    },
+    {
+     "q": "The updated map makes finding a parking space much ______.",
+     "opts": [
+      "simpler",
+      "simple",
+      "simplify",
+      "simplest"
+     ],
+     "a": 0,
+     "ex": "Trước chỗ trống có \"much\", từ nhấn mạnh so sánh hơn, nên dùng \"simpler\". \"simple\" là dạng nguyên cấp, \"simplest\" là so sánh nhất, \"simplify\" là động từ."
+    },
+    {
+     "q": "Please keep the receipt ______ the refund has been processed.",
+     "opts": [
+      "until",
+      "next to",
+      "beside",
+      "among"
+     ],
+     "a": 0,
+     "ex": "Sau chỗ trống là mệnh đề và câu chỉ thời điểm kết thúc hành động giữ hóa đơn nên dùng \"until\" (cho đến khi). \"among\", \"beside\" và \"next to\" là giới từ chỉ vị trí."
+    },
+    {
+     "q": "The new highway provides a faster ______ between the port and the industrial park.",
+     "opts": [
+      "linked",
+      "to link",
+      "link",
+      "linking"
+     ],
+     "a": 2,
+     "ex": "Sau mạo từ \"a\" và tính từ \"faster\" cần danh từ số ít nên dùng \"link\" (đường nối). \"linked\", \"linking\" và \"to link\" là các dạng của động từ."
+    },
+    {
+     "q": "The pharmacy is located ______ the corner of Pine Street and Second Avenue.",
+     "opts": [
+      "into",
+      "through",
+      "of",
+      "at"
+     ],
+     "a": 3,
+     "ex": "\"at the corner of\" nghĩa là ở góc giao của hai con đường. \"into\" (vào trong), \"of\" (của) và \"through\" (xuyên qua) không đi với \"corner\" trong câu này."
+    },
+    {
+     "q": "Fresh flowers are delivered to the hotel lobby ______ morning.",
+     "opts": [
+      "all of",
+      "every",
+      "most",
+      "few"
+     ],
+     "a": 1,
+     "ex": "Trước danh từ số ít \"morning\" ta dùng \"every\" để chỉ tần suất mỗi sáng. \"all of\", \"most\" và \"few\" cần danh từ số nhiều hoặc mạo từ theo sau."
+    },
+    {
+     "q": "Customers who receive a thank-you note are twice as ______ to shop with us again.",
+     "opts": [
+      "kindly",
+      "weekly",
+      "costly",
+      "likely"
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"twice as likely to V\" nghĩa là có khả năng gấp đôi sẽ làm gì. \"kindly\" (tử tế), \"costly\" (tốn kém) và \"weekly\" (hằng tuần) không đi với \"to V\" theo nghĩa này."
+    },
+    {
+     "q": "The board ______ a new treasurer as soon as Mr. Lowell retires in June.",
+     "opts": [
+      "is appointed",
+      "will appoint",
+      "appointing",
+      "had appointed"
+     ],
+     "a": 1,
+     "ex": "Mệnh đề thời gian \"as soon as Mr. Lowell retires\" chỉ tương lai nên mệnh đề chính dùng \"will appoint\". \"appointing\" thiếu trợ động từ, \"is appointed\" là bị động, \"had appointed\" là quá khứ hoàn thành."
+    },
+    {
+     "q": "The Seaview Hotel received a five-star ______ from a well-known travel magazine.",
+     "opts": [
+      "accident",
+      "review",
+      "recipe",
+      "border"
+     ],
+     "a": 1,
+     "ex": "\"a five-star review\" nghĩa là bài đánh giá năm sao, do tạp chí du lịch viết. \"accident\" (tai nạn), \"recipe\" (công thức) và \"border\" (biên giới) không hợp nghĩa."
+    },
+    {
+     "q": "Because no printing company was available, the staff decided to print the posters ______.",
+     "opts": [
+      "their",
+      "theirs",
+      "themselves",
+      "their own"
+     ],
+     "a": 2,
+     "ex": "Chủ ngữ đã đủ và câu nhấn mạnh việc tự làm nên dùng đại từ phản thân \"themselves\". \"their\" và \"their own\" cần danh từ theo sau, \"theirs\" là đại từ sở hữu."
+    },
+    {
+     "q": "The café needs two more employees ______ serve customers during the lunch rush.",
+     "opts": [
+      "for",
+      "to",
+      "at",
+      "by"
+     ],
+     "a": 1,
+     "ex": "Trước động từ nguyên mẫu \"serve\" cần \"to\" để chỉ mục đích. \"for\", \"at\" và \"by\" là giới từ nên phải đi với danh từ hoặc V-ing."
+    },
+    {
+     "q": "If the lamp arrives broken, the store will send a ______ within three days.",
+     "opts": [
+      "substitute",
+      "substituting",
+      "substituted",
+      "to substitute"
+     ],
+     "a": 0,
+     "ex": "Sau mạo từ \"a\" cần danh từ làm tân ngữ nên dùng \"substitute\" (vật thay thế). \"substituting\", \"substituted\" và \"to substitute\" là các dạng của động từ."
+    },
+    {
+     "q": "Ms. Okoro has extensive experience ______ hotel management.",
+     "opts": [
+      "onto",
+      "up",
+      "to",
+      "in"
+     ],
+     "a": 3,
+     "ex": "Cụm \"experience in\" nghĩa là kinh nghiệm trong lĩnh vực nào. \"to\", \"up\" và \"onto\" không đi với \"experience\" theo nghĩa này."
+    },
+    {
+     "q": "Smoking is not permitted ______ the building's main entrance.",
+     "opts": [
+      "near",
+      "not",
+      "while",
+      "because"
+     ],
+     "a": 0,
+     "ex": "Trước cụm danh từ chỉ nơi chốn cần giới từ, nên \"near\" (gần) là đúng. \"not\" là từ phủ định, \"while\" và \"because\" là liên từ cần mệnh đề theo sau."
+    },
+    {
+     "q": "The subway extension opened three months ______ of schedule.",
+     "opts": [
+      "before",
+      "early",
+      "ahead",
+      "soon"
+     ],
+     "a": 2,
+     "ex": "Cụm cố định \"ahead of schedule\" nghĩa là trước thời hạn. \"soon\", \"early\" và \"before\" gần nghĩa nhưng không đi với \"of schedule\"."
+    },
+    {
+     "q": "The travel agency offers a ______ of tours for families with young children.",
+     "opts": [
+      "variety",
+      "vary",
+      "various",
+      "variably"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc \"a variety of + danh từ số nhiều\" nghĩa là nhiều loại khác nhau. \"various\" là tính từ, \"vary\" là động từ, \"variably\" là trạng từ."
+    },
+    {
+     "q": "______ a delay at the airport, the guest speaker arrived an hour late.",
+     "opts": [
+      "For example",
+      "Moreover",
+      "Because",
+      "Owing to"
+     ],
+     "a": 3,
+     "ex": "Sau chỗ trống là cụm danh từ \"a delay at the airport\" nên cần giới từ \"Owing to\" (do, bởi vì). \"Because\" cần mệnh đề, \"Moreover\" và \"For example\" là trạng từ liên kết."
+    },
+    {
+     "q": "Corelli Furniture is known for its ______ designs, which are unlike those of any competitor.",
+     "opts": [
+      "thirsty",
+      "apologetic",
+      "innovative",
+      "overdue"
+     ],
+     "a": 2,
+     "ex": "Thiết kế không giống bất kỳ đối thủ nào là thiết kế \"innovative\" (sáng tạo, đổi mới). \"apologetic\" (hối lỗi), \"overdue\" (quá hạn) và \"thirsty\" (khát) không tả thiết kế."
+    },
+    {
+     "q": "Painters must allow the first coat to dry ______ before applying the second one.",
+     "opts": [
+      "fuller",
+      "fullness",
+      "full",
+      "fully"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"dry\" nên cần trạng từ \"fully\" (hoàn toàn). \"full\" và \"fuller\" là tính từ, \"fullness\" là danh từ."
+    },
+    {
+     "q": "The mayor visited the new hospital on Tuesday, ______ by several members of the city council.",
+     "opts": [
+      "repaired",
+      "joined",
+      "measured",
+      "invented"
+     ],
+     "a": 1,
+     "ex": "Mệnh đề phân từ bị động \"joined by\" nghĩa là có thêm ai đi cùng. \"invented\" (phát minh), \"repaired\" (sửa chữa) và \"measured\" (đo) không hợp với các thành viên hội đồng."
+    },
+    {
+     "q": "______ the opening speech, guests are invited to enjoy coffee and pastries in the garden.",
+     "opts": [
+      "Meanwhile",
+      "Afterward",
+      "After",
+      "Later"
+     ],
+     "a": 2,
+     "ex": "Trước cụm danh từ \"the opening speech\" cần giới từ nên dùng \"After\" (sau). \"Afterward\", \"Later\" và \"Meanwhile\" là trạng từ, không có tân ngữ theo sau."
+    },
+    {
+     "q": "Every Friday, the shift supervisor ______ the work schedule for the following week.",
+     "opts": [
+      "arrives",
+      "consists",
+      "prepares",
+      "swims"
+     ],
+     "a": 2,
+     "ex": "\"prepare the schedule\" nghĩa là chuẩn bị lịch làm việc. \"swims\" (bơi), \"arrives\" (đến) và \"consists\" (bao gồm, cần \"of\") không có tân ngữ trực tiếp là lịch làm việc."
+    },
+    {
+     "q": "______ engineers from twelve countries attended the workshop on bridge safety.",
+     "opts": [
+      "Experiences",
+      "Experienced",
+      "To experience",
+      "Experience"
+     ],
+     "a": 1,
+     "ex": "Trước danh từ \"engineers\" cần tính từ, nên \"Experienced\" (có kinh nghiệm) là đúng. \"Experience\" và \"Experiences\" là danh từ hoặc động từ, \"To experience\" là động từ nguyên mẫu."
+    },
+    {
+     "q": "The cost of heating the warehouse has dropped ______ since the new windows were installed.",
+     "opts": [
+      "considerably",
+      "fluently",
+      "politely",
+      "cheerfully"
+     ],
+     "a": 0,
+     "ex": "Trạng từ bổ nghĩa cho \"dropped\" cần chỉ mức độ nên dùng \"considerably\" (đáng kể). \"politely\" (lịch sự), \"cheerfully\" (vui vẻ) và \"fluently\" (lưu loát) tả hành động của người."
+    },
+    {
+     "q": "The lack of clear road signs ______ driving in the old part of the city.",
+     "opts": [
+      "complication",
+      "complicated by",
+      "complicates",
+      "complicating"
+     ],
+     "a": 2,
+     "ex": "Chủ ngữ là \"The lack\" (số ít) và câu chưa có động từ chính nên dùng \"complicates\". \"complicating\" không làm động từ chính, \"complicated by\" sai nghĩa chủ động, \"complication\" là danh từ."
+    },
+    {
+     "q": "New drivers must pass a ______ of road tests before they can operate a city bus.",
+     "opts": [
+      "series",
+      "favor",
+      "climate",
+      "height"
+     ],
+     "a": 0,
+     "ex": "Cụm \"a series of + danh từ số nhiều\" nghĩa là một loạt. \"height\" (chiều cao), \"favor\" (ân huệ) và \"climate\" (khí hậu) không kết hợp với \"road tests\"."
+    }
+   ]
+  }
+ ]
+}

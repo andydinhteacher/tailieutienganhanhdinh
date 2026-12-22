@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test10",
+ "title": "TOEIC Part 5 · RC 2027 · Test 10",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "One ______ of the new schedule is that employees can avoid heavy traffic.",
+     "opts": [
+      "advantageous",
+      "advantage",
+      "advantaged",
+      "advantageously"
+     ],
+     "a": 1,
+     "ex": "Giữa \"One\" và \"of\" cần danh từ số ít nên dùng \"advantage\" (lợi ích). \"advantageous\" và \"advantaged\" là tính từ, \"advantageously\" là trạng từ."
+    },
+    {
+     "q": "Ms. Ueland was allowed to work alone ______ she had passed the safety test.",
+     "opts": [
+      "then",
+      "once",
+      "whether",
+      "nor"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống nối mệnh đề chỉ thời điểm hoàn thành điều kiện nên dùng \"once\" (sau khi, một khi). \"nor\" cần ý phủ định trước, \"whether\" nghĩa là liệu, \"then\" là trạng từ."
+    },
+    {
+     "q": "The town is ______ seeking volunteers to help plant trees along the river.",
+     "opts": [
+      "current",
+      "currency",
+      "currently",
+      "currents"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống nằm giữa \"is\" và \"seeking\" nên cần trạng từ \"currently\" (hiện tại). \"current\" là tính từ, \"currency\" (tiền tệ) và \"currents\" (dòng chảy) là danh từ."
+    },
+    {
+     "q": "Late registration is ______ only if there are seats left in the class.",
+     "opts": [
+      "permitted",
+      "permitting",
+      "permission",
+      "permit"
+     ],
+     "a": 0,
+     "ex": "Sau \"is\" cần phân từ mang nghĩa bị động: được cho phép, nên dùng \"permitted\". \"permit\" là động từ hoặc danh từ chỉ giấy phép, \"permitting\" mang nghĩa chủ động, \"permission\" là danh từ."
+    },
+    {
+     "q": "New subscribers can enjoy a ______ one-month membership before paying the regular fee.",
+     "opts": [
+      "crowded",
+      "stubborn",
+      "complimentary",
+      "medical"
+     ],
+     "a": 2,
+     "ex": "Được dùng một tháng trước khi trả phí nghĩa là gói \"complimentary\" (miễn phí). \"crowded\" (đông đúc), \"stubborn\" (bướng bỉnh) và \"medical\" (thuộc y tế) không hợp nghĩa."
+    },
+    {
+     "q": "Because the brochures contained an error, ______ had to be printed again.",
+     "opts": [
+      "themselves",
+      "they",
+      "their",
+      "them"
+     ],
+     "a": 1,
+     "ex": "Trước động từ \"had\" cần đại từ chủ ngữ thay cho \"the brochures\" nên dùng \"they\". \"them\" là tân ngữ, \"their\" cần danh từ theo sau, \"themselves\" là đại từ phản thân."
+    },
+    {
+     "q": "The research team ______ a method for making stronger glass at a lower cost.",
+     "opts": [
+      "have been discovered",
+      "discovering",
+      "to discover",
+      "discovered"
+     ],
+     "a": 3,
+     "ex": "Câu cần động từ chính ở thể chủ động nên dùng \"discovered\" (đã tìm ra). \"discovering\" và \"to discover\" không làm động từ chính, \"have been discovered\" là bị động nên không có tân ngữ."
+    },
+    {
+     "q": "The price of fresh fish ______ according to the season.",
+     "opts": [
+      "listens",
+      "borrows",
+      "changes",
+      "invites"
+     ],
+     "a": 2,
+     "ex": "\"changes according to the season\" nghĩa là thay đổi theo mùa, hợp với giá cá tươi. \"listens\" (lắng nghe), \"invites\" (mời) và \"borrows\" (mượn) không hợp với chủ ngữ \"price\"."
+    },
+    {
+     "q": "The store hired a security guard ______ prevent theft during the holiday season.",
+     "opts": [
+      "in order to",
+      "in case of",
+      "as long as",
+      "because of"
+     ],
+     "a": 0,
+     "ex": "Trước động từ nguyên mẫu \"prevent\" cần cụm chỉ mục đích \"in order to\" (để). \"because of\" và \"in case of\" đi với danh từ, \"as long as\" cần mệnh đề theo sau."
+    },
+    {
+     "q": "The line at the post office moved ______, but every customer was served before closing time.",
+     "opts": [
+      "steadied",
+      "steadiness",
+      "steadily",
+      "steady"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"moved\" nên cần trạng từ \"steadily\" (đều đặn). \"steady\" là tính từ, \"steadiness\" là danh từ, \"steadied\" là động từ quá khứ."
+    },
+    {
+     "q": "Children are not allowed on the boat ______ a life jacket.",
+     "opts": [
+      "inside of",
+      "during",
+      "toward",
+      "without"
+     ],
+     "a": 3,
+     "ex": "Trẻ em không được lên thuyền nếu không có áo phao nên dùng \"without\" (không có). \"during\" (trong suốt), \"toward\" (về phía) và \"inside of\" (bên trong) không hợp nghĩa."
+    },
+    {
+     "q": "The bank adopted ______ measures to protect its customers from online fraud.",
+     "opts": [
+      "protective",
+      "protector",
+      "protect",
+      "protectively"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"measures\" cần tính từ, nên \"protective\" (mang tính bảo vệ) là đúng. \"protect\" là động từ, \"protector\" là danh từ, \"protectively\" là trạng từ."
+    },
+    {
+     "q": "The street festival was a success ______ the limited parking in the area.",
+     "opts": [
+      "so that",
+      "even though",
+      "provided that",
+      "notwithstanding"
+     ],
+     "a": 3,
+     "ex": "Sau chỗ trống là cụm danh từ và ý tương phản nên cần giới từ \"notwithstanding\" (bất chấp). \"even though\", \"so that\" và \"provided that\" là liên từ, cần mệnh đề theo sau."
+    },
+    {
+     "q": "Ms. Achterberg is known for her ______ window displays, which attract many shoppers.",
+     "opts": [
+      "imaginatively",
+      "imaginative",
+      "imagination",
+      "imagine"
+     ],
+     "a": 1,
+     "ex": "Trước cụm danh từ \"window displays\" cần tính từ, nên \"imaginative\" (giàu sáng tạo) là đúng. \"imagine\" là động từ, \"imagination\" là danh từ, \"imaginatively\" là trạng từ."
+    },
+    {
+     "q": "After the training period, new employees are expected to work ______, with little supervision.",
+     "opts": [
+      "doubtfully",
+      "independently",
+      "previously",
+      "accidentally"
+     ],
+     "a": 1,
+     "ex": "Cụm \"with little supervision\" (ít giám sát) giải thích cho \"independently\" (độc lập). \"accidentally\" (vô tình), \"previously\" (trước đây) và \"doubtfully\" (nghi ngờ) không hợp nghĩa."
+    },
+    {
+     "q": "The gift shop is open every day ______ Tuesday.",
+     "opts": [
+      "yet",
+      "unless",
+      "among",
+      "except"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ chỉ ngày cần giới từ mang nghĩa loại trừ nên dùng \"except\" (ngoại trừ). \"unless\" cần mệnh đề, \"yet\" là liên từ hoặc trạng từ, \"among\" nghĩa là trong số."
+    },
+    {
+     "q": "The restaurant's new menu will be available ______, so check our Web site for updates.",
+     "opts": [
+      "very",
+      "ever",
+      "ago",
+      "soon"
+     ],
+     "a": 3,
+     "ex": "Mệnh đề ở tương lai \"will be available\" đi với \"soon\" (sớm, chẳng bao lâu nữa). \"ago\" dùng cho quá khứ, \"very\" cần tính từ theo sau, \"ever\" không hợp trong câu khẳng định này."
+    },
+    {
+     "q": "The charity run ______ expect more than five hundred participants this year.",
+     "opts": [
+      "coordinated",
+      "coordinating",
+      "coordinators",
+      "coordinates"
+     ],
+     "a": 2,
+     "ex": "Động từ \"expect\" ở số nhiều nên chủ ngữ là danh từ chỉ người số nhiều \"coordinators\" (những người điều phối). \"coordinates\" ở đây là động từ, \"coordinated\" và \"coordinating\" là phân từ."
+    },
+    {
+     "q": "Each team leader is ______ to submit a progress report every Friday.",
+     "opts": [
+      "repeated",
+      "required",
+      "arrived",
+      "enjoyed"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"be required to V\" nghĩa là phải làm gì theo quy định. \"enjoyed\" (thích), \"arrived\" (đến) và \"repeated\" (lặp lại) không đi với mẫu này."
+    },
+    {
+     "q": "The clients have not told us ______ of the three logo designs they prefer.",
+     "opts": [
+      "which",
+      "whether",
+      "ones",
+      "whose"
+     ],
+     "a": 0,
+     "ex": "\"which of + danh từ số nhiều\" dùng để hỏi lựa chọn trong một nhóm đã biết. \"whose\" hỏi sự sở hữu, \"whether\" nghĩa là liệu, \"ones\" không mở đầu mệnh đề."
+    },
+    {
+     "q": "______ mailing the contract, make sure that every page has been signed.",
+     "opts": [
+      "Among",
+      "Near",
+      "Before",
+      "Until"
+     ],
+     "a": 2,
+     "ex": "\"Before + V-ing\" nghĩa là trước khi làm gì, hợp với việc kiểm tra chữ ký. \"Near\" (gần) và \"Among\" (trong số) chỉ vị trí, \"Until\" không hợp nghĩa câu."
+    },
+    {
+     "q": "If there is ______ you do not understand in the lease, please ask the property manager.",
+     "opts": [
+      "anything",
+      "neither",
+      "each",
+      "itself"
+     ],
+     "a": 0,
+     "ex": "Trong mệnh đề điều kiện \"If there is\", đại từ bất định \"anything\" nghĩa là bất cứ điều gì. \"neither\" và \"each\" cần nhóm đối tượng đã biết, \"itself\" là đại từ phản thân."
+    },
+    {
+     "q": "The course teaches several practical skills, ______ budgeting, cooking, and basic home repair.",
+     "opts": [
+      "such as",
+      "up to",
+      "as though",
+      "along"
+     ],
+     "a": 0,
+     "ex": "Phần sau liệt kê ví dụ cho \"practical skills\" nên dùng \"such as\" (chẳng hạn như). \"along\" (dọc theo), \"as though\" (như thể) và \"up to\" (lên đến) không dùng để nêu ví dụ."
+    },
+    {
+     "q": "The museum will use the donation ______ its collection of ancient coins.",
+     "opts": [
+      "expanded",
+      "to expand",
+      "expands",
+      "has expanded"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"use something to V\" chỉ mục đích nên dùng \"to expand\" (để mở rộng). \"expands\", \"has expanded\" và \"expanded\" là động từ chia thì, không đứng ở vị trí này."
+    },
+    {
+     "q": "A green light on the printer will ______ that your document is ready.",
+     "opts": [
+      "indicate",
+      "apologize",
+      "borrow",
+      "compete"
+     ],
+     "a": 0,
+     "ex": "\"indicate that\" nghĩa là báo hiệu, cho biết rằng. \"borrow\" (mượn), \"compete\" (cạnh tranh) và \"apologize\" (xin lỗi) không đi với mệnh đề \"that\" trong câu này."
+    },
+    {
+     "q": "The interview questions are designed to test an applicant's ______ for a leadership role.",
+     "opts": [
+      "neighborhood",
+      "suitability",
+      "luggage",
+      "temperature"
+     ],
+     "a": 1,
+     "ex": "\"suitability for\" nghĩa là sự phù hợp với một vị trí. \"temperature\" (nhiệt độ), \"neighborhood\" (khu phố) và \"luggage\" (hành lý) không hợp nghĩa."
+    },
+    {
+     "q": "The consultant ______ that the shop stay open later on weekends.",
+     "opts": [
+      "reminded",
+      "believed in",
+      "suggested",
+      "convinced"
+     ],
+     "a": 2,
+     "ex": "Động từ \"stay\" ở nguyên mẫu cho thấy cấu trúc \"suggest that + S + V nguyên mẫu\" (đề nghị rằng). \"reminded\" và \"convinced\" cần tân ngữ chỉ người, \"believed in\" đi với danh từ."
+    },
+    {
+     "q": "Please report any damage ______ occurs while the furniture is being moved.",
+     "opts": [
+      "that",
+      "these",
+      "when",
+      "it"
+     ],
+     "a": 0,
+     "ex": "Đại từ quan hệ thay cho \"damage\" và làm chủ ngữ của \"occurs\" nên dùng \"that\". \"when\" không làm chủ ngữ, \"it\" và \"these\" không nối được mệnh đề."
+    },
+    {
+     "q": "The mayor announced a new recycling ______ that will begin in all schools this fall.",
+     "opts": [
+      "speaker",
+      "citizen",
+      "resident",
+      "program"
+     ],
+     "a": 3,
+     "ex": "Thứ được công bố và sẽ bắt đầu ở các trường là \"program\" (chương trình). \"citizen\" (công dân), \"speaker\" (diễn giả) và \"resident\" (cư dân) đều chỉ người."
+    },
+    {
+     "q": "During construction, the north gate will be ______ to delivery trucks, so drivers should use the south gate.",
+     "opts": [
+      "inexperienced",
+      "impatient",
+      "unfamiliar",
+      "inaccessible"
+     ],
+     "a": 3,
+     "ex": "Tài xế phải dùng cổng nam vì cổng bắc \"inaccessible\" (không thể vào được). \"unfamiliar\" (không quen), \"impatient\" (mất kiên nhẫn) và \"inexperienced\" (thiếu kinh nghiệm) không hợp nghĩa."
+    }
+   ]
+  }
+ ]
+}

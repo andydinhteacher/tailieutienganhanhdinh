@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test03",
+ "title": "TOEIC Part 5 · RC 2027 · Test 03",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Pinegrove soaps are made with ______ ingredients such as olive oil and honey.",
+     "opts": [
+      "nervous",
+      "organic",
+      "frequent",
+      "polite"
+     ],
+     "a": 1,
+     "ex": "Dầu ô liu và mật ong là nguyên liệu \"organic\" (hữu cơ). \"nervous\" (lo lắng) và \"polite\" (lịch sự) tả người, \"frequent\" (thường xuyên) tả tần suất."
+    },
+    {
+     "q": "Since January, the charity has ______ more than ten thousand meals to local families.",
+     "opts": [
+      "delivered",
+      "delivery",
+      "delivering",
+      "delivers"
+     ],
+     "a": 0,
+     "ex": "Sau \"has\" cần quá khứ phân từ để tạo thì hiện tại hoàn thành, nên dùng \"delivered\". \"delivers\" là hiện tại đơn, \"delivery\" là danh từ, \"delivering\" không đứng ngay sau \"has\"."
+    },
+    {
+     "q": "Guests say that the seats in the renovated theater are ______ and roomy.",
+     "opts": [
+      "support",
+      "supportive",
+      "supporter",
+      "supportively"
+     ],
+     "a": 1,
+     "ex": "Sau \"are\" và song song với tính từ \"roomy\" cần một tính từ, nên \"supportive\" (nâng đỡ tốt) là đúng. \"support\" là động từ hoặc danh từ, \"supportively\" là trạng từ, \"supporter\" là danh từ chỉ người."
+    },
+    {
+     "q": "The restaurant is currently ______ applications for two evening server positions.",
+     "opts": [
+      "accepting",
+      "escaping",
+      "boiling",
+      "wearing"
+     ],
+     "a": 0,
+     "ex": "\"accept applications\" nghĩa là nhận hồ sơ xin việc. \"boiling\" (đun sôi), \"wearing\" (mặc) và \"escaping\" (trốn thoát) không đi với \"applications\"."
+    },
+    {
+     "q": "Ms. Haddad ______ reviews every contract herself before it is signed.",
+     "opts": [
+      "typify",
+      "typical",
+      "typically",
+      "type"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống đứng giữa chủ ngữ và động từ \"reviews\" nên cần trạng từ \"typically\" (thường thường). \"typical\" là tính từ, \"typify\" là động từ, \"type\" là danh từ hoặc động từ."
+    },
+    {
+     "q": "______ your seat early to enjoy the best view of the evening concert.",
+     "opts": [
+      "To be booked",
+      "Booking",
+      "Booked",
+      "Book"
+     ],
+     "a": 3,
+     "ex": "Câu mệnh lệnh khuyên khách nên bắt đầu bằng động từ nguyên mẫu \"Book\" (hãy đặt). \"Booking\" và \"Booked\" không tạo thành câu mệnh lệnh, \"To be booked\" là bị động và không có mệnh đề chính."
+    },
+    {
+     "q": "Dr. Farrow designed a bandage ______ changes color when it needs to be replaced.",
+     "opts": [
+      "so",
+      "where",
+      "whom",
+      "that"
+     ],
+     "a": 3,
+     "ex": "Đại từ quan hệ thay cho \"a bandage\" và làm chủ ngữ của \"changes\" nên dùng \"that\". \"where\" chỉ nơi chốn, \"whom\" chỉ người và làm tân ngữ, còn \"so\" chỉ kết quả nên không hợp nghĩa."
+    },
+    {
+     "q": "All interns are invited to participate ______ the monthly strategy meeting.",
+     "opts": [
+      "up",
+      "in",
+      "at",
+      "of"
+     ],
+     "a": 1,
+     "ex": "Cụm cố định \"participate in\" nghĩa là tham gia vào. \"at\", \"of\" và \"up\" không đi với \"participate\"."
+    },
+    {
+     "q": "The hikers were rewarded with an ______ view of the valley.",
+     "opts": [
+      "except",
+      "exception",
+      "exceptional",
+      "exceptionally"
+     ],
+     "a": 2,
+     "ex": "Giữa mạo từ \"an\" và danh từ \"view\" cần tính từ, nên \"exceptional\" (tuyệt vời, hiếm có) là đúng. \"exception\" là danh từ, \"exceptionally\" là trạng từ, \"except\" là giới từ."
+    },
+    {
+     "q": "Expense reports must be turned in ______ the last day of the month.",
+     "opts": [
+      "by",
+      "onto",
+      "among",
+      "since"
+     ],
+     "a": 0,
+     "ex": "\"by\" chỉ hạn chót: nộp trước hoặc đúng ngày cuối tháng. \"among\" (trong số), \"since\" (kể từ) và \"onto\" (lên trên) không diễn tả hạn nộp."
+    },
+    {
+     "q": "Before the tour begins, the guide will ______ explain the rules of the factory.",
+     "opts": [
+      "quick",
+      "quickly",
+      "quickness",
+      "quicken"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống nằm giữa \"will\" và động từ \"explain\" nên cần trạng từ \"quickly\" (nhanh chóng). \"quick\" là tính từ, \"quickness\" là danh từ, \"quicken\" là động từ."
+    },
+    {
+     "q": "If the alarm sounds, please leave the building ______.",
+     "opts": [
+      "formerly",
+      "annually",
+      "mutually",
+      "calmly"
+     ],
+     "a": 3,
+     "ex": "Khi có báo động, mọi người nên rời tòa nhà một cách \"calmly\" (bình tĩnh). \"formerly\" (trước đây), \"mutually\" (lẫn nhau) và \"annually\" (hằng năm) không hợp nghĩa."
+    },
+    {
+     "q": "Helena Brandt worked as a ______ on several award-winning documentaries.",
+     "opts": [
+      "photograph",
+      "photographer",
+      "photographic",
+      "photographed"
+     ],
+     "a": 1,
+     "ex": "Sau \"worked as a\" cần danh từ chỉ nghề nghiệp nên dùng \"photographer\" (nhiếp ảnh gia). \"photograph\" là bức ảnh, \"photographic\" là tính từ, \"photographed\" là động từ quá khứ."
+    },
+    {
+     "q": "The staff of Lakeview Bakery were ______ to learn that their shop had won a tourism award.",
+     "opts": [
+      "narrow",
+      "hollow",
+      "delighted",
+      "portable"
+     ],
+     "a": 2,
+     "ex": "Biết tin tiệm đoạt giải thì nhân viên \"delighted\" (vui mừng). \"hollow\" (rỗng), \"portable\" (dễ mang theo) và \"narrow\" (hẹp) không tả cảm xúc trong trường hợp này."
+    },
+    {
+     "q": "Speak with a financial ______ before making any large investment.",
+     "opts": [
+      "history",
+      "season",
+      "adviser",
+      "building"
+     ],
+     "a": 2,
+     "ex": "Người cần gặp để hỏi ý kiến trước khi đầu tư là \"financial adviser\" (cố vấn tài chính). \"building\" (tòa nhà), \"history\" (lịch sử) và \"season\" (mùa) không phải đối tượng để trò chuyện."
+    },
+    {
+     "q": "The bakery decided to expand ______ menu after receiving many customer requests.",
+     "opts": [
+      "itself",
+      "its",
+      "it",
+      "they"
+     ],
+     "a": 1,
+     "ex": "Trước danh từ \"menu\" cần tính từ sở hữu thay cho \"The bakery\" nên dùng \"its\". \"it\" và \"they\" là đại từ nhân xưng, \"itself\" là đại từ phản thân."
+    },
+    {
+     "q": "Customers can now order fresh vegetables ______ from nearby farms.",
+     "opts": [
+      "directly",
+      "barely",
+      "deeply",
+      "loosely"
+     ],
+     "a": 0,
+     "ex": "\"order directly from\" nghĩa là đặt hàng trực tiếp từ nơi cung cấp. \"loosely\" (lỏng lẻo), \"barely\" (hầu như không) và \"deeply\" (sâu sắc) không hợp nghĩa."
+    },
+    {
+     "q": "The ______ author will sign copies of her new novel at the downtown store.",
+     "opts": [
+      "admiration",
+      "admirably",
+      "admires",
+      "admired"
+     ],
+     "a": 3,
+     "ex": "Giữa mạo từ \"The\" và danh từ \"author\" cần tính từ, nên \"admired\" (được ngưỡng mộ) là đúng. \"admires\" là động từ, \"admiration\" là danh từ, \"admirably\" là trạng từ."
+    },
+    {
+     "q": "Upon ______ of your deposit, the agency will reserve your apartment.",
+     "opts": [
+      "receipt",
+      "received",
+      "receive",
+      "receives"
+     ],
+     "a": 0,
+     "ex": "Sau giới từ \"Upon\" và trước \"of\" cần danh từ nên dùng \"receipt\" (việc nhận được). \"receive\" và \"receives\" là động từ, \"received\" là quá khứ hoặc phân từ."
+    },
+    {
+     "q": "______, the shop closes at 6:00 P.M., but it will stay open later during the festival.",
+     "opts": [
+      "Consequently",
+      "Normally",
+      "Instead",
+      "Likewise"
+     ],
+     "a": 1,
+     "ex": "Vế sau nêu trường hợp ngoại lệ trong lễ hội nên vế đầu là việc \"Normally\" (bình thường). \"Consequently\" (do đó), \"Likewise\" (tương tự) và \"Instead\" (thay vào đó) không hợp mạch câu."
+    },
+    {
+     "q": "Store owners are responsible for keeping ______ sidewalks free of snow.",
+     "opts": [
+      "their",
+      "themselves",
+      "they",
+      "them"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"sidewalks\" cần tính từ sở hữu nên dùng \"their\". \"them\" là tân ngữ, \"they\" là chủ ngữ, \"themselves\" là đại từ phản thân."
+    },
+    {
+     "q": "The workshop is an effective way of ______ communication between departments.",
+     "opts": [
+      "melting",
+      "tasting",
+      "borrowing",
+      "improving"
+     ],
+     "a": 3,
+     "ex": "\"improving communication\" nghĩa là cải thiện giao tiếp, đúng mục đích của buổi hội thảo. \"tasting\" (nếm), \"borrowing\" (mượn) và \"melting\" (làm tan chảy) không đi với \"communication\"."
+    },
+    {
+     "q": "Traffic downtown has decreased ______ the new subway line.",
+     "opts": [
+      "provided that",
+      "in order that",
+      "even though",
+      "thanks to"
+     ],
+     "a": 3,
+     "ex": "Sau chỗ trống là cụm danh từ \"the new subway line\" và chỉ nguyên nhân nên dùng \"thanks to\" (nhờ có). Ba lựa chọn còn lại là liên từ, cần mệnh đề theo sau."
+    },
+    {
+     "q": "Mr. Whitfield checked the figures ______, so no errors were found in the final report.",
+     "opts": [
+      "hungrily",
+      "loudly",
+      "thoroughly",
+      "distantly"
+     ],
+     "a": 2,
+     "ex": "Không có lỗi nào trong báo cáo vì số liệu được kiểm tra \"thoroughly\" (kỹ lưỡng). \"hungrily\" (một cách đói khát), \"distantly\" (xa cách) và \"loudly\" (ầm ĩ) không hợp nghĩa."
+    },
+    {
+     "q": "The apartment complex offers useful ______, including a laundry room and a children's playground.",
+     "opts": [
+      "rumors",
+      "emergencies",
+      "amenities",
+      "obstacles"
+     ],
+     "a": 2,
+     "ex": "Phòng giặt và sân chơi là các \"amenities\" (tiện ích). \"emergencies\" (trường hợp khẩn cấp), \"obstacles\" (trở ngại) và \"rumors\" (tin đồn) không hợp với ví dụ được nêu."
+    },
+    {
+     "q": "The engineers finally found the cause of the ______ noise in the elevator.",
+     "opts": [
+      "troublingly",
+      "troubled by",
+      "troubles",
+      "troublesome"
+     ],
+     "a": 3,
+     "ex": "Giữa \"the\" và danh từ \"noise\" cần tính từ, nên \"troublesome\" (gây phiền toái) là đúng. \"troubles\" là danh từ hoặc động từ, \"troublingly\" là trạng từ, \"troubled by\" cần tân ngữ chỉ tác nhân."
+    },
+    {
+     "q": "Next week, the library will switch ______ a new online catalog system.",
+     "opts": [
+      "to",
+      "at",
+      "by",
+      "of"
+     ],
+     "a": 0,
+     "ex": "Cụm \"switch to\" nghĩa là chuyển sang cái mới. \"at\", \"of\" và \"by\" không kết hợp với \"switch\" theo nghĩa này."
+    },
+    {
+     "q": "The gift shop sells a range of beautifully ______ ceramic bowls.",
+     "opts": [
+      "decorate",
+      "decorators",
+      "decorated",
+      "decoration"
+     ],
+     "a": 2,
+     "ex": "Sau trạng từ \"beautifully\" và trước cụm danh từ cần phân từ làm tính từ, nên dùng \"decorated\" (được trang trí). \"decorate\" là động từ, \"decoration\" và \"decorators\" là danh từ."
+    },
+    {
+     "q": "The winners of the regional sales contest ______ Omar Reyes and two of his teammates from the Dallas branch.",
+     "opts": [
+      "expire",
+      "include",
+      "borrow",
+      "arrive"
+     ],
+     "a": 1,
+     "ex": "Câu liệt kê những người thắng giải nên dùng \"include\" (bao gồm). \"arrive\" (đến) và \"expire\" (hết hạn) không có tân ngữ, \"borrow\" (mượn) không hợp nghĩa."
+    },
+    {
+     "q": "The color of the fabric may vary ______ from the photograph shown on our Web site.",
+     "opts": [
+      "slightly",
+      "eagerly",
+      "patiently",
+      "politely"
+     ],
+     "a": 0,
+     "ex": "Màu vải có thể khác \"slightly\" (đôi chút) so với ảnh. \"patiently\" (kiên nhẫn), \"eagerly\" (háo hức) và \"politely\" (lịch sự) chỉ dùng cho hành động của người."
+    }
+   ]
+  }
+ ]
+}

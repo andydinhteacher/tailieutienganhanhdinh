@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test09",
+ "title": "TOEIC Part 5 · RC 2027 · Test 09",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Ms. Castellano ______ her train this morning, so she joined the meeting by phone.",
+     "opts": [
+      "will miss",
+      "missed",
+      "to miss",
+      "misses"
+     ],
+     "a": 1,
+     "ex": "\"this morning\" cùng động từ \"joined\" cho biết sự việc đã xảy ra nên dùng quá khứ đơn \"missed\". \"misses\" là hiện tại, \"will miss\" là tương lai, \"to miss\" không chia thì."
+    },
+    {
+     "q": "______ the store has changed owners, it still sells the same brands.",
+     "opts": [
+      "Too",
+      "Or",
+      "Both",
+      "Although"
+     ],
+     "a": 3,
+     "ex": "Đổi chủ mà vẫn bán các nhãn hàng cũ là hai ý tương phản nên dùng \"Although\" (mặc dù). \"Or\", \"Both\" và \"Too\" không mở đầu mệnh đề nhượng bộ."
+    },
+    {
+     "q": "The aquarium offers ______ programs that teach children about marine animals.",
+     "opts": [
+      "instructs",
+      "instructionally",
+      "instruct",
+      "instructional"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ \"programs\" cần tính từ, nên \"instructional\" (mang tính giảng dạy) là đúng. \"instruct\" và \"instructs\" là động từ, \"instructionally\" là trạng từ."
+    },
+    {
+     "q": "Please return all rented skis ______ the shop closes at 5:30 P.M.",
+     "opts": [
+      "before",
+      "below",
+      "from",
+      "during"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống nối mệnh đề chỉ thời điểm nên dùng \"before\" (trước khi). \"below\" (bên dưới), \"from\" (từ) và \"during\" (trong suốt) là giới từ nên không đi với mệnh đề."
+    },
+    {
+     "q": "The fire alarms in this building are tested ______ to make sure that they work.",
+     "opts": [
+      "routines",
+      "more routine",
+      "routinely",
+      "routine"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho động từ bị động \"are tested\" nên cần trạng từ \"routinely\" (đều đặn, định kỳ). \"routine\" và \"more routine\" là danh từ hoặc tính từ, \"routines\" là danh từ số nhiều."
+    },
+    {
+     "q": "The hotel manager will meet ______ in the lobby at noon.",
+     "opts": [
+      "they",
+      "them",
+      "their",
+      "themselves"
+     ],
+     "a": 1,
+     "ex": "Sau động từ \"meet\" cần đại từ tân ngữ chỉ người khác với chủ ngữ nên dùng \"them\". \"they\" là chủ ngữ, \"their\" cần danh từ theo sau, \"themselves\" không khớp với chủ ngữ số ít."
+    },
+    {
+     "q": "Payment is due upon ______ of the landscaping work.",
+     "opts": [
+      "completed",
+      "completely",
+      "completes",
+      "completion"
+     ],
+     "a": 3,
+     "ex": "Sau giới từ \"upon\" và trước \"of\" cần danh từ nên dùng \"completion\" (sự hoàn tất). \"completed\" và \"completes\" là dạng động từ, \"completely\" là trạng từ."
+    },
+    {
+     "q": "You cannot return an electronic item ______ the original packaging.",
+     "opts": [
+      "between",
+      "beyond",
+      "without",
+      "toward"
+     ],
+     "a": 2,
+     "ex": "Câu mang nghĩa không trả hàng được nếu không có bao bì gốc nên dùng \"without\" (không có). \"beyond\" (vượt quá), \"toward\" (về phía) và \"between\" (giữa) không hợp nghĩa."
+    },
+    {
+     "q": "Mr. Bakshi ______ a ladder from the maintenance team so that he could change the light bulb.",
+     "opts": [
+      "tasted",
+      "borrowed",
+      "arrived",
+      "argued"
+     ],
+     "a": 1,
+     "ex": "\"borrow something from somebody\" nghĩa là mượn cái gì của ai. \"argued\" (tranh luận) và \"arrived\" (đến) không có tân ngữ này, \"tasted\" (nếm) không hợp với cái thang."
+    },
+    {
+     "q": "The success of the bakery is ______ the result of its excellent location.",
+     "opts": [
+      "chief",
+      "chiefly",
+      "chiefdom",
+      "chiefs"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống bổ nghĩa cho cả cụm \"the result of its excellent location\" nên cần trạng từ \"chiefly\" (chủ yếu). \"chief\", \"chiefs\" và \"chiefdom\" là danh từ hoặc tính từ."
+    },
+    {
+     "q": "Commuters like the new train ______ it is quiet and has free wireless Internet.",
+     "opts": [
+      "because",
+      "despite",
+      "except",
+      "rather"
+     ],
+     "a": 0,
+     "ex": "Mệnh đề sau nêu lý do hành khách thích tàu mới nên dùng \"because\" (bởi vì). \"despite\" và \"except\" là giới từ, \"rather\" là trạng từ."
+    },
+    {
+     "q": "The customer service team is always ______ in answering questions, usually replying within an hour.",
+     "opts": [
+      "quick",
+      "narrow",
+      "empty",
+      "tall"
+     ],
+     "a": 0,
+     "ex": "Trả lời trong vòng một giờ là \"quick\" (nhanh chóng). \"tall\" (cao), \"empty\" (trống) và \"narrow\" (hẹp) không tả cách làm việc của một nhóm."
+    },
+    {
+     "q": "The chef is famous for ______ leftover vegetables to make flavorful soups.",
+     "opts": [
+      "used",
+      "using",
+      "use",
+      "user"
+     ],
+     "a": 1,
+     "ex": "Sau giới từ \"for\" cần V-ing có tân ngữ theo sau nên dùng \"using\". \"use\" và \"used\" không đứng sau giới từ trong cấu trúc này, \"user\" là danh từ chỉ người dùng."
+    },
+    {
+     "q": "Under ______ regulations, restaurants must display their inspection results near the door.",
+     "opts": [
+      "current",
+      "athletic",
+      "thirsty",
+      "sincere"
+     ],
+     "a": 0,
+     "ex": "\"current regulations\" nghĩa là các quy định hiện hành. \"thirsty\" (khát), \"sincere\" (chân thành) và \"athletic\" (khỏe mạnh, thuộc thể thao) không tả quy định."
+    },
+    {
+     "q": "Winning ______ in the photography contest will be displayed at City Hall.",
+     "opts": [
+      "submitting",
+      "submitted",
+      "submissions",
+      "submit"
+     ],
+     "a": 2,
+     "ex": "Chủ ngữ của \"will be displayed\" cần là danh từ nên dùng \"submissions\" (các bài dự thi). \"submit\" và \"submitted\" là động từ hoặc phân từ, \"submitting\" là V-ing."
+    },
+    {
+     "q": "Our technicians are highly ______ to customers' requests for assistance.",
+     "opts": [
+      "attention",
+      "attentively",
+      "attend",
+      "attentive"
+     ],
+     "a": 3,
+     "ex": "Sau trạng từ \"highly\" và động từ \"are\" cần tính từ, và \"attentive to\" nghĩa là chú ý, quan tâm đến. \"attention\" là danh từ, \"attentively\" là trạng từ, \"attend\" là động từ."
+    },
+    {
+     "q": "Drivers should ______ check their mirrors before changing lanes.",
+     "opts": [
+      "ago",
+      "soon",
+      "yet",
+      "always"
+     ],
+     "a": 3,
+     "ex": "Đây là lời khuyên cho thói quen lặp lại nên dùng trạng từ tần suất \"always\" (luôn luôn). \"soon\" (sớm), \"ago\" (cách đây) và \"yet\" (chưa) không hợp vị trí và nghĩa này."
+    },
+    {
+     "q": "The payment page shows a lock symbol when your connection is ______.",
+     "opts": [
+      "secures",
+      "security",
+      "secured",
+      "securely"
+     ],
+     "a": 2,
+     "ex": "Sau động từ \"is\" cần phân từ mang nghĩa bị động nên dùng \"secured\" (được bảo mật). \"security\" là danh từ, \"securely\" là trạng từ, \"secures\" là động từ chia thì."
+    },
+    {
+     "q": "The computer ______ assigns a number to each person who enters the drawing.",
+     "opts": [
+      "politely",
+      "deeply",
+      "loudly",
+      "randomly"
+     ],
+     "a": 3,
+     "ex": "Trong bốc thăm, máy gán số \"randomly\" (ngẫu nhiên). \"politely\" (lịch sự), \"deeply\" (sâu sắc) và \"loudly\" (ầm ĩ) không hợp với cách gán số."
+    },
+    {
+     "q": "The orchestra will begin rehearsals ______ the new concert hall is ready.",
+     "opts": [
+      "prior to",
+      "even so",
+      "as soon as",
+      "in place of"
+     ],
+     "a": 2,
+     "ex": "Sau chỗ trống là mệnh đề chỉ thời điểm nên dùng \"as soon as\" (ngay khi). \"prior to\" và \"in place of\" là giới từ, \"even so\" (dù vậy) là trạng từ."
+    },
+    {
+     "q": "The accountant spent the ______ afternoon looking for a missing invoice.",
+     "opts": [
+      "shallow",
+      "whole",
+      "polite",
+      "equal"
+     ],
+     "a": 1,
+     "ex": "\"the whole afternoon\" nghĩa là cả buổi chiều. \"equal\" (bằng nhau), \"polite\" (lịch sự) và \"shallow\" (nông) không bổ nghĩa cho \"afternoon\"."
+    },
+    {
+     "q": "The swimming pool will remain closed ______ next Thursday because of a broken pump.",
+     "opts": [
+      "besides",
+      "until",
+      "across",
+      "among"
+     ],
+     "a": 1,
+     "ex": "\"remain closed until\" nghĩa là đóng cửa cho đến mốc thời gian nào. \"across\" (ngang qua), \"among\" (trong số) và \"besides\" (ngoài ra) không đi với mốc thời gian này."
+    },
+    {
+     "q": "The training course covers several ______, including time management and public speaking.",
+     "opts": [
+      "subjects",
+      "customers",
+      "vehicles",
+      "buildings"
+     ],
+     "a": 0,
+     "ex": "Quản lý thời gian và nói trước công chúng là các \"subjects\" (chủ đề). \"customers\" (khách hàng), \"buildings\" (tòa nhà) và \"vehicles\" (xe cộ) không hợp với ví dụ được nêu."
+    },
+    {
+     "q": "The Orchard Street Theater ______ plays by local writers since it opened in 1998.",
+     "opts": [
+      "to stage",
+      "is staged",
+      "has been staging",
+      "staging"
+     ],
+     "a": 2,
+     "ex": "Mốc \"since it opened in 1998\" cho biết hành động kéo dài đến hiện tại nên dùng \"has been staging\". \"is staged\" là bị động, \"to stage\" và \"staging\" không làm động từ chính."
+    },
+    {
+     "q": "The city repaved Harbor Road last fall, ______ the narrow sidewalks as well.",
+     "opts": [
+      "tasting",
+      "inviting",
+      "widening",
+      "hiring"
+     ],
+     "a": 2,
+     "ex": "Mệnh đề phân từ bổ sung việc làm thêm với vỉa hè hẹp là \"widening\" (mở rộng). \"tasting\" (nếm), \"hiring\" (thuê người) và \"inviting\" (mời) không hợp với \"sidewalks\"."
+    },
+    {
+     "q": "Customer surveys revealed a sharp ______ in satisfaction after the store extended its hours.",
+     "opts": [
+      "increase",
+      "to increase",
+      "increasingly",
+      "increased"
+     ],
+     "a": 0,
+     "ex": "Sau mạo từ \"a\" và tính từ \"sharp\" cần danh từ nên dùng \"increase\" (sự gia tăng). \"increasingly\" là trạng từ, \"increased\" là phân từ, \"to increase\" là động từ nguyên mẫu."
+    },
+    {
+     "q": "Thanks to strong sales overseas, the company reported higher annual ______ than expected.",
+     "opts": [
+      "profits",
+      "uniforms",
+      "habits",
+      "addresses"
+     ],
+     "a": 0,
+     "ex": "Doanh số mạnh dẫn đến \"profits\" (lợi nhuận) cao hơn dự kiến. \"addresses\" (địa chỉ), \"habits\" (thói quen) và \"uniforms\" (đồng phục) không hợp với báo cáo tài chính."
+    },
+    {
+     "q": "______ passenger on the river cruise receives a printed map and a bottle of water.",
+     "opts": [
+      "Those",
+      "All",
+      "Many",
+      "Each"
+     ],
+     "a": 3,
+     "ex": "Danh từ \"passenger\" và động từ \"receives\" ở số ít nên dùng \"Each\" (mỗi). \"All\", \"Those\" và \"Many\" đi với danh từ số nhiều."
+    },
+    {
+     "q": "A recent study suggests that ______ who walk to work feel less stressed during the day.",
+     "opts": [
+      "them",
+      "those",
+      "this",
+      "whichever"
+     ],
+     "a": 1,
+     "ex": "\"those who + động từ số nhiều\" nghĩa là những người mà. \"them\" là đại từ tân ngữ, \"this\" là số ít, còn \"whichever\" không đứng trước \"who\"."
+    },
+    {
+     "q": "Guests who need ______ to the fitness center after 9:00 P.M. should ask at the front desk.",
+     "opts": [
+      "entry",
+      "weather",
+      "furniture",
+      "opinion"
+     ],
+     "a": 0,
+     "ex": "\"entry to\" nghĩa là quyền vào một nơi, hợp với phòng tập sau giờ. \"weather\" (thời tiết), \"furniture\" (nội thất) và \"opinion\" (ý kiến) không hợp nghĩa."
+    }
+   ]
+  }
+ ]
+}

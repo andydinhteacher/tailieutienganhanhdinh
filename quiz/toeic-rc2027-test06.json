@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test06",
+ "title": "TOEIC Part 5 · RC 2027 · Test 06",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "The rising demand for tea has led Highfield Farms to enlarge ______ greenhouses.",
+     "opts": [
+      "its",
+      "them",
+      "it",
+      "itself"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"greenhouses\" cần tính từ sở hữu thay cho công ty \"Highfield Farms\" nên dùng \"its\". \"it\" và \"them\" là đại từ nhân xưng, \"itself\" là đại từ phản thân."
+    },
+    {
+     "q": "The ______ at the job fair answered questions about careers in nursing.",
+     "opts": [
+      "brochures",
+      "recruiters",
+      "entrances",
+      "counters"
+     ],
+     "a": 1,
+     "ex": "Chủ ngữ của \"answered questions\" phải là người nên dùng \"recruiters\" (nhà tuyển dụng). \"counters\" (quầy), \"brochures\" (tờ quảng cáo) và \"entrances\" (lối vào) là vật hoặc nơi chốn."
+    },
+    {
+     "q": "With the new software, customers can ______ track their orders from any device.",
+     "opts": [
+      "ease",
+      "easy",
+      "easiness",
+      "easily"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống nằm giữa \"can\" và động từ \"track\" nên cần trạng từ \"easily\" (dễ dàng). \"ease\" là danh từ hoặc động từ, \"easy\" là tính từ, \"easiness\" là danh từ."
+    },
+    {
+     "q": "Please turn off your mobile phones ______ the performance.",
+     "opts": [
+      "during",
+      "onto",
+      "above",
+      "between"
+     ],
+     "a": 0,
+     "ex": "\"during the performance\" nghĩa là trong suốt buổi diễn. \"onto\" (lên trên), \"above\" (phía trên) và \"between\" (giữa hai đối tượng) không hợp nghĩa."
+    },
+    {
+     "q": "The travel pillow is a ______ item that folds easily and fits in any handbag.",
+     "opts": [
+      "practically",
+      "practical",
+      "practice",
+      "practicality"
+     ],
+     "a": 1,
+     "ex": "Giữa mạo từ \"a\" và danh từ \"item\" cần tính từ, nên \"practical\" (tiện dụng) là đúng. \"practice\" và \"practicality\" là danh từ, \"practically\" là trạng từ."
+    },
+    {
+     "q": "The library ______ visitors to donate books that they no longer need.",
+     "opts": [
+      "hopes",
+      "arrives",
+      "consists",
+      "invites"
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"invite somebody to V\" nghĩa là mời ai làm gì. \"hopes\" không đi với tân ngữ chỉ người trước \"to V\", \"arrives\" và \"consists\" là nội động từ."
+    },
+    {
+     "q": "All ______ from the bakery are made fresh each morning.",
+     "opts": [
+      "baker",
+      "cakes",
+      "baked",
+      "cake"
+     ],
+     "a": 1,
+     "ex": "Sau \"All\" và trước động từ số nhiều \"are made\" cần danh từ số nhiều nên dùng \"cakes\". \"cake\" và \"baker\" là số ít, \"baked\" là phân từ."
+    },
+    {
+     "q": "Our gym offers a ______ membership that covers only the use of the weight room.",
+     "opts": [
+      "grateful",
+      "sleepy",
+      "muddy",
+      "standard"
+     ],
+     "a": 3,
+     "ex": "Gói chỉ gồm phòng tập tạ là gói \"standard\" (tiêu chuẩn). \"sleepy\" (buồn ngủ), \"muddy\" (lấm bùn) và \"grateful\" (biết ơn) không tả gói thành viên."
+    },
+    {
+     "q": "The two managers compared ______ notes after interviewing the applicant.",
+     "opts": [
+      "themselves",
+      "they",
+      "their",
+      "them"
+     ],
+     "a": 2,
+     "ex": "Trước danh từ \"notes\" cần tính từ sở hữu nên dùng \"their\". \"they\" là chủ ngữ, \"them\" là tân ngữ, \"themselves\" là đại từ phản thân."
+    },
+    {
+     "q": "Attendance at Monday's safety meeting is ______ for all warehouse staff.",
+     "opts": [
+      "required",
+      "distant",
+      "tired",
+      "delicious"
+     ],
+     "a": 0,
+     "ex": "Buổi họp an toàn mà mọi nhân viên kho phải dự là \"required\" (bắt buộc). \"delicious\" (ngon), \"distant\" (xa) và \"tired\" (mệt) không hợp với \"attendance\"."
+    },
+    {
+     "q": "Clara Jensen ______ a small pottery studio with her sister in 2015.",
+     "opts": [
+      "opener",
+      "opened",
+      "opening",
+      "to open"
+     ],
+     "a": 1,
+     "ex": "Câu cần động từ chính ở quá khứ vì có mốc \"in 2015\" nên dùng \"opened\". \"to open\" và \"opening\" không làm động từ chính, \"opener\" là danh từ."
+    },
+    {
+     "q": "The electronics store is holding a special ______ to celebrate its tenth anniversary.",
+     "opts": [
+      "illness",
+      "distance",
+      "sale",
+      "opinion"
+     ],
+     "a": 2,
+     "ex": "\"hold a special sale\" nghĩa là tổ chức đợt giảm giá đặc biệt. \"distance\" (khoảng cách), \"opinion\" (ý kiến) và \"illness\" (bệnh) không hợp nghĩa với \"holding\" trong câu này."
+    },
+    {
+     "q": "The company ______ planned to move its headquarters, but the board changed its mind.",
+     "opts": [
+      "initiate",
+      "initiation",
+      "initially",
+      "initial"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống nằm giữa chủ ngữ và động từ \"planned\" nên cần trạng từ \"initially\" (ban đầu). \"initial\" là tính từ, \"initiate\" là động từ, \"initiation\" là danh từ."
+    },
+    {
+     "q": "The hotel is close to the beach, ______ its room rates are surprisingly low.",
+     "opts": [
+      "nor",
+      "yet",
+      "as",
+      "unless"
+     ],
+     "a": 1,
+     "ex": "Gần biển mà giá phòng thấp là hai ý bất ngờ, trái với mong đợi, nên dùng \"yet\" (thế mà). \"nor\" cần vế trước phủ định, \"as\" chỉ nguyên nhân, \"unless\" chỉ điều kiện phủ định."
+    },
+    {
+     "q": "Before mailing the package, make sure that the address label is ______.",
+     "opts": [
+      "legible",
+      "legibleness",
+      "legibility",
+      "legibly"
+     ],
+     "a": 0,
+     "ex": "Sau động từ \"is\" cần tính từ, nên \"legible\" (dễ đọc, rõ chữ) là đúng. \"legibly\" là trạng từ, \"legibility\" và \"legibleness\" là danh từ."
+    },
+    {
+     "q": "The airline ______ passengers to check in at least two hours before departure.",
+     "opts": [
+      "explains",
+      "advises",
+      "announces",
+      "suggests"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"advise somebody to V\" nghĩa là khuyên ai làm gì. \"explains\", \"suggests\" và \"announces\" không đi với mẫu tân ngữ chỉ người và \"to V\"."
+    },
+    {
+     "q": "Over the past decade, the town's population has grown ______.",
+     "opts": [
+      "gradual",
+      "graduate",
+      "gradualness",
+      "gradually"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"has grown\" nên cần trạng từ \"gradually\" (dần dần). \"gradual\" là tính từ, \"graduate\" là động từ hoặc danh từ khác nghĩa, \"gradualness\" là danh từ."
+    },
+    {
+     "q": "Members can renew their library cards ______ filling out a short form at the front desk.",
+     "opts": [
+      "to",
+      "of",
+      "from",
+      "by"
+     ],
+     "a": 3,
+     "ex": "\"by + V-ing\" chỉ cách thức thực hiện việc gì. \"to\", \"of\" và \"from\" không diễn tả phương thức trong câu này."
+    },
+    {
+     "q": "With this lightweight tent, you can camp ______ you like.",
+     "opts": [
+      "anywhere",
+      "another",
+      "ahead",
+      "altogether"
+     ],
+     "a": 0,
+     "ex": "\"anywhere you like\" nghĩa là bất cứ nơi nào bạn thích. \"another\" (một cái khác), \"altogether\" (hoàn toàn) và \"ahead\" (phía trước) không nối được với \"you like\"."
+    },
+    {
+     "q": "Sorrel Paper will close its ______ plant for one week to install new machines.",
+     "opts": [
+      "conversation",
+      "punctuation",
+      "hesitation",
+      "manufacturing"
+     ],
+     "a": 3,
+     "ex": "\"manufacturing plant\" nghĩa là nhà máy sản xuất, nơi lắp đặt máy móc mới. \"punctuation\" (dấu câu), \"hesitation\" (sự do dự) và \"conversation\" (cuộc trò chuyện) không đi với \"plant\"."
+    },
+    {
+     "q": "Of all the restaurants in the area, Casa Lucia has the ______ varied menu.",
+     "opts": [
+      "most",
+      "more",
+      "much",
+      "very"
+     ],
+     "a": 0,
+     "ex": "Cụm \"Of all the restaurants\" cho biết so sánh nhất nên dùng \"the most varied\". \"more\" dùng để so sánh hai đối tượng, \"very\" và \"much\" không tạo dạng so sánh nhất."
+    },
+    {
+     "q": "Online sales rose ______ last quarter, which surprised even the most hopeful investors.",
+     "opts": [
+      "manually",
+      "politely",
+      "verbally",
+      "dramatically"
+     ],
+     "a": 3,
+     "ex": "Mức tăng khiến cả nhà đầu tư lạc quan bất ngờ là tăng \"dramatically\" (mạnh mẽ). \"politely\" (lịch sự), \"manually\" (bằng tay) và \"verbally\" (bằng lời) không chỉ mức độ."
+    },
+    {
+     "q": "______ who arrives after 8:00 P.M. must enter through the rear door.",
+     "opts": [
+      "All",
+      "Anyone",
+      "Some",
+      "Others"
+     ],
+     "a": 1,
+     "ex": "Động từ \"arrives\" ở số ít nên chủ ngữ phải là đại từ số ít \"Anyone\" (bất cứ ai). \"Some\", \"Others\" và \"All\" chỉ người thì đi với động từ số nhiều."
+    },
+    {
+     "q": "In an ______ to save electricity, the office turns off all lights at 7:00 P.M.",
+     "opts": [
+      "address",
+      "hour",
+      "attempt",
+      "island"
+     ],
+     "a": 2,
+     "ex": "\"in an attempt to V\" nghĩa là nhằm cố gắng làm gì. \"island\" (hòn đảo), \"address\" (địa chỉ) và \"hour\" (giờ) không tạo thành cụm này."
+    },
+    {
+     "q": "______ you are traveling for business or pleasure, our app will help you find the best fare.",
+     "opts": [
+      "Despite",
+      "Neither",
+      "Whether",
+      "Either"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"Whether ... or ...\" mở đầu mệnh đề nghĩa là dù ... hay .... \"Either\" và \"Neither\" không mở đầu mệnh đề phụ, \"Despite\" là giới từ."
+    },
+    {
+     "q": "After three failed attempts, the technicians ______ managed to restart the generator.",
+     "opts": [
+      "hourly",
+      "finally",
+      "equally",
+      "brightly"
+     ],
+     "a": 1,
+     "ex": "Sau ba lần thất bại thì \"finally\" (cuối cùng) mới thành công. \"hourly\" (hằng giờ), \"equally\" (bằng nhau) và \"brightly\" (sáng rực) không hợp nghĩa."
+    },
+    {
+     "q": "The community garden is an ______ of the city's effort to provide more green space.",
+     "opts": [
+      "expression",
+      "expressively",
+      "expressive",
+      "expressed"
+     ],
+     "a": 0,
+     "ex": "Sau mạo từ \"an\" và trước \"of\" cần danh từ nên dùng \"expression\" (sự thể hiện). \"expressive\" là tính từ, \"expressively\" là trạng từ, \"expressed\" là phân từ."
+    },
+    {
+     "q": "______ the museum is usually closed on Mondays, it will open for school groups next week.",
+     "opts": [
+      "While",
+      "However",
+      "In addition",
+      "Regardless of"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống mở đầu mệnh đề phụ mang nghĩa tương phản nên dùng \"While\" (mặc dù). \"However\" và \"In addition\" là trạng từ liên kết, \"Regardless of\" là giới từ."
+    },
+    {
+     "q": "Only drivers who ______ to handle heavy equipment may use the forklift.",
+     "opts": [
+      "certifying",
+      "certification",
+      "are certified",
+      "to certify"
+     ],
+     "a": 2,
+     "ex": "Mệnh đề quan hệ sau \"who\" cần động từ chia thì, và tài xế được cấp chứng nhận nên dùng bị động \"are certified\". \"certifying\" và \"to certify\" không chia thì, \"certification\" là danh từ."
+    },
+    {
+     "q": "Your table will be ready ______, so please have a seat in the waiting area.",
+     "opts": [
+      "scarcely",
+      "extremely",
+      "momentarily",
+      "narrowly"
+     ],
+     "a": 2,
+     "ex": "Khách được mời ngồi chờ vì bàn sẽ sẵn sàng \"momentarily\" (trong chốc lát). \"extremely\" (cực kỳ), \"scarcely\" (hầu như không) và \"narrowly\" (suýt soát) không chỉ thời gian."
+    }
+   ]
+  }
+ ]
+}

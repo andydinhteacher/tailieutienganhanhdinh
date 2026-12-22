@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test08",
+ "title": "TOEIC Part 5 · RC 2027 · Test 08",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Free parking is ______ to hotel guests in the garage behind the main building.",
+     "opts": [
+      "open",
+      "fluent",
+      "careful",
+      "polite"
+     ],
+     "a": 0,
+     "ex": "\"be open to\" nghĩa là mở cho ai sử dụng, hợp với chỗ đậu xe. \"polite\" (lịch sự), \"fluent\" (lưu loát) và \"careful\" (cẩn thận) chỉ dùng cho người."
+    },
+    {
+     "q": "Mr. Tran wants a larger truck ______ furniture to customers outside the city.",
+     "opts": [
+      "delivers",
+      "to deliver",
+      "delivered",
+      "delivery"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống chỉ mục đích của việc cần xe tải lớn hơn nên dùng \"to deliver\". \"delivers\" và \"delivered\" là động từ chia thì, \"delivery\" là danh từ không có tân ngữ \"furniture\"."
+    },
+    {
+     "q": "This guide shows bakers how to measure ingredients ______ when preparing large batches.",
+     "opts": [
+      "jealously",
+      "hopefully",
+      "precisely",
+      "recently"
+     ],
+     "a": 2,
+     "ex": "Khi đo nguyên liệu cần làm \"precisely\" (chính xác). \"recently\" (gần đây), \"hopefully\" (hy vọng) và \"jealously\" (ghen tị) không bổ nghĩa cho \"measure\"."
+    },
+    {
+     "q": "The museum offers a discount to ______ who show a valid school ID card.",
+     "opts": [
+      "students",
+      "studied",
+      "studious",
+      "studying"
+     ],
+     "a": 0,
+     "ex": "Sau giới từ \"to\" và trước \"who\" cần danh từ chỉ người nên dùng \"students\". \"studied\" và \"studying\" là dạng động từ, \"studious\" là tính từ."
+    },
+    {
+     "q": "Ms. Kuznetsova planned to fly to Oslo on Friday, ______ her flight was canceled.",
+     "opts": [
+      "whose",
+      "either",
+      "but",
+      "in case"
+     ],
+     "a": 2,
+     "ex": "Kế hoạch bay trái ngược với việc chuyến bay bị hủy nên dùng \"but\" (nhưng). \"whose\" là đại từ quan hệ, \"either\" không nối mệnh đề, \"in case\" (phòng khi) không hợp nghĩa."
+    },
+    {
+     "q": "Waiting times at the clinic fell ______ once the online appointment system was introduced.",
+     "opts": [
+      "notices",
+      "noticeably",
+      "noticeable",
+      "notice"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"fell\" nên cần trạng từ \"noticeably\" (rõ rệt). \"notice\" và \"notices\" là danh từ hoặc động từ, \"noticeable\" là tính từ."
+    },
+    {
+     "q": "The company is looking for an accountant with strong ______ of international tax rules.",
+     "opts": [
+      "temperature",
+      "permission",
+      "furniture",
+      "knowledge"
+     ],
+     "a": 3,
+     "ex": "\"knowledge of\" nghĩa là hiểu biết về lĩnh vực nào, hợp với kế toán. \"temperature\" (nhiệt độ), \"furniture\" (nội thất) và \"permission\" (sự cho phép) không hợp nghĩa."
+    },
+    {
+     "q": "Volunteering at the animal shelter is a ______ experience for the whole family.",
+     "opts": [
+      "meaningfulness",
+      "means",
+      "meaningful",
+      "meaningfully"
+     ],
+     "a": 2,
+     "ex": "Giữa mạo từ \"a\" và danh từ \"experience\" cần tính từ, nên \"meaningful\" (ý nghĩa) là đúng. \"meaningfully\" là trạng từ, \"meaningfulness\" và \"means\" là danh từ."
+    },
+    {
+     "q": "Residents who subscribe ______ the local newspaper receive free access to its Web site.",
+     "opts": [
+      "of",
+      "to",
+      "for",
+      "until"
+     ],
+     "a": 1,
+     "ex": "Cụm cố định \"subscribe to\" nghĩa là đăng ký mua dài hạn. \"for\", \"of\" và \"until\" không đi với \"subscribe\" trong câu này."
+    },
+    {
+     "q": "To change the delivery address on your order, please ______ our service desk by phone.",
+     "opts": [
+      "call",
+      "reply",
+      "talk",
+      "speak"
+     ],
+     "a": 0,
+     "ex": "\"call somebody\" có tân ngữ trực tiếp nên \"call our service desk\" là đúng. \"speak\", \"talk\" và \"reply\" cần giới từ \"to\" trước người nghe."
+    },
+    {
+     "q": "The board has already ______ the budget for the next fiscal year.",
+     "opts": [
+      "finality",
+      "finalize",
+      "final",
+      "finalized"
+     ],
+     "a": 3,
+     "ex": "Sau \"has already\" cần quá khứ phân từ để tạo thì hiện tại hoàn thành nên dùng \"finalized\". \"finalize\" là nguyên mẫu, \"finality\" là danh từ, \"final\" là tính từ."
+    },
+    {
+     "q": "Please inform the front desk of your ______ time of arrival so that we can prepare your room.",
+     "opts": [
+      "estimated",
+      "delicious",
+      "crowded",
+      "talented"
+     ],
+     "a": 0,
+     "ex": "\"estimated time of arrival\" nghĩa là giờ đến dự kiến. \"delicious\" (ngon), \"talented\" (tài năng) và \"crowded\" (đông đúc) không kết hợp với \"time of arrival\"."
+    },
+    {
+     "q": "Mr. Adeyemi, ______ company produces solar panels, will speak at the energy forum.",
+     "opts": [
+      "his",
+      "who",
+      "whose",
+      "that"
+     ],
+     "a": 2,
+     "ex": "Đại từ quan hệ đứng trước danh từ \"company\" và chỉ sự sở hữu nên dùng \"whose\". \"who\" và \"that\" không đứng trước danh từ theo nghĩa sở hữu, \"his\" không nối được mệnh đề."
+    },
+    {
+     "q": "The library has moved its collection ______ to a nearby school while repairs are made.",
+     "opts": [
+      "closely",
+      "hardly",
+      "slightly",
+      "temporarily"
+     ],
+     "a": 3,
+     "ex": "Bộ sưu tập chỉ được chuyển đi trong lúc sửa chữa nên dùng \"temporarily\" (tạm thời). \"slightly\" (hơi), \"hardly\" (hầu như không) và \"closely\" (chặt chẽ) không hợp nghĩa."
+    },
+    {
+     "q": "______ the elevator is out of service, visitors must use the stairs near the lobby.",
+     "opts": [
+      "When",
+      "Whom",
+      "Which",
+      "What"
+     ],
+     "a": 0,
+     "ex": "Mệnh đề đầu chỉ thời điểm và đã đủ thành phần nên dùng liên từ \"When\" (khi). \"Whom\", \"What\" và \"Which\" là đại từ, phải giữ một vai trò trong mệnh đề."
+    },
+    {
+     "q": "______ the restaurant had been open for only a month, it already had many regular customers.",
+     "opts": [
+      "As for",
+      "Since",
+      "Even though",
+      "In spite of"
+     ],
+     "a": 2,
+     "ex": "Mới mở một tháng mà đã có nhiều khách quen là hai ý tương phản nên dùng \"Even though\" (mặc dù). \"Since\" chỉ nguyên nhân, \"In spite of\" và \"As for\" là giới từ."
+    },
+    {
+     "q": "The committee praised Ms. Rahimi's ______ of the problems facing small farms.",
+     "opts": [
+      "understands",
+      "understood",
+      "understandably",
+      "understanding"
+     ],
+     "a": 3,
+     "ex": "Sau sở hữu cách \"Ms. Rahimi's\" cần danh từ nên dùng \"understanding\" (sự am hiểu). \"understands\" và \"understood\" là động từ, \"understandably\" là trạng từ."
+    },
+    {
+     "q": "In his ______ to shareholders, Mr. Novak explained the reasons for the drop in profits.",
+     "opts": [
+      "schedule",
+      "letter",
+      "vehicle",
+      "garden"
+     ],
+     "a": 1,
+     "ex": "Phương tiện để giải thích với cổ đông là \"letter\" (bức thư). \"garden\" (khu vườn), \"vehicle\" (xe cộ) và \"schedule\" (lịch trình) không hợp nghĩa với \"to shareholders\"."
+    },
+    {
+     "q": "The signs were ______ placed along the trail to guide first-time hikers.",
+     "opts": [
+      "thought",
+      "thoughtful",
+      "thoughtfully",
+      "thoughts"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống nằm giữa \"were\" và phân từ \"placed\" nên cần trạng từ \"thoughtfully\" (chu đáo). \"thoughtful\" là tính từ, \"thought\" và \"thoughts\" là danh từ."
+    },
+    {
+     "q": "Authors must ______ their final drafts to the editor no later than March 3.",
+     "opts": [
+      "become",
+      "send",
+      "reach",
+      "attend"
+     ],
+     "a": 1,
+     "ex": "\"send something to somebody\" nghĩa là gửi cái gì cho ai, hợp với bản thảo cuối. \"reach\" (đạt đến), \"attend\" (tham dự) và \"become\" (trở thành) không hợp cấu trúc này."
+    },
+    {
+     "q": "The new interns are ______ to learn how the design department operates.",
+     "opts": [
+      "fragile",
+      "keen",
+      "rapid",
+      "remote"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"keen to V\" nghĩa là háo hức, rất muốn làm gì. \"rapid\" (nhanh), \"fragile\" (dễ vỡ) và \"remote\" (xa xôi) không đi với \"to learn\" khi nói về người."
+    },
+    {
+     "q": "A list of approved hotels ______ to all conference speakers next Monday.",
+     "opts": [
+      "mailed",
+      "has been mailing",
+      "will mail",
+      "will be mailed"
+     ],
+     "a": 3,
+     "ex": "Danh sách được gửi đi vào thứ Hai tới nên cần tương lai bị động \"will be mailed\". \"will mail\", \"has been mailing\" và \"mailed\" là chủ động, không hợp với chủ ngữ là vật."
+    },
+    {
+     "q": "The manual makes several ______ to a warranty card that was not included in the box.",
+     "opts": [
+      "journeys",
+      "passengers",
+      "distances",
+      "references"
+     ],
+     "a": 3,
+     "ex": "Cụm \"make reference to\" nghĩa là đề cập đến điều gì. \"distances\" (khoảng cách), \"journeys\" (chuyến đi) và \"passengers\" (hành khách) không hợp với cấu trúc này."
+    },
+    {
+     "q": "Some employees prefer to work from home, while ______ enjoy the energy of a busy office.",
+     "opts": [
+      "each other",
+      "the other",
+      "others",
+      "another"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"Some ... while others ...\" chỉ một số người và những người khác, đi với động từ số nhiều \"enjoy\". \"another\" và \"the other\" là số ít, \"each other\" nghĩa là lẫn nhau."
+    },
+    {
+     "q": "______ the weather service, strong winds are expected along the coast this weekend.",
+     "opts": [
+      "According to",
+      "In place of",
+      "Except for",
+      "In addition to"
+     ],
+     "a": 0,
+     "ex": "Cơ quan thời tiết là nguồn thông tin nên dùng \"According to\" (theo như). \"In place of\" (thay cho), \"Except for\" (ngoại trừ) và \"In addition to\" (ngoài ra) không dẫn nguồn."
+    },
+    {
+     "q": "The city plans to turn the empty lot ______ the post office into a small park.",
+     "opts": [
+      "somewhere",
+      "because",
+      "even if",
+      "beside"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ \"the post office\" cần giới từ chỉ vị trí nên dùng \"beside\" (bên cạnh). \"because\" và \"even if\" là liên từ, \"somewhere\" là trạng từ."
+    },
+    {
+     "q": "Half of the paper forms will have been ______ by electronic ones before the end of the year.",
+     "opts": [
+      "attended",
+      "replaced",
+      "traveled",
+      "whispered"
+     ],
+     "a": 1,
+     "ex": "\"be replaced by\" nghĩa là được thay bằng, hợp với việc chuyển từ giấy sang điện tử. \"whispered\" (thì thầm), \"traveled\" (đi lại) và \"attended\" (tham dự) không hợp nghĩa."
+    },
+    {
+     "q": "Because of the ______ of the bridge, large trucks must take another route.",
+     "opts": [
+      "width",
+      "widen",
+      "widely",
+      "wide"
+     ],
+     "a": 0,
+     "ex": "Giữa mạo từ \"the\" và giới từ \"of\" cần danh từ nên dùng \"width\" (chiều rộng). \"wide\" là tính từ, \"widen\" là động từ, \"widely\" là trạng từ."
+    },
+    {
+     "q": "Tour operators need a ______ schedule so that travelers can plan their free time.",
+     "opts": [
+      "dependable",
+      "depends",
+      "depend",
+      "dependably"
+     ],
+     "a": 0,
+     "ex": "Giữa mạo từ \"a\" và danh từ \"schedule\" cần tính từ, nên \"dependable\" (đáng tin cậy) là đúng. \"depend\" và \"depends\" là động từ, \"dependably\" là trạng từ."
+    },
+    {
+     "q": "The gallery owner ______ left one wall empty to draw attention to the large sculpture.",
+     "opts": [
+      "purposes",
+      "purposely",
+      "purposeful",
+      "purpose"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống nằm giữa chủ ngữ và động từ \"left\" nên cần trạng từ \"purposely\" (có chủ ý). \"purpose\" và \"purposes\" là danh từ, \"purposeful\" là tính từ."
+    }
+   ]
+  }
+ ]
+}

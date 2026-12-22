@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test01",
+ "title": "TOEIC Part 5 · RC 2027 · Test 01",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Norvale Logistics encourages ______ to share ideas for improving warehouse safety.",
+     "opts": [
+      "workers",
+      "worked",
+      "working",
+      "works"
+     ],
+     "a": 0,
+     "ex": "Sau động từ \"encourages\" cần một danh từ chỉ người làm tân ngữ, nên \"workers\" (công nhân) là đáp án đúng. \"works\" là động từ hoặc danh từ chỉ tác phẩm, \"working\" và \"worked\" không làm tân ngữ chỉ người."
+    },
+    {
+     "q": "The keynote speaker shared several ______ stories about starting a business in her garage.",
+     "opts": [
+      "inspiringly",
+      "inspired",
+      "inspire",
+      "inspiring"
+     ],
+     "a": 3,
+     "ex": "Trước danh từ \"stories\" cần tính từ, và câu chuyện gây ra cảm hứng nên dùng dạng chủ động \"inspiring\" (truyền cảm hứng). \"inspired\" tả người được truyền cảm hứng, \"inspire\" là động từ, \"inspiringly\" là trạng từ."
+    },
+    {
+     "q": "Employees at Dunmore Catering meet every quarter to review their sales ______ and plan new menus.",
+     "opts": [
+      "kitchens",
+      "uniforms",
+      "targets",
+      "recipes"
+     ],
+     "a": 2,
+     "ex": "Cụm \"sales targets\" nghĩa là chỉ tiêu doanh số, phù hợp với việc họp mỗi quý để xem lại. \"kitchens\" (nhà bếp), \"recipes\" (công thức) và \"uniforms\" (đồng phục) không kết hợp với \"sales\"."
+    },
+    {
+     "q": "______ you submit the online application, a confirmation number will appear on the screen.",
+     "opts": [
+      "During",
+      "Then",
+      "Instead",
+      "After"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống nối hai mệnh đề theo thứ tự thời gian nên cần liên từ \"After\" (sau khi). \"Then\" và \"Instead\" là trạng từ, \"During\" là giới từ nên không đứng trước mệnh đề có chủ ngữ và động từ."
+    },
+    {
+     "q": "Clients of Tarrow Dental Studio ______ praise the staff for their gentle manner.",
+     "opts": [
+      "frequently",
+      "frequent",
+      "frequents",
+      "frequency"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống đứng giữa chủ ngữ và động từ \"praise\" nên cần trạng từ \"frequently\" (thường xuyên). \"frequent\" là tính từ hoặc động từ, \"frequency\" là danh từ, \"frequents\" là động từ chia số ít."
+    },
+    {
+     "q": "Mr. Osei listened ______ to the customer's complaint before suggesting a solution.",
+     "opts": [
+      "nearly",
+      "attentively",
+      "steeply",
+      "scarcely"
+     ],
+     "a": 1,
+     "ex": "Trạng từ bổ nghĩa cho \"listened\" cần chỉ cách lắng nghe, nên \"attentively\" (chăm chú) là đáp án đúng. \"nearly\" (gần như), \"steeply\" (dốc, mạnh) và \"scarcely\" (hầu như không) không hợp nghĩa."
+    },
+    {
+     "q": "Local artists may send in ______ for the mural contest until the end of March.",
+     "opts": [
+      "outcomes",
+      "repairs",
+      "permissions",
+      "entries"
+     ],
+     "a": 3,
+     "ex": "Cụm \"send in entries for the contest\" nghĩa là gửi bài dự thi, nên \"entries\" là đáp án đúng. \"repairs\" (sửa chữa), \"outcomes\" (kết quả) và \"permissions\" (sự cho phép) không đi với cuộc thi."
+    },
+    {
+     "q": "Fenwick Books hired two editors last month, one for fiction and ______ for children's titles.",
+     "opts": [
+      "each other",
+      "others",
+      "the other",
+      "other"
+     ],
+     "a": 2,
+     "ex": "Khi nói về hai đối tượng đã xác định, ta dùng cấu trúc \"one ... the other\" (một ... người còn lại). \"other\" cần danh từ theo sau, \"others\" là số nhiều không xác định, \"each other\" nghĩa là lẫn nhau."
+    },
+    {
+     "q": "The missing shipment was ______ located at a storage facility near the airport.",
+     "opts": [
+      "eventually",
+      "eventual",
+      "eventualities",
+      "eventuality"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống nằm giữa \"was\" và quá khứ phân từ \"located\" nên cần trạng từ \"eventually\" (cuối cùng). \"eventual\" là tính từ, \"eventuality\" và \"eventualities\" là danh từ."
+    },
+    {
+     "q": "The registration desk will be open ______ 7:30 A.M. and 10:00 A.M. on the first day of the conference.",
+     "opts": [
+      "toward",
+      "until",
+      "between",
+      "among"
+     ],
+     "a": 2,
+     "ex": "Cấu trúc \"between ... and ...\" dùng cho khoảng thời gian giữa hai mốc giờ. \"until\" (cho đến khi) và \"toward\" (về phía) không đi với \"and\", còn \"among\" dùng cho nhóm từ ba đối tượng trở lên."
+    },
+    {
+     "q": "According to the ______ issue of the company newsletter, the cafeteria will reopen in May.",
+     "opts": [
+      "tallest",
+      "fluent",
+      "latest",
+      "eager"
+     ],
+     "a": 2,
+     "ex": "\"the latest issue\" nghĩa là số báo mới nhất, hợp với \"newsletter\". \"tallest\" (cao nhất) tả chiều cao, \"eager\" (háo hức) và \"fluent\" (lưu loát) dùng cho người."
+    },
+    {
+     "q": "Residents expressed strong ______ to the plan to close the riverside library.",
+     "opts": [
+      "opposing",
+      "opposes",
+      "opposed",
+      "opposition"
+     ],
+     "a": 3,
+     "ex": "Sau tính từ \"strong\" cần danh từ, và cụm \"opposition to\" nghĩa là sự phản đối điều gì. \"opposes\" và \"opposed\" là động từ, \"opposing\" là dạng V-ing hoặc tính từ."
+    },
+    {
+     "q": "Parking spaces at the Halston Building are ______ to tenants at the start of each year.",
+     "opts": [
+      "allocated",
+      "consulted",
+      "persuaded",
+      "imagined"
+     ],
+     "a": 0,
+     "ex": "Cụm \"be allocated to\" nghĩa là được phân bổ cho ai, hợp với chỗ đậu xe. \"imagined\" (tưởng tượng), \"persuaded\" (thuyết phục) và \"consulted\" (tham khảo ý kiến) không hợp nghĩa."
+    },
+    {
+     "q": "The technician returned to make sure that the air conditioner was working ______.",
+     "opts": [
+      "narrowly",
+      "correctly",
+      "wealthily",
+      "densely"
+     ],
+     "a": 1,
+     "ex": "Trạng từ bổ nghĩa cho \"working\" cần chỉ máy chạy đúng cách, nên \"correctly\" là đáp án đúng. \"wealthily\" (giàu có), \"narrowly\" (suýt soát) và \"densely\" (dày đặc) không hợp nghĩa."
+    },
+    {
+     "q": "The outdoor market was canceled on Saturday ______ heavy rain.",
+     "opts": [
+      "even if",
+      "so that",
+      "because",
+      "because of"
+     ],
+     "a": 3,
+     "ex": "Sau chỗ trống là cụm danh từ \"heavy rain\" nên cần giới từ \"because of\" (bởi vì). \"because\", \"so that\" và \"even if\" là liên từ, phải có mệnh đề theo sau."
+    },
+    {
+     "q": "Ms. Thornton is looking for an assistant ______ can speak both Korean and Spanish.",
+     "opts": [
+      "what",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "a": 1,
+     "ex": "Đại từ quan hệ thay cho \"an assistant\" và làm chủ ngữ của \"can speak\" nên dùng \"who\". \"whose\" cần danh từ theo sau, \"whom\" làm tân ngữ, còn \"what\" không đứng sau danh từ."
+    },
+    {
+     "q": "Chef Marco Bellini, one of the city's most ______ chefs, has won four national culinary awards.",
+     "opts": [
+      "adjacent",
+      "celebrated",
+      "refundable",
+      "depleted"
+     ],
+     "a": 1,
+     "ex": "Người giành bốn giải thưởng quốc gia là đầu bếp \"celebrated\" (nổi tiếng, được ca ngợi). \"depleted\" (cạn kiệt), \"adjacent\" (liền kề) và \"refundable\" (có thể hoàn tiền) không tả người đầu bếp."
+    },
+    {
+     "q": "The new parking regulations will take effect ______ the fifteenth of September.",
+     "opts": [
+      "at",
+      "by means of",
+      "on",
+      "in"
+     ],
+     "a": 2,
+     "ex": "Trước một ngày cụ thể như \"the fifteenth of September\" ta dùng giới từ \"on\". \"in\" dùng cho tháng hoặc năm, \"at\" dùng cho giờ, còn \"by means of\" nghĩa là bằng cách."
+    },
+    {
+     "q": "Greenleaf Travel recommends that customers buy ______ coverage before booking an overseas tour.",
+     "opts": [
+      "cancel",
+      "cancellation",
+      "canceled",
+      "cancels"
+     ],
+     "a": 1,
+     "ex": "Cụm danh từ ghép \"cancellation coverage\" nghĩa là bảo hiểm hủy chuyến, danh từ đứng trước bổ nghĩa cho danh từ. \"canceled\" là phân từ, \"cancels\" và \"cancel\" là động từ nên không phù hợp."
+    },
+    {
+     "q": "For security reasons, visitors must sign in ______ even if they arrive as a group.",
+     "opts": [
+      "individuals",
+      "individual",
+      "individually",
+      "individuality"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho cụm động từ \"sign in\" nên cần trạng từ \"individually\" (từng người một). \"individual\" là tính từ hoặc danh từ, \"individuals\" và \"individuality\" là danh từ."
+    },
+    {
+     "q": "After months of negotiation, Ms. Pavlova ______ the permits required to open her bakery.",
+     "opts": [
+      "traveled",
+      "amused",
+      "resembled",
+      "obtained"
+     ],
+     "a": 3,
+     "ex": "Cụm \"obtain permits\" nghĩa là xin được giấy phép, hợp với bối cảnh mở tiệm bánh. \"amused\" (làm vui), \"traveled\" (đi lại) và \"resembled\" (giống với) không đi với \"permits\"."
+    },
+    {
+     "q": "Shipping is free ______ the total value of your order is more than fifty dollars.",
+     "opts": [
+      "if",
+      "unlike",
+      "that",
+      "whereas"
+     ],
+     "a": 0,
+     "ex": "Mệnh đề sau chỗ trống nêu điều kiện để được miễn phí vận chuyển nên dùng \"if\" (nếu). \"whereas\" (trong khi) chỉ sự đối lập, \"that\" không nối điều kiện, \"unlike\" là giới từ."
+    },
+    {
+     "q": "Please follow the safety procedures ______ in the employee handbook.",
+     "opts": [
+      "describe",
+      "describes",
+      "describing",
+      "described"
+     ],
+     "a": 3,
+     "ex": "Đây là mệnh đề quan hệ rút gọn mang nghĩa bị động: các quy trình được mô tả, nên dùng quá khứ phân từ \"described\". \"describing\" mang nghĩa chủ động, \"describe\" và \"describes\" là động từ chính."
+    },
+    {
+     "q": "The hiring committee has not yet decided ______ candidate should receive the job offer.",
+     "opts": [
+      "them",
+      "which",
+      "such",
+      "either"
+     ],
+     "a": 1,
+     "ex": "Sau \"decided\" cần từ để hỏi đứng trước danh từ \"candidate\" nhằm mở đầu mệnh đề danh từ, nên \"which\" (nào) là đúng. \"either\", \"them\" và \"such\" không tạo được câu hỏi gián tiếp."
+    },
+    {
+     "q": "Management plans to replace the old office chairs ______ more comfortable ones.",
+     "opts": [
+      "into",
+      "with",
+      "about",
+      "for"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"replace something with something\" nghĩa là thay cái này bằng cái khác. \"for\", \"into\" và \"about\" không đi với \"replace\" theo nghĩa này."
+    },
+    {
+     "q": "Members of the loyalty program receive ______ access to our online sales events.",
+     "opts": [
+      "specially",
+      "specialize",
+      "special",
+      "specialist"
+     ],
+     "a": 2,
+     "ex": "Trước danh từ \"access\" cần tính từ, và \"special access\" nghĩa là quyền truy cập đặc biệt. \"specially\" là trạng từ, \"specialize\" là động từ, \"specialist\" là danh từ chỉ chuyên gia."
+    },
+    {
+     "q": "Investors are ______ about the company's growth now that sales have doubled.",
+     "opts": [
+      "optimistic",
+      "optimism",
+      "optimistically",
+      "optimist"
+     ],
+     "a": 0,
+     "ex": "Sau động từ \"are\" cần tính từ, và \"optimistic about\" nghĩa là lạc quan về điều gì. \"optimism\" và \"optimist\" là danh từ, \"optimistically\" là trạng từ."
+    },
+    {
+     "q": "New procedures for reducing waste were ______ at all three factories last spring.",
+     "opts": [
+      "introduced",
+      "inhabited",
+      "reminded",
+      "competed"
+     ],
+     "a": 0,
+     "ex": "Quy trình mới được đưa vào áp dụng nên \"introduced\" là đáp án đúng. \"inhabited\" (cư trú), \"reminded\" (nhắc nhở) và \"competed\" (cạnh tranh) không đi với \"procedures\" ở thể bị động này."
+    },
+    {
+     "q": "Because it is made of aluminum, the new suitcase is more ______ than earlier models.",
+     "opts": [
+      "courteous",
+      "lightweight",
+      "punctual",
+      "hesitant"
+     ],
+     "a": 1,
+     "ex": "Vali làm bằng nhôm thì nhẹ hơn, nên \"lightweight\" (nhẹ) là đáp án đúng. \"courteous\" (lịch sự), \"punctual\" (đúng giờ) và \"hesitant\" (do dự) chỉ dùng cho người."
+    },
+    {
+     "q": "Since the ferry service ______, passengers should take the shuttle bus to the island bridge.",
+     "opts": [
+      "has been suspended",
+      "will suspend",
+      "to be suspended",
+      "is suspending"
+     ],
+     "a": 0,
+     "ex": "Dịch vụ phà bị tạm dừng và ảnh hưởng đến hiện tại nên dùng hiện tại hoàn thành bị động \"has been suspended\". \"will suspend\" và \"is suspending\" là chủ động và thiếu tân ngữ, \"to be suspended\" không làm động từ chính."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test04",
+ "title": "TOEIC Part 5 · RC 2027 · Test 04",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Although an assistant was available, Ms. Vance prepared the entire presentation by ______.",
+     "opts": [
+      "herself",
+      "her",
+      "hers",
+      "she"
+     ],
+     "a": 0,
+     "ex": "Cụm \"by + đại từ phản thân\" nghĩa là tự mình làm, nên dùng \"herself\". \"she\" là chủ ngữ, \"her\" là tân ngữ hoặc tính từ sở hữu, \"hers\" là đại từ sở hữu."
+    },
+    {
+     "q": "Files that are used every day should be kept on the ______ shelf, where they are easy to reach.",
+     "opts": [
+      "silent",
+      "middle",
+      "rapid",
+      "honest"
+     ],
+     "a": 1,
+     "ex": "Kệ dễ với tới là kệ \"middle\" (ở giữa). \"silent\" (im lặng), \"honest\" (trung thực) và \"rapid\" (nhanh) không chỉ vị trí của kệ."
+    },
+    {
+     "q": "Shoppers ______ spend more time in stores that play soft music.",
+     "opts": [
+      "usual",
+      "more usual",
+      "usualness",
+      "usually"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống nằm giữa chủ ngữ và động từ \"spend\" nên cần trạng từ \"usually\" (thường). \"usual\" và \"more usual\" là tính từ, \"usualness\" là danh từ."
+    },
+    {
+     "q": "Mr. Ibarra will be responsible ______ training the new cashiers.",
+     "opts": [
+      "on",
+      "from",
+      "at",
+      "for"
+     ],
+     "a": 3,
+     "ex": "Cụm cố định \"responsible for\" nghĩa là chịu trách nhiệm về việc gì. \"on\", \"at\" và \"from\" không đi với \"responsible\" theo nghĩa này."
+    },
+    {
+     "q": "The lobby is usually very ______ in the morning, so please use the side entrance.",
+     "opts": [
+      "crowding",
+      "crowds",
+      "crowded",
+      "crowd"
+     ],
+     "a": 2,
+     "ex": "Sau \"is\" và trạng từ \"very\" cần tính từ, nên \"crowded\" (đông đúc) là đúng. \"crowd\" và \"crowds\" là danh từ hoặc động từ, \"crowding\" là V-ing."
+    },
+    {
+     "q": "Conference participants should ______ the information desk to pick up their name tags.",
+     "opts": [
+      "stop by",
+      "turn into",
+      "run out",
+      "give up"
+     ],
+     "a": 0,
+     "ex": "\"stop by\" nghĩa là ghé qua một nơi, hợp với quầy thông tin. \"turn into\" (biến thành), \"run out\" (cạn kiệt) và \"give up\" (từ bỏ) không hợp nghĩa."
+    },
+    {
+     "q": "The landlord agreed to a ______ in rent for tenants who sign a two-year lease.",
+     "opts": [
+      "reduction",
+      "reduce",
+      "reducible",
+      "reduced"
+     ],
+     "a": 0,
+     "ex": "Sau mạo từ \"a\" và trước giới từ \"in\" cần danh từ nên dùng \"reduction\" (sự giảm). \"reduce\" là động từ, \"reduced\" là phân từ, \"reducible\" là tính từ."
+    },
+    {
+     "q": "The committee was ______ impressed by the quality of the student designs.",
+     "opts": [
+      "hourly",
+      "thickly",
+      "jointly",
+      "deeply"
+     ],
+     "a": 3,
+     "ex": "\"deeply impressed\" là cách kết hợp quen thuộc, nghĩa là vô cùng ấn tượng. \"hourly\" (hằng giờ), \"jointly\" (cùng nhau) và \"thickly\" (dày) không bổ nghĩa cho \"impressed\"."
+    },
+    {
+     "q": "This brochure explains how ______ energy costs in older homes.",
+     "opts": [
+      "reduces",
+      "to reduce",
+      "is reducing",
+      "reduction"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"how + to V\" nghĩa là cách làm việc gì, nên dùng \"to reduce\". \"reduction\" là danh từ, \"reduces\" và \"is reducing\" cần chủ ngữ đứng trước."
+    },
+    {
+     "q": "Ridgeway Farms is a leading ______ of apples to supermarkets in the region.",
+     "opts": [
+      "producer",
+      "passenger",
+      "audience",
+      "tenant"
+     ],
+     "a": 0,
+     "ex": "Trang trại cung cấp táo cho siêu thị là \"producer\" (nhà sản xuất). \"passenger\" (hành khách), \"tenant\" (người thuê nhà) và \"audience\" (khán giả) không hợp nghĩa."
+    },
+    {
+     "q": "The inspector found no ______ in the restaurant's kitchen during the visit.",
+     "opts": [
+      "violated",
+      "violate",
+      "violations",
+      "violating"
+     ],
+     "a": 2,
+     "ex": "Sau \"found no\" cần danh từ làm tân ngữ, nên dùng \"violations\" (các vi phạm). \"violate\" và \"violated\" là động từ, \"violating\" là V-ing."
+    },
+    {
+     "q": "Passengers can ______ their boarding passes through the airline's mobile app.",
+     "opts": [
+      "belong",
+      "apologize",
+      "download",
+      "hesitate"
+     ],
+     "a": 2,
+     "ex": "\"download boarding passes\" nghĩa là tải thẻ lên máy bay từ ứng dụng. \"apologize\" (xin lỗi), \"hesitate\" (do dự) và \"belong\" (thuộc về) là nội động từ nên không có tân ngữ trực tiếp."
+    },
+    {
+     "q": "Several board members asked for ______ data before voting on the merger.",
+     "opts": [
+      "supplementary",
+      "supplement",
+      "supplements",
+      "supplementing"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"data\" cần tính từ, nên \"supplementary\" (bổ sung) là đúng. \"supplement\" và \"supplements\" là danh từ hoặc động từ, \"supplementing\" là V-ing."
+    },
+    {
+     "q": "Dr. Amara Nwosu is a ______ scientist whose research is quoted around the world.",
+     "opts": [
+      "distinguished",
+      "vacant",
+      "disposable",
+      "waterproof"
+     ],
+     "a": 0,
+     "ex": "Nhà khoa học có nghiên cứu được trích dẫn khắp thế giới là người \"distinguished\" (lỗi lạc). \"waterproof\" (chống nước), \"vacant\" (trống) và \"disposable\" (dùng một lần) không tả người."
+    },
+    {
+     "q": "The museum curator personally greeted ______ of the donors at the opening reception.",
+     "opts": [
+      "other",
+      "much",
+      "every",
+      "each"
+     ],
+     "a": 3,
+     "ex": "\"each of + danh từ số nhiều\" nghĩa là từng người trong số đó. \"every\" và \"other\" cần danh từ theo sau trực tiếp, \"much\" chỉ dùng với danh từ không đếm được."
+    },
+    {
+     "q": "The revised ______ of the travel guide includes maps of walking trails.",
+     "opts": [
+      "version",
+      "climate",
+      "ambition",
+      "appetite"
+     ],
+     "a": 0,
+     "ex": "\"the revised version\" nghĩa là phiên bản đã chỉnh sửa của cuốn sách. \"ambition\" (tham vọng), \"climate\" (khí hậu) và \"appetite\" (sự thèm ăn) không hợp nghĩa."
+    },
+    {
+     "q": "The city is ______ promoting bicycle use by building new lanes and parking racks.",
+     "opts": [
+      "activity",
+      "actively",
+      "activate",
+      "active"
+     ],
+     "a": 1,
+     "ex": "Chỗ trống nằm giữa \"is\" và \"promoting\" nên cần trạng từ \"actively\" (tích cực). \"active\" là tính từ, \"activity\" là danh từ, \"activate\" là động từ."
+    },
+    {
+     "q": "The construction manager believes the bridge will be finished ______ late October.",
+     "opts": [
+      "of",
+      "to",
+      "by",
+      "off"
+     ],
+     "a": 2,
+     "ex": "\"by late October\" nghĩa là muộn nhất vào cuối tháng Mười, hợp với thời hạn hoàn thành. \"to\", \"off\" và \"of\" không chỉ thời hạn trong câu này."
+    },
+    {
+     "q": "The café wanted to add outdoor seating, ______ the city did not approve the request.",
+     "opts": [
+      "as if",
+      "but",
+      "so",
+      "or else"
+     ],
+     "a": 1,
+     "ex": "Hai vế trái ngược nhau: muốn thêm chỗ nhưng không được duyệt, nên dùng \"but\" (nhưng). \"so\" (vì vậy), \"or else\" (nếu không thì) và \"as if\" (như thể) không diễn tả sự tương phản này."
+    },
+    {
+     "q": "The consultant's ______ of the company's spending took three weeks to complete.",
+     "opts": [
+      "evaluates",
+      "evaluate",
+      "evaluated",
+      "evaluation"
+     ],
+     "a": 3,
+     "ex": "Sau sở hữu cách \"The consultant's\" cần danh từ nên dùng \"evaluation\" (sự đánh giá). \"evaluate\" và \"evaluates\" là động từ, \"evaluated\" là quá khứ hoặc phân từ."
+    },
+    {
+     "q": "Hotel guests who make online ______ at least a month in advance receive a free breakfast.",
+     "opts": [
+      "inventions",
+      "reservations",
+      "corrections",
+      "collections"
+     ],
+     "a": 1,
+     "ex": "Khách sạn tặng bữa sáng cho người đặt phòng trước một tháng, nên \"reservations\" (việc đặt chỗ) là đúng. \"corrections\" (sửa lỗi), \"collections\" (bộ sưu tập) và \"inventions\" (phát minh) không hợp nghĩa."
+    },
+    {
+     "q": "Ms. Beaumont called to say that she would arrive at the airport ______.",
+     "opts": [
+      "recently",
+      "shortly",
+      "lately",
+      "previously"
+     ],
+     "a": 1,
+     "ex": "Mệnh đề \"would arrive\" chỉ việc sắp xảy ra nên dùng \"shortly\" (chẳng bao lâu nữa). \"recently\", \"lately\" (gần đây) và \"previously\" (trước đó) chỉ quá khứ."
+    },
+    {
+     "q": "After a long discussion, the partners ______ agreed that the office should move downtown.",
+     "opts": [
+      "physically",
+      "heavily",
+      "accidentally",
+      "unanimously"
+     ],
+     "a": 3,
+     "ex": "\"unanimously agreed\" nghĩa là nhất trí hoàn toàn, hợp với các đối tác cùng đồng ý. \"accidentally\" (vô tình), \"heavily\" (nặng nề) và \"physically\" (về thể chất) không hợp với \"agreed\"."
+    },
+    {
+     "q": "Critics have praised the recently ______ documentary about ocean life.",
+     "opts": [
+      "relieved",
+      "reminded",
+      "released",
+      "resided"
+     ],
+     "a": 2,
+     "ex": "\"recently released\" nghĩa là mới được phát hành, hợp với phim tài liệu. \"relieved\" (nhẹ nhõm), \"reminded\" (được nhắc nhở) và \"resided\" (cư trú) không tả bộ phim."
+    },
+    {
+     "q": "The contract to repair the city's roads ______ to a local company.",
+     "opts": [
+      "award",
+      "has been awarded",
+      "awards",
+      "is awarding"
+     ],
+     "a": 1,
+     "ex": "Hợp đồng được trao cho công ty nên cần dạng bị động \"has been awarded\". \"awards\", \"is awarding\" và \"award\" là chủ động, thiếu tân ngữ và không hợp nghĩa."
+    },
+    {
+     "q": "The outdoor concert drew a large crowd ______ the cold weather.",
+     "opts": [
+      "nevertheless",
+      "although",
+      "in spite of",
+      "as a result"
+     ],
+     "a": 2,
+     "ex": "Sau chỗ trống là cụm danh từ \"the cold weather\" và ý tương phản nên dùng \"in spite of\" (mặc dù). \"although\" cần mệnh đề, \"as a result\" và \"nevertheless\" là trạng từ liên kết."
+    },
+    {
+     "q": "Bellamy Homes specializes in ______ apartments with private pools and sea views.",
+     "opts": [
+      "upscale",
+      "expired",
+      "handwritten",
+      "talkative"
+     ],
+     "a": 0,
+     "ex": "Căn hộ có hồ bơi riêng và hướng biển là loại \"upscale\" (cao cấp). \"handwritten\" (viết tay), \"talkative\" (nói nhiều) và \"expired\" (hết hạn) không tả căn hộ."
+    },
+    {
+     "q": "Visitors rated the garden tour highly because of the ______ knowledgeable guides.",
+     "opts": [
+      "surprise",
+      "surprised",
+      "surprisingly",
+      "surprises"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho tính từ \"knowledgeable\" nên cần trạng từ \"surprisingly\" (đáng ngạc nhiên). \"surprise\" và \"surprises\" là danh từ hoặc động từ, \"surprised\" là tính từ."
+    },
+    {
+     "q": "The road work will begin ______ in the evening so that fewer drivers are affected.",
+     "opts": [
+      "lateness",
+      "latter",
+      "belated",
+      "later"
+     ],
+     "a": 3,
+     "ex": "\"later in the evening\" nghĩa là muộn hơn vào buổi tối, trạng từ bổ nghĩa cho \"begin\". \"latter\" nghĩa là cái sau trong hai cái, \"lateness\" là danh từ, \"belated\" là tính từ."
+    },
+    {
+     "q": "The team ______ the deadline if the supplier had delivered the parts on time.",
+     "opts": [
+      "has met",
+      "would have met",
+      "meets",
+      "will meet"
+     ],
+     "a": 1,
+     "ex": "Mệnh đề \"if ... had delivered\" là câu điều kiện loại ba nên mệnh đề chính dùng \"would have met\". \"will meet\", \"meets\" và \"has met\" không phối hợp với quá khứ hoàn thành trong câu điều kiện này."
+    }
+   ]
+  }
+ ]
+}

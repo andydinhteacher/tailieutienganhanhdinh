@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test07",
+ "title": "TOEIC Part 5 · RC 2027 · Test 07",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "Mr. Lindgren drafted a plan ______ a new employee parking area.",
+     "opts": [
+      "by",
+      "since",
+      "for",
+      "down"
+     ],
+     "a": 2,
+     "ex": "\"a plan for\" nghĩa là kế hoạch cho việc gì. \"by\" chỉ tác nhân, \"down\" chỉ hướng xuống, \"since\" chỉ mốc thời gian nên không hợp nghĩa."
+    },
+    {
+     "q": "Drivers should ______ care when crossing the narrow bridge.",
+     "opts": [
+      "take",
+      "meet",
+      "hear",
+      "buy"
+     ],
+     "a": 0,
+     "ex": "Cụm cố định \"take care\" nghĩa là cẩn thận. \"hear\" (nghe), \"buy\" (mua) và \"meet\" (gặp) không kết hợp với \"care\" theo nghĩa này."
+    },
+    {
+     "q": "The new vacuum cleaner is much ______ than the one it replaced.",
+     "opts": [
+      "quieter",
+      "quietest",
+      "quietly",
+      "quiet"
+     ],
+     "a": 0,
+     "ex": "Có \"much\" và \"than\" nên cần so sánh hơn \"quieter\" (êm hơn). \"quiet\" là nguyên cấp, \"quietest\" là so sánh nhất, \"quietly\" là trạng từ."
+    },
+    {
+     "q": "The annual staff picnic will be held ______ July 18.",
+     "opts": [
+      "in",
+      "at",
+      "to",
+      "on"
+     ],
+     "a": 3,
+     "ex": "Trước ngày cụ thể \"July 18\" ta dùng giới từ \"on\". \"in\" dùng với tháng hoặc năm, \"at\" dùng với giờ, \"to\" không chỉ thời điểm diễn ra."
+    },
+    {
+     "q": "Mr. Szabo answers all of ______ e-mail messages before noon.",
+     "opts": [
+      "himself",
+      "he",
+      "him",
+      "his"
+     ],
+     "a": 3,
+     "ex": "Trước cụm danh từ \"e-mail messages\" cần tính từ sở hữu nên dùng \"his\". \"he\" là chủ ngữ, \"him\" là tân ngữ, \"himself\" là đại từ phản thân."
+    },
+    {
+     "q": "To ______ the damaged roof, the homeowner contacted three local contractors.",
+     "opts": [
+      "repair",
+      "repaired",
+      "repairing",
+      "repairs"
+     ],
+     "a": 0,
+     "ex": "\"To\" chỉ mục đích ở đầu câu đi với động từ nguyên mẫu nên dùng \"repair\". \"repaired\", \"repairs\" và \"repairing\" không đứng sau \"To\" trong cấu trúc này."
+    },
+    {
+     "q": "Customers who spend over $40 will receive free gift ______ at the front counter.",
+     "opts": [
+      "traffic",
+      "wrapping",
+      "advice",
+      "weather"
+     ],
+     "a": 1,
+     "ex": "\"free gift wrapping\" nghĩa là dịch vụ gói quà miễn phí. \"weather\" (thời tiết), \"traffic\" (giao thông) và \"advice\" (lời khuyên) không kết hợp với \"gift\"."
+    },
+    {
+     "q": "Check that your name is spelled ______ on the ticket before you pay.",
+     "opts": [
+      "property",
+      "proper",
+      "properness",
+      "properly"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống bổ nghĩa cho động từ bị động \"is spelled\" nên cần trạng từ \"properly\" (đúng cách). \"proper\" là tính từ, \"property\" (tài sản) và \"properness\" là danh từ."
+    },
+    {
+     "q": "The salesperson gave a short ______ of how the coffee machine works.",
+     "opts": [
+      "explain",
+      "explanatory",
+      "explanation",
+      "explained"
+     ],
+     "a": 2,
+     "ex": "Sau mạo từ \"a\" và tính từ \"short\" cần danh từ nên dùng \"explanation\" (lời giải thích). \"explain\" và \"explained\" là động từ, \"explanatory\" là tính từ."
+    },
+    {
+     "q": "Savings accounts at Millbrook Bank earn a ______ rate of interest than ordinary accounts.",
+     "opts": [
+      "better",
+      "taller",
+      "more",
+      "farther"
+     ],
+     "a": 0,
+     "ex": "\"a better rate of interest\" nghĩa là lãi suất tốt hơn. \"more\" không đứng giữa \"a\" và \"rate\", \"farther\" (xa hơn) và \"taller\" (cao hơn) không tả lãi suất."
+    },
+    {
+     "q": "At Verdant Hotels, ______ goal is to make every guest feel at home.",
+     "opts": [
+      "ours",
+      "our",
+      "us",
+      "we"
+     ],
+     "a": 1,
+     "ex": "Trước danh từ \"goal\" cần tính từ sở hữu nên dùng \"our\". \"we\" là chủ ngữ, \"us\" là tân ngữ, \"ours\" là đại từ sở hữu đứng một mình."
+    },
+    {
+     "q": "Several customers have had ______ opening the new bottle caps.",
+     "opts": [
+      "reason",
+      "argument",
+      "question",
+      "trouble"
+     ],
+     "a": 3,
+     "ex": "Cấu trúc \"have trouble + V-ing\" nghĩa là gặp khó khăn khi làm gì. \"argument\", \"reason\" và \"question\" không đi trực tiếp với V-ing trong cấu trúc này."
+    },
+    {
+     "q": "______ training is offered to all nurses at Eastgate Hospital throughout the year.",
+     "opts": [
+      "Additional",
+      "Add",
+      "Additionally",
+      "Addition"
+     ],
+     "a": 0,
+     "ex": "Trước danh từ \"training\" cần tính từ, nên \"Additional\" (bổ sung) là đúng. \"Additionally\" là trạng từ, \"Addition\" là danh từ, \"Add\" là động từ."
+    },
+    {
+     "q": "The city's music festival brings ______ performers from all over the continent.",
+     "opts": [
+      "aside from",
+      "between",
+      "together",
+      "along with"
+     ],
+     "a": 2,
+     "ex": "Cụm \"bring together\" nghĩa là quy tụ, tập hợp nhiều người. \"along with\" (cùng với), \"between\" (giữa) và \"aside from\" (ngoài ra) không kết hợp với \"brings\" theo nghĩa này."
+    },
+    {
+     "q": "______ believed that the small café would survive its first winter, but it is still thriving.",
+     "opts": [
+      "Another's",
+      "Few",
+      "Each other",
+      "Whoever"
+     ],
+     "a": 1,
+     "ex": "Vế sau \"but it is still thriving\" cho thấy trước đó ít người tin, nên \"Few\" (rất ít người) làm chủ ngữ. \"Whoever\" mở đầu mệnh đề phụ, \"Another's\" là sở hữu cách, \"Each other\" không làm chủ ngữ."
+    },
+    {
+     "q": "Mr. Dalca was the ______ candidate who had worked overseas.",
+     "opts": [
+      "alone",
+      "only",
+      "lonely",
+      "equal"
+     ],
+     "a": 1,
+     "ex": "\"the only candidate\" nghĩa là ứng viên duy nhất. \"lonely\" (cô đơn) khác nghĩa, \"alone\" không đứng trước danh từ, \"equal\" (ngang bằng) không hợp nghĩa."
+    },
+    {
+     "q": "The home team won the match ______, scoring four goals in the first half.",
+     "opts": [
+      "decision",
+      "decisive",
+      "decide",
+      "decisively"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống bổ nghĩa cho cụm \"won the match\" nên cần trạng từ \"decisively\" (một cách áp đảo). \"decisive\" là tính từ, \"decision\" là danh từ, \"decide\" là động từ."
+    },
+    {
+     "q": "The lecture was recorded ______ employees who were absent could watch it later.",
+     "opts": [
+      "rather than",
+      "whereas",
+      "so that",
+      "in spite of"
+     ],
+     "a": 2,
+     "ex": "Mệnh đề sau nêu mục đích của việc ghi hình nên dùng \"so that\" (để mà). \"in spite of\" là giới từ, \"rather than\" nghĩa là thay vì, \"whereas\" chỉ sự đối lập."
+    },
+    {
+     "q": "The restaurant's popularity is ______ due to its friendly service.",
+     "opts": [
+      "sharply",
+      "mainly",
+      "politely",
+      "silently"
+     ],
+     "a": 1,
+     "ex": "\"mainly due to\" nghĩa là chủ yếu nhờ vào. \"sharply\" (mạnh, đột ngột), \"politely\" (lịch sự) và \"silently\" (im lặng) không bổ nghĩa cho \"due to\"."
+    },
+    {
+     "q": "Ms. Ferrante made a convincing ______ to persuade the investors to support her idea.",
+     "opts": [
+      "arguable",
+      "argument",
+      "argued",
+      "argue"
+     ],
+     "a": 1,
+     "ex": "Sau \"a\" và tính từ \"convincing\" cần danh từ nên dùng \"argument\" (lập luận). \"argue\" và \"argued\" là động từ, \"arguable\" là tính từ."
+    },
+    {
+     "q": "Applying sunscreen every two hours helps ______ damage to the skin.",
+     "opts": [
+      "avoid",
+      "invite",
+      "translate",
+      "celebrate"
+     ],
+     "a": 0,
+     "ex": "Bôi kem chống nắng giúp \"avoid\" (tránh) tổn thương da. \"invite\" (mời), \"celebrate\" (ăn mừng) và \"translate\" (dịch) không hợp nghĩa."
+    },
+    {
+     "q": "The guidebook explains ______ to find the best seafood in the harbor district.",
+     "opts": [
+      "that",
+      "where",
+      "because",
+      "onto"
+     ],
+     "a": 1,
+     "ex": "Cấu trúc \"từ để hỏi + to V\": \"where to find\" nghĩa là tìm ở đâu. \"that\" và \"because\" cần mệnh đề đầy đủ, \"onto\" là giới từ."
+    },
+    {
+     "q": "The filter should be replaced ______ the warning light turns red.",
+     "opts": [
+      "as well",
+      "in contrast",
+      "as soon as",
+      "instead of"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống nối hai mệnh đề và chỉ thời điểm nên dùng \"as soon as\" (ngay khi). \"as well\" và \"in contrast\" là trạng từ, \"instead of\" là giới từ."
+    },
+    {
+     "q": "If the store had more space, it ______ a wider selection of bicycles.",
+     "opts": [
+      "carries",
+      "carried",
+      "would carry",
+      "to carry"
+     ],
+     "a": 2,
+     "ex": "Mệnh đề \"If the store had\" là câu điều kiện loại hai nên mệnh đề chính dùng \"would carry\". \"carries\", \"carried\" và \"to carry\" không đúng dạng của mệnh đề chính."
+    },
+    {
+     "q": "The volunteers remained cheerful ______ the long and rainy event.",
+     "opts": [
+      "throughout",
+      "while",
+      "whenever",
+      "afterward"
+     ],
+     "a": 0,
+     "ex": "Trước cụm danh từ \"the long and rainy event\" cần giới từ nên dùng \"throughout\" (trong suốt). \"while\" và \"whenever\" là liên từ, \"afterward\" là trạng từ."
+    },
+    {
+     "q": "To change your password, click the ______ in the e-mail that we sent you.",
+     "opts": [
+      "promise",
+      "taste",
+      "link",
+      "garden"
+     ],
+     "a": 2,
+     "ex": "Trong e-mail, thứ có thể bấm vào là \"link\" (đường dẫn). \"taste\" (vị), \"garden\" (khu vườn) và \"promise\" (lời hứa) không đi với \"click\"."
+    },
+    {
+     "q": "The shop gave away five hundred balloons during its ______ celebration last weekend.",
+     "opts": [
+      "furniture",
+      "anniversary",
+      "grammar",
+      "baggage"
+     ],
+     "a": 1,
+     "ex": "\"anniversary celebration\" nghĩa là lễ kỷ niệm, dịp phát bóng bay. \"grammar\" (ngữ pháp), \"furniture\" (nội thất) và \"baggage\" (hành lý) không hợp với \"celebration\"."
+    },
+    {
+     "q": "______ our mailing list today to receive weekly gardening tips.",
+     "opts": [
+      "Joining",
+      "Joined",
+      "To join",
+      "Join"
+     ],
+     "a": 3,
+     "ex": "Câu mệnh lệnh cần động từ nguyên mẫu đứng đầu nên dùng \"Join\" (hãy đăng ký nhận). \"Joining\", \"To join\" và \"Joined\" khiến câu không có mệnh đề chính."
+    },
+    {
+     "q": "The company president ______ thanked every member of the project team.",
+     "opts": [
+      "warmly",
+      "tightly",
+      "shortly",
+      "roughly"
+     ],
+     "a": 0,
+     "ex": "\"warmly thanked\" nghĩa là nồng nhiệt cảm ơn. \"roughly\" (thô ráp, khoảng chừng), \"shortly\" (sắp) và \"tightly\" (chặt) không hợp với \"thanked\"."
+    },
+    {
+     "q": "The hotel is far from the city center and has no restaurant; ______, it is fully booked every weekend.",
+     "opts": [
+      "similarly",
+      "therefore",
+      "for instance",
+      "nevertheless"
+     ],
+     "a": 3,
+     "ex": "Ở xa trung tâm, không có nhà hàng mà vẫn kín phòng là hai ý trái ngược nên dùng \"nevertheless\" (tuy nhiên). \"similarly\" (tương tự), \"therefore\" (do đó) và \"for instance\" (ví dụ) không hợp quan hệ này."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "toeic-rc2027-test02",
+ "title": "TOEIC Part 5 · RC 2027 · Test 02",
+ "grade": "TOEIC",
+ "level": "TOEIC Part 5 · Luyện theo RC 2027",
+ "back": "toeic-part5.html?set=rc2027",
+ "backText": "← Đề TOEIC Part 5",
+ "upsellQ": "toeic",
+ "sections": [
+  {
+   "instr": "Choose the word or phrase that best completes each sentence.",
+   "qs": [
+    {
+     "q": "To reduce paper use, Halverton Bank ______ customer statements on a secure Web site.",
+     "opts": [
+      "posting",
+      "poster",
+      "postal",
+      "posts"
+     ],
+     "a": 3,
+     "ex": "Câu cần động từ chính chia theo chủ ngữ số ít \"Halverton Bank\" nên dùng \"posts\" (đăng). \"posting\" là V-ing, \"postal\" là tính từ, \"poster\" là danh từ."
+    },
+    {
+     "q": "When Ms. Aldana finished the training course, her manager gave ______ a certificate.",
+     "opts": [
+      "she",
+      "herself",
+      "her",
+      "hers"
+     ],
+     "a": 2,
+     "ex": "Sau động từ \"gave\" cần đại từ tân ngữ chỉ người nhận, nên dùng \"her\". \"she\" là đại từ chủ ngữ, \"hers\" là đại từ sở hữu, còn \"herself\" chỉ dùng khi chủ ngữ và tân ngữ là một người."
+    },
+    {
+     "q": "The museum director will ______ visitors through the new exhibit at 2:00 P.M.",
+     "opts": [
+      "translate",
+      "deposit",
+      "guide",
+      "invent"
+     ],
+     "a": 2,
+     "ex": "Cụm \"guide visitors through\" nghĩa là dẫn khách tham quan qua một nơi. \"invent\" (phát minh), \"deposit\" (gửi tiền) và \"translate\" (dịch) không hợp nghĩa với \"visitors\"."
+    },
+    {
+     "q": "Applicants must provide both a résumé ______ two letters of recommendation.",
+     "opts": [
+      "and",
+      "but",
+      "or",
+      "nor"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc \"both ... and ...\" nghĩa là cả hai thứ. \"or\" đi với \"either\", \"nor\" đi với \"neither\", còn \"but\" không kết hợp với \"both\"."
+    },
+    {
+     "q": "Ms. Petrov set the thermostat ______ the office temperature before staff arrive.",
+     "opts": [
+      "lowered",
+      "lowers",
+      "to lower",
+      "is lowering"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống chỉ mục đích của việc cài đặt máy nên dùng động từ nguyên mẫu có \"to\": \"to lower\" (để hạ). Ba dạng còn lại là động từ chia thì, không thể đứng sau khi câu đã có động từ \"set\"."
+    },
+    {
+     "q": "Three delivery trucks at the Oakdale depot ______ thoroughly yesterday morning.",
+     "opts": [
+      "to be inspected",
+      "is inspected",
+      "were inspected",
+      "will be inspected"
+     ],
+     "a": 2,
+     "ex": "\"yesterday morning\" cho biết thì quá khứ, chủ ngữ số nhiều chịu tác động nên dùng \"were inspected\". \"is inspected\" sai số và thì, \"will be inspected\" là tương lai, \"to be inspected\" không làm động từ chính."
+    },
+    {
+     "q": "The hotel decided to ______ extra staff for the busy summer season.",
+     "opts": [
+      "pour",
+      "hire",
+      "solve",
+      "predict"
+     ],
+     "a": 1,
+     "ex": "\"hire extra staff\" nghĩa là thuê thêm nhân viên, hợp với mùa hè đông khách. \"pour\" (rót), \"solve\" (giải quyết) và \"predict\" (dự đoán) không đi với \"staff\"."
+    },
+    {
+     "q": "The support team responded ______ to the report of a network failure.",
+     "opts": [
+      "prompter",
+      "promptness",
+      "promptly",
+      "prompt"
+     ],
+     "a": 2,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"responded\" nên cần trạng từ \"promptly\" (nhanh chóng). \"prompt\" và \"prompter\" là tính từ, \"promptness\" là danh từ."
+    },
+    {
+     "q": "The interior designer recommended a ______ carpet that would match the pale gray walls.",
+     "opts": [
+      "late",
+      "soft blue",
+      "fluent",
+      "brief"
+     ],
+     "a": 1,
+     "ex": "Thảm cần tính từ chỉ màu sắc để hợp với tường xám nhạt nên \"soft blue\" (xanh dịu) là đúng. \"late\" (muộn), \"brief\" (ngắn gọn) và \"fluent\" (lưu loát) không tả thảm."
+    },
+    {
+     "q": "Ms. Dvorak arranged the product samples ______ on the display table.",
+     "opts": [
+      "neatly",
+      "neater",
+      "neatness",
+      "neat"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống bổ nghĩa cho động từ \"arranged\" nên cần trạng từ \"neatly\" (gọn gàng). \"neat\" và \"neater\" là tính từ, \"neatness\" là danh từ."
+    },
+    {
+     "q": "The chef tasted the sauces and adjusted ______ before the guests were served.",
+     "opts": [
+      "them",
+      "theirs",
+      "they",
+      "their"
+     ],
+     "a": 0,
+     "ex": "Sau động từ \"adjusted\" cần đại từ tân ngữ thay cho \"the sauces\", nên dùng \"them\". \"they\" là đại từ chủ ngữ, \"their\" cần danh từ theo sau, \"theirs\" là đại từ sở hữu."
+    },
+    {
+     "q": "Employees may not enter the laboratory ______ a valid identification badge.",
+     "opts": [
+      "through",
+      "against",
+      "above",
+      "without"
+     ],
+     "a": 3,
+     "ex": "Câu mang nghĩa không được vào nếu không có thẻ, nên \"without\" (không có) là đúng. \"through\" (xuyên qua), \"against\" (chống lại) và \"above\" (phía trên) không hợp nghĩa."
+    },
+    {
+     "q": "Alpenko jackets are designed to keep hikers warm in ______ weather.",
+     "opts": [
+      "harshly",
+      "harsh",
+      "harshen",
+      "harshness"
+     ],
+     "a": 1,
+     "ex": "Trước danh từ \"weather\" cần tính từ \"harsh\" (khắc nghiệt). \"harshly\" là trạng từ, \"harshness\" là danh từ, \"harshen\" là động từ."
+    },
+    {
+     "q": "The software is updated ______, usually on the first Monday of each month.",
+     "opts": [
+      "nervously",
+      "automatically",
+      "emotionally",
+      "verbally"
+     ],
+     "a": 1,
+     "ex": "Phần mềm được cập nhật vào ngày cố định mỗi tháng nên \"automatically\" (tự động) là hợp lý. \"emotionally\" (về cảm xúc), \"verbally\" (bằng lời) và \"nervously\" (lo lắng) không hợp với phần mềm."
+    },
+    {
+     "q": "The architect requested ______ from the city before changing the building's entrance.",
+     "opts": [
+      "approved",
+      "approves",
+      "approve",
+      "approval"
+     ],
+     "a": 3,
+     "ex": "Sau động từ \"requested\" cần danh từ làm tân ngữ nên dùng \"approval\" (sự chấp thuận). \"approve\" và \"approves\" là động từ, \"approved\" là quá khứ hoặc phân từ."
+    },
+    {
+     "q": "The model bridge is ______ two meters long, just as the drawing specifies.",
+     "opts": [
+      "exacting",
+      "exactness",
+      "exact",
+      "exactly"
+     ],
+     "a": 3,
+     "ex": "Chỗ trống bổ nghĩa cho cụm số đo \"two meters long\" nên cần trạng từ \"exactly\" (đúng, chính xác). \"exact\" và \"exacting\" là tính từ, \"exactness\" là danh từ."
+    },
+    {
+     "q": "Technicians are available by phone ______ customers have trouble installing the router.",
+     "opts": [
+      "whenever",
+      "despite",
+      "moreover",
+      "otherwise"
+     ],
+     "a": 0,
+     "ex": "Chỗ trống nối hai mệnh đề và chỉ thời điểm bất kỳ nên dùng liên từ \"whenever\" (bất cứ khi nào). \"moreover\" và \"otherwise\" là trạng từ liên kết, \"despite\" là giới từ."
+    },
+    {
+     "q": "Ms. Lindqvist wondered ______ the caterer would be able to serve sixty guests.",
+     "opts": [
+      "both",
+      "what",
+      "whether",
+      "about"
+     ],
+     "a": 2,
+     "ex": "Sau \"wondered\" cần từ mở đầu mệnh đề danh từ mang nghĩa \"liệu có ... hay không\", nên dùng \"whether\". \"about\" là giới từ, \"what\" thiếu vai trò trong mệnh đề đã đủ thành phần, \"both\" không nối mệnh đề."
+    },
+    {
+     "q": "Radcliffe Toys adjusted its advertising to appeal to its ______ audience of young parents.",
+     "opts": [
+      "spacious",
+      "overdue",
+      "edible",
+      "intended"
+     ],
+     "a": 3,
+     "ex": "\"intended audience\" nghĩa là đối tượng khách hàng hướng đến. \"edible\" (ăn được), \"spacious\" (rộng rãi) và \"overdue\" (quá hạn) không kết hợp với \"audience\"."
+    },
+    {
+     "q": "Delivery to rural areas usually takes ______ five and seven business days.",
+     "opts": [
+      "between",
+      "during",
+      "except",
+      "within"
+     ],
+     "a": 0,
+     "ex": "Cấu trúc \"between ... and ...\" chỉ khoảng từ năm đến bảy ngày. \"within\" (trong vòng) và \"during\" (trong suốt) không đi với \"and\" theo nghĩa này, \"except\" nghĩa là ngoại trừ."
+    },
+    {
+     "q": "The marketing director wants written ______ that the billboard will be ready by Monday.",
+     "opts": [
+      "confirmed",
+      "confirm",
+      "confirmation",
+      "to confirm"
+     ],
+     "a": 2,
+     "ex": "Sau tính từ \"written\" cần danh từ nên dùng \"confirmation\" (sự xác nhận). \"confirm\" và \"to confirm\" là động từ, \"confirmed\" là quá khứ hoặc phân từ."
+    },
+    {
+     "q": "Sign up today to receive a free ______ of our new herbal tea.",
+     "opts": [
+      "sample",
+      "degree",
+      "signature",
+      "schedule"
+     ],
+     "a": 0,
+     "ex": "\"a free sample\" nghĩa là mẫu dùng thử miễn phí, hợp với sản phẩm trà. \"degree\" (bằng cấp, mức độ), \"schedule\" (lịch trình) và \"signature\" (chữ ký) không hợp nghĩa."
+    },
+    {
+     "q": "The new chairs are more ______ because their height can be changed easily.",
+     "opts": [
+      "adapt",
+      "adaptable",
+      "adaptation",
+      "adaptably"
+     ],
+     "a": 1,
+     "ex": "Sau \"are more\" cần tính từ, nên \"adaptable\" (dễ điều chỉnh) là đúng. \"adapt\" là động từ, \"adaptation\" là danh từ, \"adaptably\" là trạng từ."
+    },
+    {
+     "q": "At the entrance, volunteers handed out a ______ showing the location of each food stall.",
+     "opts": [
+      "salary",
+      "map",
+      "witness",
+      "recipe"
+     ],
+     "a": 1,
+     "ex": "Thứ cho biết vị trí từng quầy ăn là \"map\" (bản đồ). \"recipe\" (công thức nấu ăn), \"salary\" (lương) và \"witness\" (nhân chứng) không hợp nghĩa."
+    },
+    {
+     "q": "Flight attendants must explain the safety rules ______ so that every passenger understands.",
+     "opts": [
+      "clearly",
+      "rarely",
+      "accidentally",
+      "secretly"
+     ],
+     "a": 0,
+     "ex": "Để mọi hành khách đều hiểu thì phải giải thích \"clearly\" (rõ ràng). \"rarely\" (hiếm khi), \"accidentally\" (vô tình) và \"secretly\" (bí mật) trái với mục đích của câu."
+    },
+    {
+     "q": "The Marlowe Theater sells out most weekends, ______ its tickets are quite expensive.",
+     "opts": [
+      "as well as",
+      "although",
+      "due to",
+      "in case of"
+     ],
+     "a": 1,
+     "ex": "Vé đắt mà vẫn bán hết là hai ý trái ngược, sau chỗ trống lại là mệnh đề nên dùng \"although\" (mặc dù). \"due to\", \"in case of\" và \"as well as\" không nối hai mệnh đề theo nghĩa này."
+    },
+    {
+     "q": "Before investing in the project, the board asked to see a working ______ of the folding bicycle.",
+     "opts": [
+      "deadline",
+      "model",
+      "vacancy",
+      "opinion"
+     ],
+     "a": 1,
+     "ex": "\"a working model\" nghĩa là mẫu chạy thử được, hợp với chiếc xe đạp gấp. \"opinion\" (ý kiến), \"vacancy\" (vị trí trống) và \"deadline\" (hạn chót) không hợp nghĩa."
+    },
+    {
+     "q": "The hotel's booking system ______ a reminder to guests two days before arrival.",
+     "opts": [
+      "sending",
+      "send",
+      "sender",
+      "sends"
+     ],
+     "a": 3,
+     "ex": "Chủ ngữ \"The hotel's booking system\" là số ít nên động từ chính là \"sends\". \"send\" sai số, \"sending\" không làm động từ chính, \"sender\" là danh từ chỉ người gửi."
+    },
+    {
+     "q": "The ______ of the lobby furniture will take place before the painters arrive.",
+     "opts": [
+      "relocated",
+      "relocate",
+      "relocates",
+      "relocation"
+     ],
+     "a": 3,
+     "ex": "Giữa mạo từ \"The\" và giới từ \"of\" cần danh từ nên dùng \"relocation\" (việc di dời). \"relocate\" và \"relocates\" là động từ, \"relocated\" là quá khứ hoặc phân từ."
+    },
+    {
+     "q": "Because the meeting was running late, Mr. Farouk gave a ______ summary of his report.",
+     "opts": [
+      "brief",
+      "loyal",
+      "seasonal",
+      "fragile"
+     ],
+     "a": 0,
+     "ex": "Cuộc họp bị kéo dài nên bản tóm tắt phải \"brief\" (ngắn gọn). \"fragile\" (dễ vỡ), \"loyal\" (trung thành) và \"seasonal\" (theo mùa) không tả bản tóm tắt."
+    }
+   ]
+  }
+ ]
+}
