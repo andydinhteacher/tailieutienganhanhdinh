@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
+    @media (min-width: 1024px) { .promo-row { flex-direction: row; align-items: center; } }
     body { font-family: 'Inter', system-ui, -apple-system, sans-serif; transition: background-color 0.2s ease, color 0.2s ease; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -160,7 +161,7 @@
   <!-- Main Content -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-5">
     <!-- Promo Banner: ưu đãi mua nhiều bộ -->
-    <div id="promoBanner" class="mb-4 rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 px-4 py-3 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center gap-3">
+    <div id="promoBanner" class="mb-4 rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 px-4 py-3 sm:px-5 sm:py-4 flex flex-col promo-row gap-3">
       <div class="flex items-center gap-3 flex-1 min-w-0">
         <span class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-xl bg-amber-400 text-white text-xl" aria-hidden="true">🎁</span>
         <div class="min-w-0">
@@ -176,6 +177,10 @@
         <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900">
           <span class="text-[11px] font-medium leading-tight">Từ 3 bộ</span>
           <span class="text-base font-extrabold leading-tight text-rose-600">-10%</span>
+        </span>
+        <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900" title="Mua đủ 4 bộ Bài tập bổ trợ 4 kỹ năng HKI lớp 6, 7, 8, 9">
+          <span class="text-[11px] font-medium leading-tight">Combo bổ trợ HK1 lớp 6–9</span>
+          <span class="text-base font-extrabold leading-tight text-rose-600">-15%</span>
         </span>
         <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900" title="Mua đủ 4 bộ Bài tập bổ trợ 4 kỹ năng HKII lớp 6, 7, 8, 9">
           <span class="text-[11px] font-medium leading-tight">Combo bổ trợ HK2 lớp 6–9</span>
@@ -791,7 +796,10 @@
     // Combo theo bộ: đủ TẤT CẢ mã CK trong `codes` thì các bộ đó được giảm `rate`
     // (thay cho ưu đãi mua nhiều bộ trên phần combo). Các bộ còn lại vẫn tính theo mốc ở trên.
     const COMBOS = [
-      { name: "Combo bổ trợ HK2 lớp 6–9", rate: 0.15,
+      { name: "Combo bổ trợ HK1 lớp 6–9", short: "HK1", rate: 0.15,
+        codes: ["L6 BoTro HK1", "L7 BoTro HK1", "L8 BoTro HK1", "L9 BoTro HK1"],
+        labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] },
+      { name: "Combo bổ trợ HK2 lớp 6–9", short: "HK2", rate: 0.15,
         codes: ["L6 BoTro HK2", "L7 BoTro HK2", "L8 BoTro HK2", "L9 BoTro HK2"],
         labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] }
     ];
@@ -817,7 +825,7 @@
           rest = rest.filter(m => !found.includes(m));
         } else if (have >= 2 && !comboNudge) {
           const missing = c.labels.filter((_, i) => !found[i]);
-          comboNudge = `Thêm bộ bổ trợ HK2 ${missing.join(", ")} để được combo -${pct(c.rate)}%`;
+          comboNudge = `Thêm bộ bổ trợ ${c.short} ${missing.join(", ")} để được combo -${pct(c.rate)}%`;
         }
       });
 
