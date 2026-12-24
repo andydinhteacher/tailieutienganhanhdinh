@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tài liệu Tiếng Anh — Mr. Anh Đinh</title>
-  <link rel="stylesheet" href="tailwind.css?v=20261204a" />
+  <link rel="stylesheet" href="tailwind.css?v=20261224a" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -161,7 +161,8 @@
   <!-- Main Content -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-5">
     <!-- Promo Banner: ưu đãi mua nhiều bộ -->
-    <div id="promoBanner" class="mb-4 rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 px-4 py-3 sm:px-5 sm:py-4 flex flex-col promo-row gap-3">
+    <div id="promoBanner" class="mb-4 rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 px-4 py-3 sm:px-5 sm:py-4 space-y-3">
+      <div class="flex flex-col promo-row gap-3">
       <div class="flex items-center gap-3 flex-1 min-w-0">
         <span class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-xl bg-amber-400 text-white text-xl" aria-hidden="true">🎁</span>
         <div class="min-w-0">
@@ -178,15 +179,10 @@
           <span class="text-[11px] font-medium leading-tight">Từ 3 bộ</span>
           <span class="text-base font-extrabold leading-tight text-rose-600">-10%</span>
         </span>
-        <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900" title="Mua đủ 4 bộ Bài tập bổ trợ 4 kỹ năng HKI lớp 6, 7, 8, 9">
-          <span class="text-[11px] font-medium leading-tight">Combo bổ trợ HK1 lớp 6–9</span>
-          <span class="text-base font-extrabold leading-tight text-rose-600">-15%</span>
-        </span>
-        <span class="promo-chip inline-flex flex-col items-center px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900" title="Mua đủ 4 bộ Bài tập bổ trợ 4 kỹ năng HKII lớp 6, 7, 8, 9">
-          <span class="text-[11px] font-medium leading-tight">Combo bổ trợ HK2 lớp 6–9</span>
-          <span class="text-base font-extrabold leading-tight text-rose-600">-15%</span>
-        </span>
       </div>
+      </div>
+      <!-- Nút chọn nhanh combo: vẽ từ mảng COMBOS (renderComboButtons) -->
+      <div id="comboButtons" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
     </div>
 
     <!-- Mới cập nhật: tài liệu có ghi chú "Mới" (hoặc "Mới dd/mm") trong Sheet -->
@@ -798,10 +794,10 @@
     // Combo theo bộ: đủ TẤT CẢ mã CK trong `codes` thì các bộ đó được giảm `rate`
     // (thay cho ưu đãi mua nhiều bộ trên phần combo). Các bộ còn lại vẫn tính theo mốc ở trên.
     const COMBOS = [
-      { name: "Combo bổ trợ HK1 lớp 6–9", short: "HK1", rate: 0.15,
+      { name: "Combo bổ trợ HK1 lớp 6–9", short: "HK1", btn: "Combo bổ trợ HKI", sub: "Unit 1–6", rate: 0.15,
         codes: ["L6 BoTro HK1", "L7 BoTro HK1", "L8 BoTro HK1", "L9 BoTro HK1"],
         labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] },
-      { name: "Combo bổ trợ HK2 lớp 6–9", short: "HK2", rate: 0.15,
+      { name: "Combo bổ trợ HK2 lớp 6–9", short: "HK2", btn: "Combo bổ trợ HKII", sub: "Unit 7–12", rate: 0.15,
         codes: ["L6 BoTro HK2", "L7 BoTro HK2", "L8 BoTro HK2", "L9 BoTro HK2"],
         labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] }
     ];
@@ -853,7 +849,39 @@
       return { paidCount, subtotal, rate, discount, total, nudge, parts, badge };
     }
 
+    // Các bộ của combo trong kho; thiếu bộ nào (hoặc chưa tải xong Sheet) thì trả về null
+    function getComboItems(c) {
+      const items = c.codes.map(code => MATERIALS.find(m => m.price > 0 && comboKey(m) === code.toUpperCase()));
+      return items.every(Boolean) ? items : null;
+    }
+
+    let sheetStatus = "loading"; // loading | ok | error
+
+    // Nút chọn nhanh combo trong khung ưu đãi: bấm là chọn đủ bộ và mở đơn + VietQR đã giảm giá
+    function renderComboButtons() {
+      document.getElementById("comboButtons").innerHTML = COMBOS.map((c, i) => {
+        const items = getComboItems(c);
+        if (!items && sheetStatus === "ok") return ""; // Sheet không còn đủ bộ
+        const p = items && calcPricing(items);
+        const picked = !!items && items.every(m => state.selectedIds.has(m.id));
+        const price = p
+          ? `<span class="line-through opacity-75">${formatVND(p.subtotal)}</span> <b class="text-sm sm:text-base whitespace-nowrap">${formatVND(p.total)}</b>`
+          : (sheetStatus === "error" ? "Chưa tải được giá, thầy cô bấm ⟳ Tải lại trang" : "Đang tải giá...");
+        return `
+          <button type="button" data-combo="${i}" ${items ? "" : "disabled"}
+                  class="w-full flex items-center justify-between gap-3 text-left px-4 py-3 rounded-xl bg-rose-600 hover:bg-rose-700 disabled:opacity-60 disabled:cursor-not-allowed text-white shadow-sm transition">
+            <span class="min-w-0">
+              <span class="block text-sm sm:text-base font-bold leading-tight">${c.btn} <span class="whitespace-nowrap">lớp 6-7-8-9</span></span>
+              <span class="block text-xs mt-1">${c.codes.length} bộ · ${c.sub} · giảm ${pct(c.rate)}%</span>
+              <span class="block text-xs mt-0.5">${price}</span>
+            </span>
+            <span class="shrink-0 px-3 py-2 rounded-lg bg-white text-rose-700 text-xs sm:text-sm font-bold whitespace-nowrap">${picked ? "✓ Xem đơn QR" : "Chọn &amp; lấy QR"}</span>
+          </button>`;
+      }).join("");
+    }
+
     function updateCartSummary() {
+      renderComboButtons();
       const selected = getSelectedItems();
       const p = calcPricing(selected);
       el.cartCountBadge.textContent = `${selected.length} tài liệu`;
@@ -1103,6 +1131,21 @@
       } catch (e) {}
     }
 
+    document.getElementById("comboButtons").addEventListener("click", e => {
+      const btn = e.target.closest("[data-combo]");
+      const c = btn && COMBOS[Number(btn.dataset.combo)];
+      const items = c && getComboItems(c);
+      if (!items) return;
+      const others = getSelectedItems().filter(m => !items.includes(m)).length;
+      items.forEach(m => state.selectedIds.add(m.id));
+      trackEvent("chon-combo-" + c.short.toLowerCase(), "Chọn nhanh " + c.name);
+      renderCatalog();
+      updateCartSummary();
+      renderCheckoutModal();
+      el.checkoutModal.classList.remove("hidden");
+      if (others) showToast(`Đơn có đủ combo ${c.short} và ${others} tài liệu đã chọn trước đó.`);
+    });
+
     el.openCheckoutBtn.addEventListener("click", () => {
       if (state.selectedIds.size === 0) return;
       const paidCount = getSelectedItems().filter(m => m.price > 0).length;
@@ -1204,6 +1247,7 @@
         const data = await res.json();
         if (Array.isArray(data.materials) && data.materials.length > 0) {
           MATERIALS = data.materials;
+          sheetStatus = "ok";
           const allCats = new Set(MATERIALS.map(m => m.category));
           if (state.category !== "Tất cả" && !allCats.has(state.category)) state.category = "Tất cả";
           renderCategoryTabs();
@@ -1215,6 +1259,8 @@
         }
         throw new Error("Empty data");
       } catch (err) {
+        sheetStatus = "error";
+        renderComboButtons();
         el.syncDot.className = "w-1.5 h-1.5 rounded-full bg-amber-500";
         el.syncBadgeText.textContent = "Chưa tải được bản mới nhất · bấm ⟳ Tải lại trang";
         const hint = document.getElementById("refreshHint");
