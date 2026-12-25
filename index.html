@@ -625,7 +625,7 @@
 
     function getFilteredMaterials() {
       const q = state.search.trim().toLowerCase();
-      return MATERIALS.filter(item => {
+      const items = MATERIALS.filter(item => {
         if (state.group !== "Tất cả" && getGroupForCategory(item.category) !== state.group) return false;
         if (state.category !== "Tất cả" && item.category !== state.category) return false;
         if (state.priceType === "free" && item.price > 0) return false;
@@ -636,6 +636,8 @@
         }
         return true;
       });
+      // Trong từng tab lớp/nhóm: tài liệu "Mới" lên đầu. Tab "Tất cả" giữ thứ tự Sheet (đã có dải "Mới cập nhật").
+      return state.group === "Tất cả" ? items : newFirst(items);
     }
 
     // ===== Nhãn "Mới" =====
@@ -668,17 +670,18 @@
       return html;
     }
 
-    function getNewItems() {
-      return MATERIALS
-        .map((m, idx) => ({ m, idx, t: parseNewTag(m.note) }))
+    // Tài liệu "Mới" lên đầu, còn lại giữ nguyên thứ tự trong Sheet
+    function newFirst(items) {
+      const rows = items.map((m, idx) => ({ m, idx, t: parseNewTag(m.note) }));
+      const time = x => x.t.date ? x.t.date.getTime() : Number.MAX_VALUE; // "Mới" không ghi ngày: xếp trước
+      const fresh = rows
         .filter(x => x.t.isNew)
-        .sort((a, b) => {
-          const da = a.t.date ? a.t.date.getTime() : Infinity;
-          const db = b.t.date ? b.t.date.getTime() : Infinity;
-          return db - da || b.idx - a.idx; // mới nhất trước; cùng ngày thì dòng dưới (thêm sau) trước
-        })
-        .slice(0, NEW_STRIP_MAX)
-        .map(x => x.m);
+        .sort((a, b) => time(b) - time(a) || b.idx - a.idx); // mới nhất trước; cùng ngày thì dòng dưới (thêm sau) trước
+      return [...fresh, ...rows.filter(x => !x.t.isNew)].map(x => x.m);
+    }
+
+    function getNewItems() {
+      return newFirst(MATERIALS.filter(m => parseNewTag(m.note).isNew)).slice(0, NEW_STRIP_MAX);
     }
 
     function renderNewStrip() {
