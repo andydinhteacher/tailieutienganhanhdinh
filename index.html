@@ -831,7 +831,7 @@
       return rate;
     }
 
-    // Combo theo bộ: đủ TẤT CẢ mã CK trong `codes` thì các bộ đó được giảm `rate`
+    // Combo theo bộ: đủ TẤT CẢ mã CK trong `codes` thì các bộ đó được giảm `rate` (hoặc còn giá trọn gói `total`)
     // (thay cho ưu đãi mua nhiều bộ trên phần combo). Các bộ còn lại vẫn tính theo mốc ở trên.
     const COMBOS = [
       { name: "Combo bổ trợ HK1 lớp 6–9", short: "HK1", btn: "Combo bổ trợ HKI", sub: "Unit 1–6", ck: "Combo BoTro HK1 L6789", rate: 0.15,
@@ -839,8 +839,13 @@
         labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] },
       { name: "Combo bổ trợ HK2 lớp 6–9", short: "HK2", btn: "Combo bổ trợ HKII", sub: "Unit 7–12", ck: "Combo BoTro HK2 L6789", rate: 0.15,
         codes: ["L6 BoTro HK2", "L7 BoTro HK2", "L8 BoTro HK2", "L9 BoTro HK2"],
-        labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] }
+        labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9"] },
+      { name: "Combo Listening lớp 6–9", short: "Listening", kind: "bộ", btn: "Combo Listening", sub: "có audio", ck: "Combo Listening L6789", total: 799000,
+        codes: ["L6 Listening", "L7 ListenPr", "L8 Listening", "L9 Listen36"],
+        labels: ["lớp 6", "lớp 7", "lớp 8", "lớp 9 (36 bài)"] }
     ];
+    // Combo giá trọn gói (`total`) thì tính ra số tiền giảm và % tương ứng; còn lại giảm theo `rate`
+    const comboAmount = (c, sub) => c.total ? Math.max(0, sub - c.total) : roundUpK(sub * c.rate);
     const comboKey = item => String(item.code || "").trim().toUpperCase();
     const roundUpK = v => Math.ceil(v / 1000) * 1000; // làm tròn tiền giảm LÊN hàng nghìn (có lợi cho GV)
     const pct = r => Math.round(r * 100);
@@ -859,11 +864,13 @@
         const have = found.filter(Boolean).length;
         if (have === want.length) {
           const sub = found.reduce((s, m) => s + m.price, 0);
-          parts.push({ label: `${c.name} (-${pct(c.rate)}%)`, amount: roundUpK(sub * c.rate), rate: c.rate });
+          const amount = comboAmount(c, sub);
+          const cRate = c.total ? amount / sub : c.rate;
+          parts.push({ label: `${c.name} (-${pct(cRate)}%)`, amount, rate: cRate });
           rest = rest.filter(m => !found.includes(m));
         } else if (have >= 2 && !comboNudge) {
           const missing = c.labels.filter((_, i) => !found[i]);
-          comboNudge = `Thêm bộ bổ trợ ${c.short} ${missing.join(", ")} để được combo -${pct(c.rate)}%`;
+          comboNudge = `Thêm ${c.kind || "bộ bổ trợ"} ${c.short} ${missing.join(", ")} để được combo ${c.total ? formatVND(c.total) : `-${pct(c.rate)}%`}`;
         }
       });
 
@@ -912,7 +919,7 @@
                   class="w-full flex items-center justify-between gap-3 text-left px-4 py-3 rounded-xl bg-rose-600 hover:bg-rose-700 disabled:opacity-60 disabled:cursor-not-allowed text-white shadow-sm transition">
             <span class="min-w-0">
               <span class="block text-sm sm:text-base font-bold leading-tight">${c.btn} <span class="whitespace-nowrap">lớp 6-7-8-9</span></span>
-              <span class="block text-xs mt-1">${c.codes.length} bộ · ${c.sub} · giảm ${pct(c.rate)}%</span>
+              <span class="block text-xs mt-1">${c.codes.length} bộ · ${c.sub}${p ? ` · giảm ${pct(p.parts[0].rate)}%` : ""}</span>
               <span class="block text-xs mt-0.5">${price}</span>
             </span>
             <span class="shrink-0 px-3 py-2 rounded-lg bg-white text-rose-700 text-xs sm:text-sm font-bold whitespace-nowrap">${picked ? "✓ Xem đơn QR" : "Chọn &amp; lấy QR"}</span>
