@@ -342,6 +342,7 @@
 
     // Dữ liệu mẫu dự phòng từ tab "Kho dữ liệu" (hàng 1-33)
     let MATERIALS = [
+      { id: 903, category: "Lớp 9 & Ôn thi 10", title: "Bộ 40 đề thi thử vào 10 Hà Nội (cấu trúc 2026): 40 câu – 60 phút/đề (HS Word + GV PDF có đáp án, giải thích từng câu, dịch bài đọc)", price: 399000, demoUrl: "https://drive.google.com/drive/folders/1PDAwmTMvGng5Fcjjjuq2fTHcEEkRoBl5?usp=sharing", note: "Mới 27/12 · KM 349k đến 03/01/2027", code: "TS10 HN40" },
       { id: 35, category: "Apps và tools Giáo viên", title: "Tạo audio từ vựng hàng loạt - phần mềm Windows (MP3, giọng Anh/Mỹ)", price: 0, demoUrl: "https://drive.google.com/drive/folders/17Xrfqud6UYE7dPEm9Hih-0IokmkNqf0E?usp=sharing", note: "Mới" },
       { id: 1, category: "Bài tập online", title: "A1-A2 luyện tập grammar - verb tense", price: 0, demoUrl: "https://azota.vn/de-thi/b30eil", note: "Online miễn phí" },
       { id: 2, category: "Tuyển sinh 10", title: "TS 10 ôn Phát âm + stress", price: 0, demoUrl: "https://azota.vn/de-thi/zznusk", note: "Online miễn phí" },
@@ -640,6 +641,28 @@
       return state.group === "Tất cả" ? items : newFirst(items);
     }
 
+    // ===== Giá khuyến mãi có hạn =====
+    // Trong Sheet: cột Đơn giá ghi giá GỐC, cột Ghi chú thêm "KM 349k đến 03/01/2027" (phải đủ năm).
+    // Hết ngày đó (giờ Việt Nam) web tự về giá gốc, không cần sửa gì.
+    const PROMO_RE = /KM\s*(\d+)k\s*đến\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/i;
+
+    function applyPromos(items) {
+      return items.map(item => {
+        const note = String(item.note || "").normalize("NFC");
+        const m = note.match(PROMO_RE);
+        if (!m) return item;
+        const out = { ...item, note: note.replace(m[0], "").replace(/^[\s·]+|[\s·]+$/g, "") };
+        const promo = Number(m[1]) * 1000;
+        const end = Date.UTC(Number(m[4]), Number(m[3]) - 1, Number(m[2]) + 1) - 7 * 36e5; // 24:00 giờ VN
+        if (Date.now() < end && promo > 0 && promo < item.price) {
+          out.listPrice = item.price;
+          out.price = promo;
+          out.promoEnd = `${m[2]}/${m[3]}`;
+        }
+        return out;
+      });
+    }
+
     // ===== Nhãn "Mới" =====
     // Trong Sheet, cột Ghi chú ghi "Mới" (giữ mãi) hoặc "Mới 29/11" (tự hết hạn sau NEW_DAYS ngày).
     const NEW_DAYS = 30;
@@ -712,7 +735,8 @@
               <h3 class="text-sm font-semibold text-slate-900 leading-snug line-clamp-2">${escapeHtml(item.title)}</h3>
             </div>
             <div class="flex items-center justify-between gap-2">
-              <span class="text-sm font-bold ${isFree ? "text-emerald-700" : "text-slate-900"} whitespace-nowrap">${isFree ? "Miễn phí" : formatVND(item.price)}</span>
+              <span class="text-sm font-bold ${isFree ? "text-emerald-700" : item.listPrice ? "text-rose-600" : "text-slate-900"} whitespace-nowrap">${isFree ? "Miễn phí" : formatVND(item.price)}</span>
+              ${item.listPrice ? `<span class="text-xs text-slate-500 whitespace-nowrap"><span class="line-through">${formatVND(item.listPrice)}</span> · đến ${item.promoEnd}</span>` : ""}
             </div>
             <div class="flex items-center gap-2">${demo}${sel}</div>
           </article>`;
@@ -774,8 +798,9 @@
 
             <div class="mt-4 pt-3.5 border-t border-slate-200/70 space-y-3">
               <div class="flex items-baseline justify-between">
-                <span class="text-xs sm:text-sm text-slate-600">Đơn giá</span>
-                <span class="text-lg font-bold ${isFree ? "text-emerald-700" : "text-slate-900"}">
+                <span class="text-xs sm:text-sm text-slate-600">${item.listPrice ? `Giá mở bán đến ${item.promoEnd}` : "Đơn giá"}</span>
+                <span class="text-lg font-bold ${isFree ? "text-emerald-700" : item.listPrice ? "text-rose-600" : "text-slate-900"}">
+                  ${item.listPrice ? `<span class="text-sm font-medium text-slate-500 line-through">${formatVND(item.listPrice)}</span>` : ""}
                   ${isFree ? "Miễn phí" : formatVND(item.price)}
                 </span>
               </div>
@@ -1261,7 +1286,7 @@
         if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         if (Array.isArray(data.materials) && data.materials.length > 0) {
-          MATERIALS = data.materials;
+          MATERIALS = applyPromos(data.materials);
           sheetStatus = "ok";
           const allCats = new Set(MATERIALS.map(m => m.category));
           if (state.category !== "Tất cả" && !allCats.has(state.category)) state.category = "Tất cả";
@@ -1320,6 +1345,7 @@
     }
 
     // Init
+    MATERIALS = applyPromos(MATERIALS);
     // Hỗ trợ link tìm sẵn: ?q=toeic
     try {
       const q = new URLSearchParams(location.search).get("q");

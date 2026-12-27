@@ -36,6 +36,7 @@
   - Apps Script (gắn với Sheet, Extensions → Apps Script) trả JSON `materials` có thêm `code` = cột G. Sửa script xong phải Deploy → Manage deployments → Edit → New version.
   - **KHÔNG ghi vào cột A** (A2 là `=SEQUENCE(COUNTA(C2:C))`, ghi vào là lỗi #REF!).
   - Ghi chú "Mới" hoặc "Mới dd/mm" (hết hạn sau 30 ngày).
+  - Giá mở bán có hạn: Đơn giá giữ giá GỐC, Ghi chú thêm `KM 349k đến 03/01/2027` (phải đủ năm; `applyPromos` trong index.html). Web gạch giá gốc, giỏ hàng + QR tính giá KM, hết ngày đó (giờ VN) tự về giá gốc. Tab "Báo giá & Đặt hàng" vẫn lấy giá gốc.
   - Tab "Báo giá & Đặt hàng" dùng công thức INDEX từ Kho dữ liệu.
 - **Chỉ đưa link DEMO lên web, không bao giờ link cả thư mục sản phẩm.**
 - Kho PR (riêng tư): Sheet `1DP1Tb4X-UlzOBCN_dtdP-HqabX-4JdcGSQQHxP-riuU`, tab "Mẫu PR"; chỗ trống `{GIA}` `{DEMO}` `{WEB}` được trang Kho PR tự điền. Poster ở thư mục Drive "Poster PR" `12eYmXZVJkDT-FWLhukipQm2BCWIrqDZq`. Trang Kho PR là artifact https://claude.ai/artifact/CKPGhD9iD9veCPJimrFcer.
