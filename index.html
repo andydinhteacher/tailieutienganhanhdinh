@@ -360,7 +360,7 @@
       { id: 16, category: "Tài liệu miễn phí", title: "K8 ISW HKI Full Anh Đinh", price: 0, demoUrl: "https://drive.google.com/drive/folders/1dhcxTSsSllAszE6XxaF--6HG5ThHZK2A?usp=drive_link", note: "", code: "K8 ISW HK1" },
       { id: 17, category: "Tài liệu miễn phí", title: "K8 ISW HKII Full Anh Đinh", price: 0, demoUrl: "https://drive.google.com/drive/folders/1zRmn1yTsb6Un3Srvuy_42DkHROEM9uxh?usp=drive_link", note: "", code: "K8 ISW HK2" },
       { id: 18, category: "Tài liệu miễn phí", title: "K9 ISW Full năm Anh Đinh", price: 0, demoUrl: "https://drive.google.com/drive/folders/1ox1qLdVUxVBkDibb9ijk5DH4s21XgOS2?usp=sharing", note: "", code: "K9 ISW" },
-      { id: 19, category: "HSG Lớp 9", title: "20 Tests HSG Chuẩn C1 + audio + Key giải thích", price: 499000, demoUrl: "https://drive.google.com/drive/folders/1rFfXg40my5X09FNpm1Y4l5k5DsGyP-RL?usp=drive_link", note: "", code: "HSG9 C1 20T" },
+      { id: 19, category: "HSG Lớp 9", title: "20 Tests HSG Chuẩn C1 + audio + Key giải thích", price: 499000, demoUrl: "https://drive.google.com/drive/folders/1rFfXg40my5X09FNpm1Y4l5k5DsGyP-RL?usp=drive_link", note: "KM 449k", code: "HSG9 C1 20T" },
       { id: 20, category: "Lớp 6 - Global Success", title: "Test format 100 câu", price: 399000, demoUrl: "https://drive.google.com/drive/folders/1hTV3cbl3uJ29jbtK3L01TcGj5qv8athN?usp=drive_link", note: "", code: "L6 Test100" },
       { id: 21, category: "Lớp 6 - Global Success", title: "Word form 600 câu", price: 299000, demoUrl: "https://drive.google.com/drive/folders/19lvXUHaeE0uZ8uZjP45ooigAw3lQUIKc?usp=drive_link", note: "", code: "L6 WF600" },
       { id: 22, category: "Lớp 6 - Global Success", title: "Bộ Vocab Grammar", price: 299000, demoUrl: "https://drive.google.com/drive/folders/1iRgmhiOZEKWXBgNwauii_qoNo7LYMlwI?usp=drive_link", note: "", code: "L6 VocGram" },
@@ -728,7 +728,8 @@
     // ===== Giá khuyến mãi có hạn =====
     // Trong Sheet: cột Đơn giá ghi giá GỐC, cột Ghi chú thêm "KM 349k đến 03/01/2027" (phải đủ năm).
     // Hết ngày đó (giờ Việt Nam) web tự về giá gốc, không cần sửa gì.
-    const PROMO_RE = /KM\s*(\d+)k\s*đến\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/i;
+    // Giảm giá không thời hạn: chỉ ghi "KM 449k" (web hiện "Giảm 499k xuống 449k"); muốn hết giảm thì xóa chữ đó.
+    const PROMO_RE = /KM\s*(\d+)k(?:\s*đến\s*(\d{1,2})\/(\d{1,2})\/(\d{4})|(?!\s*đến))/i;
 
     function applyPromos(items) {
       return items.map(item => {
@@ -737,11 +738,11 @@
         if (!m) return item;
         const out = { ...item, note: note.replace(m[0], "").replace(/^[\s·]+|[\s·]+$/g, "") };
         const promo = Number(m[1]) * 1000;
-        const end = Date.UTC(Number(m[4]), Number(m[3]) - 1, Number(m[2]) + 1) - 7 * 36e5; // 24:00 giờ VN
+        const end = !m[4] ? Infinity : Date.UTC(Number(m[4]), Number(m[3]) - 1, Number(m[2]) + 1) - 7 * 36e5; // 24:00 giờ VN
         if (Date.now() < end && promo > 0 && promo < item.price) {
           out.listPrice = item.price;
           out.price = promo;
-          out.promoEnd = `${m[2]}/${m[3]}`;
+          out.promoEnd = m[4] ? `${m[2]}/${m[3]}` : "";
         }
         return out;
       });
@@ -820,7 +821,7 @@
             </div>
             <div class="flex items-center justify-between gap-2">
               <span class="text-sm font-bold ${isFree ? "text-emerald-700" : item.listPrice ? "text-rose-600" : "text-slate-900"} whitespace-nowrap">${isFree ? "Miễn phí" : formatVND(item.price)}</span>
-              ${item.listPrice ? `<span class="text-xs text-slate-500 whitespace-nowrap"><span class="line-through">${formatVND(item.listPrice)}</span> · đến ${item.promoEnd}</span>` : ""}
+              ${item.listPrice ? `<span class="text-xs text-slate-500 whitespace-nowrap"><span class="line-through">${formatVND(item.listPrice)}</span>${item.promoEnd ? ` · đến ${item.promoEnd}` : ""}</span>` : ""}
             </div>
             <div class="flex items-center gap-2">${demo}${sel}</div>
           </article>`;
@@ -882,7 +883,7 @@
 
             <div class="mt-4 pt-3.5 border-t border-slate-200/70 space-y-3">
               <div class="flex items-baseline justify-between">
-                <span class="text-xs sm:text-sm text-slate-600">${item.listPrice ? `Giá mở bán đến ${item.promoEnd}` : "Đơn giá"}</span>
+                <span class="text-xs sm:text-sm text-slate-600">${!item.listPrice ? "Đơn giá" : item.promoEnd ? `Giá mở bán đến ${item.promoEnd}` : `Giảm ${item.listPrice / 1000}k xuống ${item.price / 1000}k`}</span>
                 <span class="text-lg font-bold ${isFree ? "text-emerald-700" : item.listPrice ? "text-rose-600" : "text-slate-900"}">
                   ${item.listPrice ? `<span class="text-sm font-medium text-slate-500 line-through">${formatVND(item.listPrice)}</span>` : ""}
                   ${isFree ? "Miễn phí" : formatVND(item.price)}
