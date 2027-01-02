@@ -1,11 +1,11 @@
 /* Giao diện mùa lễ hội (Giáng sinh – Năm mới), nhẹ nhàng.
- * Tự BẬT từ 01/12 đến hết 02/01 (theo giờ máy người xem), ngoài khoảng đó tự TẮT – không cần sửa code.
+ * Tự BẬT từ 01/12 đến hết 01/01 (theo giờ máy người xem), ngoài khoảng đó tự TẮT – không cần sửa code.
  * Xem thử bất kỳ lúc nào: thêm ?xmas=1 vào link; tắt hẳn để so sánh: ?xmas=0.
  * Không có tuyết rơi (đã gỡ theo yêu cầu thầy). Người xem đóng được dải chúc mừng; lựa chọn được nhớ trên máy họ.
  * Muốn đổi thời gian: sửa START / END bên dưới (tháng tính từ 1).
  */
 (function () {
-  var START = { m: 12, d: 1 }, END = { m: 1, d: 2 };
+  var START = { m: 12, d: 1 }, END = { m: 1, d: 1 };
   var q = new URLSearchParams(location.search).get("xmas");
   var now = new Date(), m = now.getMonth() + 1, d = now.getDate();
   var inSeason = (m === START.m && d >= START.d) || (m === END.m && d <= END.d) || (m > START.m) || (m < END.m);

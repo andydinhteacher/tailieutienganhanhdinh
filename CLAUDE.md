@@ -14,7 +14,7 @@
 - `lam-bai.html?id=<tên>` – trang làm bài chung, đọc `quiz/<tên>.json`. Đảo câu trong từng phần, đảo phương án (trừ câu `fixed`), chấm điểm /10, giải thích, "Làm lại câu sai", lưu điểm cao nhất (localStorage).
 - `toeic-part5.html?set=rc2027|ets2027|dec2026|ets2023` – TOEIC Part 5 online (46 đề, bộ đầu mảng `SETS` là bộ mở mặc định). Bộ `rc2027` = 10 test câu mới soạn theo dạng RC 2027: `quiz/toeic-rc2027-test01..10.json`. Mỗi đề trong `tests` là link Azota (chuỗi) hoặc `{ url: "lam-bai.html?id=...", lbl, num, web: true }` cho đề làm trên web (mở cùng tab). Đề web của TOEIC: `quiz/toeic-ets2027-b01-de01..05.json` (Bộ 01) và `b02-de06..10` (Bộ 02), `b03-de11..15` (Bộ 03 ETS 2027 Vocab); thêm bộ mới thì nối vào CUỐI mảng `tests` (tiến độ học sinh lưu theo số thứ tự) và sửa tổng số đề ở `toeic-part5.html` + `bai-tap-online.html`, JSON có thêm `level`, `back`, `backText`, `upsellQ` để lam-bai.html không hiện "Lớp". Đề nguồn: `/mnt/project-files/toeic-part5-vocab-plan/json/deNN.json` của channel toeic-anh-đinh (bộ k = đề 5k-4..5k).
   - Trang bán chỉ để MỘT thẻ TOEIC online (Sheet, mã CK `TOEIC P5 Onl`, link `toeic-part5.html` không kèm `?set=`). Thêm bộ mới thì sửa số đề + ngày "Mới" ở dòng đó, đừng thêm dòng mới.
-- `seasonal.js` – giao diện lễ hội tự bật 01/12–02/01, tự tắt. `?xmas=1` / `?xmas=0` để thử. Đã gỡ hẳn tuyết rơi (10/12/2026, thầy thấy rối mắt) – đừng thêm lại.
+- `seasonal.js` – giao diện lễ hội tự bật 01/12–01/01, tự tắt (sửa file thì đổi `?v=` ở `index.html` + `bai-tap-online.html`). `?xmas=1` / `?xmas=0` để thử. Đã gỡ hẳn tuyết rơi (10/12/2026, thầy thấy rối mắt) – đừng thêm lại.
 
 ## Định dạng quiz JSON (`quiz/*.json`)
 ```json
