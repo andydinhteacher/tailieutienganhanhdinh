@@ -932,6 +932,8 @@
         codes: ["TS10 HCM B1", "TS10 HCM B2", "TS10 HCM B3", "TS10 HCM B4"],
         labels: ["Bộ 1", "Bộ 2", "Bộ 3", "Bộ 4"] }
     ];
+    // Dòng trong Sheet đã là giá combo: không giảm thêm theo mốc mua nhiều bộ (vẫn tính vào số bộ trong giỏ)
+    const NO_BULK_CODES = ["TS10 HCM80"];
     // Combo giá trọn gói (`total`) thì tính ra số tiền giảm và % tương ứng; còn lại giảm theo `rate`
     const comboAmount = (c, sub) => c.total ? Math.max(0, sub - c.total) : roundUpK(sub * c.rate);
     const comboKey = item => String(item.code || "").trim().toUpperCase();
@@ -963,10 +965,13 @@
       });
 
       // Ưu đãi mua nhiều bộ cho phần còn lại (mốc tính theo tổng số bộ trả phí trong giỏ)
+      const fixedCount = rest.length;
+      rest = rest.filter(m => !NO_BULK_CODES.includes(comboKey(m)));
+      const hasFixed = rest.length < fixedCount;
       const restSub = rest.reduce((s, m) => s + m.price, 0);
       const rate = getDiscountRate(paidCount);
       if (rate > 0 && restSub > 0) {
-        const label = parts.length ? `Ưu đãi ${rest.length} bộ còn lại (-${pct(rate)}%)` : `Ưu đãi mua ${paidCount} bộ (-${pct(rate)}%)`;
+        const label = (parts.length || hasFixed) ? `Ưu đãi ${rest.length} bộ còn lại (-${pct(rate)}%)` : `Ưu đãi mua ${paidCount} bộ (-${pct(rate)}%)`;
         parts.push({ label, amount: roundUpK(restSub * rate), rate });
       }
 
